@@ -7,7 +7,7 @@ tags: ['ArcBlock', 'Open Ecosystem', 'DID Mesh', 'AI Agent']
 cover: '/images/covers/arcblock-ecosystem-en.jpg'
 ---
 
-If you only look at product names, this list of ideas looks crowded: [ArcShop](/en/blog/arcshop/), [ArcTask](/en/blog/arctask/), [ArcRent](/en/blog/arcrent/), [ArcPass](/en/blog/arcpass/), [ArcAgent Market](/en/blog/arcagent-market/), [ArcTrade](/en/blog/arctrade/), [ArcCare](/en/blog/arccare/), [ArcLicense](/en/blog/arclicense/), [ArcWork](/en/blog/arcwork/), plus [ArcStay](/en/blog/openstay-digital-storefront/), ArcCircle, [GLOFTER](/en/blog/glofter-beta-testing-guide/), ArcBlog, and OpenAds, which are also still ideas.
+If you only look at product names, this list of ideas looks crowded: [ArcShop](/en/blog/arcshop/), [ArcTask](/en/blog/arctask/), [ArcRent](/en/blog/arcrent/), [ArcPass](/en/blog/arcpass/), [ArcAgent Market](/en/blog/arcagent-market/), [ArcTrade](/en/blog/arctrade/), [ArcCare](/en/blog/arccare/), [ArcLicense](/en/blog/arclicense/), [ArcWork](/en/blog/arcwork/), plus [ArcStay](/en/blog/openstay-digital-storefront/), [ArcCircle](/en/blog/arccircle/), [GLOFTER](/en/blog/glofter-beta-testing-guide/), ArcBlog, and OpenAds, which are also still ideas.
 
 It is easy to ask: does this mean I am thinking about several unrelated DApps at once?
 
@@ -41,7 +41,7 @@ These directions differ in suppliers, customers, and revenue sources, but they a
 | --- | --- | --- | --- |
 | [ArcShop](/en/blog/arcshop/) | Merchants | Buyers | Transactions, service fees |
 | [ArcStay](/en/blog/openstay-digital-storefront/) | Hotels and homestays | Travelers | Bookings, service fees |
-| ArcCircle | Community operators | Members | Subscriptions, paid content |
+| [ArcCircle](/en/blog/arccircle/) | Community operators | Members | Subscriptions, paid content |
 | [ArcTask](/en/blog/arctask/) | Service providers | Residents and businesses | Orders, promotion |
 | [ArcRent](/en/blog/arcrent/) | Rental businesses | Renters | Rentals, insurance and other services |
 | [ArcPass](/en/blog/arcpass/) | Event organizers | Attendees | Tickets, event services |
@@ -236,4 +236,4 @@ That echoes the simpler conclusion:
 
 ---
 
-Related articles: [ArcShop](/en/blog/arcshop/), [ArcTask](/en/blog/arctask/), [ArcRent](/en/blog/arcrent/), [ArcPass](/en/blog/arcpass/), [ArcAgent Market](/en/blog/arcagent-market/), [ArcTrade](/en/blog/arctrade/), [ArcCare](/en/blog/arccare/), [ArcLicense](/en/blog/arclicense/), [ArcWork](/en/blog/arcwork/), [ArcStay (OpenStay)](/en/blog/openstay-digital-storefront/), [GLOFTER](/en/blog/glofter-beta-testing-guide/), and [Open Application Network](/en/blog/open-application-network/).
+Related articles: [ArcShop](/en/blog/arcshop/), [ArcTask](/en/blog/arctask/), [ArcRent](/en/blog/arcrent/), [ArcPass](/en/blog/arcpass/), [ArcAgent Market](/en/blog/arcagent-market/), [ArcTrade](/en/blog/arctrade/), [ArcCare](/en/blog/arccare/), [ArcLicense](/en/blog/arclicense/), [ArcWork](/en/blog/arcwork/), [ArcStay (OpenStay)](/en/blog/openstay-digital-storefront/), [ArcCircle](/en/blog/arccircle/), [GLOFTER](/en/blog/glofter-beta-testing-guide/), and [Open Application Network](/en/blog/open-application-network/).

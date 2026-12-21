@@ -7,7 +7,7 @@ tags: ['ArcBlock', '开放生态', 'DID Mesh', 'AI Agent']
 cover: '/images/covers/arcblock-ecosystem-zh.jpg'
 ---
 
-如果只看产品名称，这份构想清单里有太多东西：[ArcShop](/zh/blog/arcshop/)、[ArcTask](/zh/blog/arctask/)、[ArcRent](/zh/blog/arcrent/)、[ArcPass](/zh/blog/arcpass/)、[ArcAgent Market](/zh/blog/arcagent-market/)、[ArcTrade](/zh/blog/arctrade/)、[ArcCare](/zh/blog/arccare/)、[ArcLicense](/zh/blog/arclicense/)、[ArcWork](/zh/blog/arcwork/)，以及同样处在构想阶段的 [ArcStay](/zh/blog/openstay-digital-storefront/)、ArcCircle、[GLOFTER](/zh/blog/glofter-photography-network/)、ArcBlog、[OpenAds](/zh/blog/openads/)。
+如果只看产品名称，这份构想清单里有太多东西：[ArcShop](/zh/blog/arcshop/)、[ArcTask](/zh/blog/arctask/)、[ArcRent](/zh/blog/arcrent/)、[ArcPass](/zh/blog/arcpass/)、[ArcAgent Market](/zh/blog/arcagent-market/)、[ArcTrade](/zh/blog/arctrade/)、[ArcCare](/zh/blog/arccare/)、[ArcLicense](/zh/blog/arclicense/)、[ArcWork](/zh/blog/arcwork/)，以及同样处在构想阶段的 [ArcStay](/zh/blog/openstay-digital-storefront/)、[ArcCircle](/zh/blog/arccircle/)、[GLOFTER](/zh/blog/glofter-photography-network/)、ArcBlog、[OpenAds](/zh/blog/openads/)。
 
 很容易产生一个疑问：这是不是同时在构思好几个互不相关的 DApp？
 
@@ -41,7 +41,7 @@ cover: '/images/covers/arcblock-ecosystem-zh.jpg'
 | --- | --- | --- | --- |
 | [ArcShop](/zh/blog/arcshop/) | 商家 | 买家 | 交易、服务费 |
 | [ArcStay](/zh/blog/openstay-digital-storefront/) | 酒店、民宿 | 旅客 | 预订、服务费 |
-| ArcCircle | 社群运营者 | 会员 | 订阅、内容付费 |
+| [ArcCircle](/zh/blog/arccircle/) | 社群运营者 | 会员 | 订阅、内容付费 |
 | [ArcTask](/zh/blog/arctask/) | 服务商 | 居民、企业 | 订单、推广 |
 | [ArcRent](/zh/blog/arcrent/) | 租赁商 | 租客 | 租赁、保险等服务 |
 | [ArcPass](/zh/blog/arcpass/) | 活动主办方 | 参与者 | 门票、活动服务 |
@@ -236,4 +236,4 @@ ArcBlock 的机会，不是再做一个超级应用，而是为"独立应用如�
 
 ---
 
-相关文章：[ArcShop](/zh/blog/arcshop/)、[ArcTask](/zh/blog/arctask/)、[ArcRent](/zh/blog/arcrent/)、[ArcPass](/zh/blog/arcpass/)、[ArcAgent Market](/zh/blog/arcagent-market/)、[ArcTrade](/zh/blog/arctrade/)、[ArcCare](/zh/blog/arccare/)、[ArcLicense](/zh/blog/arclicense/)、[ArcWork](/zh/blog/arcwork/)、[ArcStay（OpenStay）](/zh/blog/openstay-digital-storefront/)、[GLOFTER](/zh/blog/glofter-photography-network/)、[OpenAds](/zh/blog/openads/)、[Open Application Network](/zh/blog/open-application-network/)。
+相关文章：[ArcShop](/zh/blog/arcshop/)、[ArcTask](/zh/blog/arctask/)、[ArcRent](/zh/blog/arcrent/)、[ArcPass](/zh/blog/arcpass/)、[ArcAgent Market](/zh/blog/arcagent-market/)、[ArcTrade](/zh/blog/arctrade/)、[ArcCare](/zh/blog/arccare/)、[ArcLicense](/zh/blog/arclicense/)、[ArcWork](/zh/blog/arcwork/)、[ArcStay（OpenStay）](/zh/blog/openstay-digital-storefront/)、[ArcCircle](/zh/blog/arccircle/)、[GLOFTER](/zh/blog/glofter-photography-network/)、[OpenAds](/zh/blog/openads/)、[Open Application Network](/zh/blog/open-application-network/)。
