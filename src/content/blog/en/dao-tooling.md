@@ -223,4 +223,6 @@ This also echoes the direction of ArcBlock's Open Application Network: applicati
 
 ---
 
+**Follow-up**: Robert Mao challenged this article on X, and I responded in [AI Makes Developers Less Scarce — Governance More Scarce](/en/blog/ai-dao-governance/).
+
 Related reading: [The ArcBlock Ecosystem: From Applications to an Open Business Internet](/en/blog/arcblock-ecosystem/), [Open Application Network: Making Applications Discoverable, Connected, and Composable](/en/blog/open-application-network/), [Code Is No Longer the Moat — Ecosystems Are](/en/blog/code-is-not-the-moat/).

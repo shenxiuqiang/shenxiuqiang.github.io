@@ -224,4 +224,6 @@ AI 解决生产效率，开源解决技术共享，DAO 解决组织协作，经�
 
 ---
 
+**后续讨论**：Robert Mao 在 X 上对本文提出了质疑，我写了[《AI 让开发者不再稀缺，但治理更稀缺：回应 Robert Mao 的 DAO 之问》](/zh/blog/ai-dao-governance/)作为回应。
+
 相关阅读：[ArcBlock 生态：从一个应用到一个开放商业互联网](/zh/blog/arcblock-ecosystem/)、[Open Application Network：让应用被发现、连接和组合](/zh/blog/open-application-network/)、[代码不再是壁垒，生态才是](/zh/blog/code-is-not-the-moat/)。
