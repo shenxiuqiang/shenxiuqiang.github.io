@@ -1,24 +1,25 @@
 ---
 title: 'The ArcBlock Ecosystem: From Applications to an Open Business Internet'
-description: 'ArcBlock’s next phase is not another set of unrelated apps. It is an open business internet where ArcShop, ArcTask, ArcRent, ArcPass, ArcAgent, ArcTrade, ArcCare, ArcLicense, and ArcWork, together with ArcStay, ArcCircle, GLOFTER, ArcBlog, and OpenAds, share identity, connectivity, discovery, and economic mechanisms.'
+description: 'This is the ArcBlock application ecosystem as I am still imagining it: ArcShop, ArcTask, ArcRent, ArcPass, ArcAgent Market, ArcTrade, ArcCare, ArcLicense, and ArcWork, together with ArcStay, ArcCircle, GLOFTER, ArcBlog, and OpenAds, are all still product ideas of mine. This article explains why they might share identity, connectivity, discovery, and economic mechanisms.'
 pubDate: '2026-12-20'
+updatedDate: '2026-12-21'
 tags: ['ArcBlock', 'Open Ecosystem', 'DID Mesh', 'AI Agent']
 cover: '/images/covers/arcblock-ecosystem-en.jpg'
 ---
 
-If you only look at product names, the ArcBlock ecosystem looks crowded: ArcShop, ArcTask, ArcRent, ArcPass, ArcAgent, ArcTrade, ArcCare, ArcLicense, ArcWork, plus ArcStay, ArcCircle, GLOFTER, ArcBlog, and OpenAds already in progress.
+If you only look at product names, this list of ideas looks crowded: ArcShop, ArcTask, ArcRent, ArcPass, ArcAgent Market, ArcTrade, ArcCare, ArcLicense, ArcWork, plus ArcStay, ArcCircle, GLOFTER, ArcBlog, and OpenAds, which are also still ideas.
 
-It is easy to ask: are we building several unrelated DApps at the same time?
+It is easy to ask: does this mean I am thinking about several unrelated DApps at once?
 
-The answer is no. They look like different businesses, but behind them is the same structure: **suppliers own their own nodes, customers discover services through Hubs, identity and reputation and transaction relationships can travel across platforms, and AI agents can participate with authorization.**
+On the surface, yes. But I do not want them to become a set of disconnected products. They look like different businesses, but they can share the same structure: **suppliers own their own nodes, customers discover services through Hubs, identity and reputation and transaction relationships can travel across platforms, and AI agents can participate with authorization.**
 
-What is worth building is not those dozen applications themselves, but the network that connects them.
+What is worth building is not those dozen ideas themselves, but the network that connects them.
 
-> **Note**: This is a strategy discussion based on current product concepts and existing projects. It does not mean all directions are live or settled. The scope, protocols, economic parameters, and development priorities of each application will change as validation proceeds.
+> **Important note**: Every product mentioned in this article is currently only a product idea of mine. It is still at the idea stage, has not been released, and has no final form. All descriptions of features, business models, and technical architecture are target assumptions, not existing products or settled plans.
 
-## 1. These Applications Are Repeating the Same Job
+## 1. These Ideas Are Repeating the Same Job
 
-From ArcShop to ArcTask, from ArcRent to ArcWork, every vertical is solving the same set of problems:
+From ArcShop to ArcTask, from ArcRent to ArcWork, these ideas address different businesses, but if they work, they will all face the same set of questions:
 
 - suppliers need an operating entry point of their own instead of a merchant record in a platform database;
 - customers need to discover, compare, judge credibility, and complete transactions;
@@ -26,13 +27,13 @@ From ArcShop to ArcTask, from ArcRent to ArcWork, every vertical is solving the 
 - identity, credentials, reviews, and service records need to exist independently of any single platform;
 - AI agents need a machine-readable way to discover and call these services.
 
-Only the object changes: ArcShop sells goods, ArcTask provides home services, ArcRent rents equipment, ArcPass issues event credentials, ArcTrade handles procurement, ArcCare provides care, ArcLicense licenses content, and ArcWork matches professionals.
+Only the object differs: in this vision, ArcShop sells goods, ArcTask provides home services, ArcRent rents equipment, ArcPass issues event credentials, ArcTrade handles procurement, ArcCare provides care, ArcLicense licenses content, and ArcWork matches professionals.
 
 If every application builds its own user system, node discovery, payments, reputation, and agent interfaces, the cost is enormous, and we end up with many disconnected islands.
 
 **The value of an ecosystem is not multiple applications under one brand. It is letting them share one identity, connectivity, discovery, and economic foundation.**
 
-## 2. An Application Matrix
+## 2. A Matrix of Ideas
 
 These directions differ in suppliers, customers, and revenue sources, but they all fit on one network map:
 
@@ -50,13 +51,13 @@ These directions differ in suppliers, customers, and revenue sources, but they a
 | ArcLicense | Creators and data holders | Companies and AI developers | Licensing, usage fees |
 | ArcWork | Professionals | Companies and individuals | Project transactions, service fees |
 
-Some projects already in progress are both independent products and parts of this network:
+Other projects, also still ideas, are envisioned as parts of this network:
 
-- **GLOFTER** is an independent studio network for photographers and can work directly with ArcRent for equipment rental, ArcLicense for image licensing, and ArcWork for photography talent matching.
-- **ArcBlog** is a content publishing node that can provide open content and knowledge entry points for projects, creators, and Hubs in the ecosystem.
-- **OpenAds** is an open advertising protocol that can provide promotion channels for application nodes and Hubs without depending on a single advertising platform.
+- **GLOFTER** is envisioned as an independent studio network for photographers and can work directly with ArcRent for equipment rental, ArcLicense for image licensing, and ArcWork for photography talent matching.
+- **ArcBlog** is envisioned as a content publishing node that can provide open content and knowledge entry points for projects, creators, and Hubs in the ecosystem.
+- **OpenAds** is envisioned as an open advertising protocol that can provide promotion channels for application nodes and Hubs without depending on a single advertising platform.
 
-They are not extras outside the matrix; they are services at different layers of the same ecosystem.
+In this vision, they are not extras outside the matrix; they are services at different layers of the same ecosystem.
 
 ## 3. What Does the Ecosystem Share?
 
@@ -85,7 +86,7 @@ Individually, an application's value is "finding a service more conveniently." O
 
 ### 1. Identity and reputation work across applications
 
-A plumber who builds a real service record on ArcTask can take on repair consulting projects on ArcWork, sell tools on ArcShop, or serve small-business maintenance procurement on ArcTrade.
+Imagine a plumber who builds a real service record on ArcTask: he can take on repair consulting projects on ArcWork, sell tools on ArcShop, or serve small-business maintenance procurement on ArcTrade.
 
 If every switch to another application means starting over with registration and reviews, the value of independent nodes shrinks dramatically. **Portable identity and reputation are among the most important reusable assets in the ecosystem.**
 
@@ -134,7 +135,7 @@ This direction is explored in another article: [Open Application Network: Making
 
 An open business ecosystem must answer: who pays, who benefits, and how does it last?
 
-ArcBlock's existing economic tools include NFT Factory and ABT. They can support:
+At the technical level, NFT Factory and ABT are components that could be used to explore the ecosystem economy. They can support:
 
 - registration and participation credentials for application nodes;
 - public identity, version, and ownership records for nodes and applications;
@@ -172,19 +173,19 @@ ArcBlock can be the early builder and maintainer of this infrastructure, but ove
 
 This aligns with our argument in [Code Is No Longer the Moat — Ecosystems Are](/en/blog/code-is-not-the-moat/): as the cost of producing software falls, what becomes scarce is ecosystem collaboration and governance, not code.
 
-## 8. Validate Three Directions First, Not Ten at Once
+## 8. Validate Three Directions First, Not All Ideas at Once
 
 The most common mistake an ecosystem can make is to publish a grand product list, spread resources thin, and make each product shallow.
 
 Priorities are therefore necessary.
 
-The projects with a foundation already — ArcShop, ArcStay, ArcCircle, GLOFTER, ArcBlog, and OpenAds — can continue as existing nodes of the ecosystem. Among the new directions, three are worth validating most:
+Not every one of these ideas should be pursued immediately. If I can only choose a few directions to validate first, I would focus on these three:
 
 1. **ArcTask**: use real local service demand to validate independent service nodes, Hub traffic, and order revenue sharing;
 2. **ArcPass**: use NFT tickets to validate credentials, transfer rules, and the relationship between organizers and users;
 3. **ArcAgent Market**: looking ahead, validate whether agent-to-agent service discovery and transactions are viable.
 
-Other directions — ArcRent, ArcTrade, ArcCare, ArcLicense, ArcWork — can remain product concepts and small-scale experiments, but they should not get equal resources from day one.
+Other directions — ArcRent, ArcTrade, ArcCare, ArcLicense, ArcWork — are also still ideas and can be tested on a small scale later, but they should not all receive equal resources from day one.
 
 This choice does not deny their value. It acknowledges that **an ecosystem first needs a few genuinely working scenarios before network effects can emerge.**
 
@@ -227,7 +228,7 @@ ArcBlock's opportunity is not another super app. It is infrastructure for how in
 - ABT is the economic layer;
 - AI agents are new users and new collaborators.
 
-If these applications can share one identity, reputation, discovery, and distribution system, ArcBlock will be more than a DApp development framework. It can become **infrastructure for an open business internet**.
+If these ideas can share one identity, reputation, discovery, and distribution system, ArcBlock will be more than a DApp development framework. It can become **infrastructure for an open business internet**.
 
 That echoes the simpler conclusion:
 
