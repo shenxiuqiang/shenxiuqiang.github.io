@@ -7,7 +7,7 @@ tags: ['ArcBlock', 'Open Ecosystem', 'DID Mesh', 'AI Agent']
 cover: '/images/covers/arcblock-ecosystem-en.jpg'
 ---
 
-If you only look at product names, this list of ideas looks crowded: ArcShop, ArcTask, ArcRent, ArcPass, ArcAgent Market, ArcTrade, ArcCare, ArcLicense, ArcWork, plus ArcStay, ArcCircle, GLOFTER, ArcBlog, and OpenAds, which are also still ideas.
+If you only look at product names, this list of ideas looks crowded: [ArcShop](/en/blog/arcshop/), [ArcTask](/en/blog/arctask/), [ArcRent](/en/blog/arcrent/), [ArcPass](/en/blog/arcpass/), [ArcAgent Market](/en/blog/arcagent-market/), [ArcTrade](/en/blog/arctrade/), [ArcCare](/en/blog/arccare/), [ArcLicense](/en/blog/arclicense/), [ArcWork](/en/blog/arcwork/), plus [ArcStay](/en/blog/openstay-digital-storefront/), ArcCircle, [GLOFTER](/en/blog/glofter-beta-testing-guide/), ArcBlog, and OpenAds, which are also still ideas.
 
 It is easy to ask: does this mean I am thinking about several unrelated DApps at once?
 
@@ -39,21 +39,21 @@ These directions differ in suppliers, customers, and revenue sources, but they a
 
 | Application | Core suppliers | Core customers | Main revenue or distribution mechanism |
 | --- | --- | --- | --- |
-| ArcShop | Merchants | Buyers | Transactions, service fees |
-| ArcStay | Hotels and homestays | Travelers | Bookings, service fees |
+| [ArcShop](/en/blog/arcshop/) | Merchants | Buyers | Transactions, service fees |
+| [ArcStay](/en/blog/openstay-digital-storefront/) | Hotels and homestays | Travelers | Bookings, service fees |
 | ArcCircle | Community operators | Members | Subscriptions, paid content |
-| ArcTask | Service providers | Residents and businesses | Orders, promotion |
-| ArcRent | Rental businesses | Renters | Rentals, insurance and other services |
-| ArcPass | Event organizers | Attendees | Tickets, event services |
-| ArcAgent Market | Agent developers | Users and other agents | APIs, task calls |
-| ArcTrade | Suppliers | Purchasing companies | Transactions, value-added services |
-| ArcCare | Medical institutions, care agencies, caregivers | Families and individuals | Care services, institutional service fees |
-| ArcLicense | Creators and data holders | Companies and AI developers | Licensing, usage fees |
-| ArcWork | Professionals | Companies and individuals | Project transactions, service fees |
+| [ArcTask](/en/blog/arctask/) | Service providers | Residents and businesses | Orders, promotion |
+| [ArcRent](/en/blog/arcrent/) | Rental businesses | Renters | Rentals, insurance and other services |
+| [ArcPass](/en/blog/arcpass/) | Event organizers | Attendees | Tickets, event services |
+| [ArcAgent Market](/en/blog/arcagent-market/) | Agent developers | Users and other agents | APIs, task calls |
+| [ArcTrade](/en/blog/arctrade/) | Suppliers | Purchasing companies | Transactions, value-added services |
+| [ArcCare](/en/blog/arccare/) | Medical institutions, care agencies, caregivers | Families and individuals | Care services, institutional service fees |
+| [ArcLicense](/en/blog/arclicense/) | Creators and data holders | Companies and AI developers | Licensing, usage fees |
+| [ArcWork](/en/blog/arcwork/) | Professionals | Companies and individuals | Project transactions, service fees |
 
 Other projects, also still ideas, are envisioned as parts of this network:
 
-- **GLOFTER** is envisioned as an independent studio network for photographers and can work directly with ArcRent for equipment rental, ArcLicense for image licensing, and ArcWork for photography talent matching.
+- **[GLOFTER](/en/blog/glofter-beta-testing-guide/)** is envisioned as an independent studio network for photographers and can work directly with ArcRent for equipment rental, ArcLicense for image licensing, and ArcWork for photography talent matching.
 - **ArcBlog** is envisioned as a content publishing node that can provide open content and knowledge entry points for projects, creators, and Hubs in the ecosystem.
 - **OpenAds** is envisioned as an open advertising protocol that can provide promotion channels for application nodes and Hubs without depending on a single advertising platform.
 
@@ -236,4 +236,4 @@ That echoes the simpler conclusion:
 
 ---
 
-This series also includes: [ArcTask: A Decentralized Local Services Network](/en/blog/arctask/), [ArcRent: A Decentralized Rental Network](/en/blog/arcrent/), [ArcPass: A Decentralized Ticketing and Events Network](/en/blog/arcpass/), [ArcAgent Market: A Marketplace for AI Agent Services](/en/blog/arcagent-market/), [ArcTrade: A Decentralized Procurement and Supply Chain Network for SMEs](/en/blog/arctrade/), [ArcCare: A Decentralized Health and Home Care Network](/en/blog/arccare/), [ArcLicense: A Network for Licensing Digital Content and AI Data](/en/blog/arclicense/), [ArcWork: A Decentralized Network for Freelancers and Professionals](/en/blog/arcwork/), and [Open Application Network: Making Applications Discoverable, Connected, and Composable](/en/blog/open-application-network/).
+Related articles: [ArcShop](/en/blog/arcshop/), [ArcTask](/en/blog/arctask/), [ArcRent](/en/blog/arcrent/), [ArcPass](/en/blog/arcpass/), [ArcAgent Market](/en/blog/arcagent-market/), [ArcTrade](/en/blog/arctrade/), [ArcCare](/en/blog/arccare/), [ArcLicense](/en/blog/arclicense/), [ArcWork](/en/blog/arcwork/), [ArcStay (OpenStay)](/en/blog/openstay-digital-storefront/), [GLOFTER](/en/blog/glofter-beta-testing-guide/), and [Open Application Network](/en/blog/open-application-network/).

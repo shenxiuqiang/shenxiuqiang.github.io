@@ -7,7 +7,7 @@ tags: ['ArcBlock', '开放生态', 'DID Mesh', 'AI Agent']
 cover: '/images/covers/arcblock-ecosystem-zh.jpg'
 ---
 
-如果只看产品名称，这份构想清单里有太多东西：ArcShop、ArcTask、ArcRent、ArcPass、ArcAgent Market、ArcTrade、ArcCare、ArcLicense、ArcWork，以及同样处在构想阶段的 ArcStay、ArcCircle、GLOFTER、ArcBlog、OpenAds。
+如果只看产品名称，这份构想清单里有太多东西：[ArcShop](/zh/blog/arcshop/)、[ArcTask](/zh/blog/arctask/)、[ArcRent](/zh/blog/arcrent/)、[ArcPass](/zh/blog/arcpass/)、[ArcAgent Market](/zh/blog/arcagent-market/)、[ArcTrade](/zh/blog/arctrade/)、[ArcCare](/zh/blog/arccare/)、[ArcLicense](/zh/blog/arclicense/)、[ArcWork](/zh/blog/arcwork/)，以及同样处在构想阶段的 [ArcStay](/zh/blog/openstay-digital-storefront/)、ArcCircle、[GLOFTER](/zh/blog/glofter-photography-network/)、ArcBlog、[OpenAds](/zh/blog/openads/)。
 
 很容易产生一个疑问：这是不是同时在构思好几个互不相关的 DApp？
 
@@ -39,23 +39,23 @@ cover: '/images/covers/arcblock-ecosystem-zh.jpg'
 
 | 应用 | 核心供给方 | 核心消费者 | 主要收入或分配机制 |
 | --- | --- | --- | --- |
-| ArcShop | 商家 | 买家 | 交易、服务费 |
-| ArcStay | 酒店、民宿 | 旅客 | 预订、服务费 |
+| [ArcShop](/zh/blog/arcshop/) | 商家 | 买家 | 交易、服务费 |
+| [ArcStay](/zh/blog/openstay-digital-storefront/) | 酒店、民宿 | 旅客 | 预订、服务费 |
 | ArcCircle | 社群运营者 | 会员 | 订阅、内容付费 |
-| ArcTask | 服务商 | 居民、企业 | 订单、推广 |
-| ArcRent | 租赁商 | 租客 | 租赁、保险等服务 |
-| ArcPass | 活动主办方 | 参与者 | 门票、活动服务 |
-| ArcAgent Market | Agent 开发者 | 用户及其他 Agent | API、任务调用 |
-| ArcTrade | 供应商 | 采购企业 | 交易、增值服务 |
-| ArcCare | 医疗机构、护理机构、护理人员 | 家庭与个人 | 照护服务、机构服务费 |
-| ArcLicense | 创作者、数据持有者 | 企业、AI 开发者 | 授权、使用费 |
-| ArcWork | 专业人士 | 企业、个人 | 项目交易、服务费 |
+| [ArcTask](/zh/blog/arctask/) | 服务商 | 居民、企业 | 订单、推广 |
+| [ArcRent](/zh/blog/arcrent/) | 租赁商 | 租客 | 租赁、保险等服务 |
+| [ArcPass](/zh/blog/arcpass/) | 活动主办方 | 参与者 | 门票、活动服务 |
+| [ArcAgent Market](/zh/blog/arcagent-market/) | Agent 开发者 | 用户及其他 Agent | API、任务调用 |
+| [ArcTrade](/zh/blog/arctrade/) | 供应商 | 采购企业 | 交易、增值服务 |
+| [ArcCare](/zh/blog/arccare/) | 医疗机构、护理机构、护理人员 | 家庭与个人 | 照护服务、机构服务费 |
+| [ArcLicense](/zh/blog/arclicense/) | 创作者、数据持有者 | 企业、AI 开发者 | 授权、使用费 |
+| [ArcWork](/zh/blog/arcwork/) | 专业人士 | 企业、个人 | 项目交易、服务费 |
 
 还有一些同样处在构想阶段的项目，它们也被设想为这张网络的组成部分：
 
-- **GLOFTER** 被构想为摄影师的独立工作室网络，可以和 ArcRent 的器材租赁、ArcLicense 的影像授权、ArcWork 的拍摄人才匹配形成直接协同。
+- **[GLOFTER](/zh/blog/glofter-photography-network/)** 被构想为摄影师的独立工作室网络，可以和 ArcRent 的器材租赁、ArcLicense 的影像授权、ArcWork 的拍摄人才匹配形成直接协同。
 - **ArcBlog** 被构想为内容发布节点，可以为生态中的项目、创作者和 Hub 提供开放的内容与知识入口。
-- **OpenAds** 被构想为开放广告协议，可以为应用节点和 Hub 提供不依赖单一广告平台的推广方式。
+- **[OpenAds](/zh/blog/openads/)** 被构想为开放广告协议，可以为应用节点和 Hub 提供不依赖单一广告平台的推广方式。
 
 在设想中，它们不是矩阵之外的附加项，而是同一个生态里不同层次的服务。
 
@@ -236,4 +236,4 @@ ArcBlock 的机会，不是再做一个超级应用，而是为"独立应用如�
 
 ---
 
-本系列还包括：[ArcTask：去中心化本地生活服务网络](/zh/blog/arctask/)、[ArcRent：去中心化租赁网络](/zh/blog/arcrent/)、[ArcPass：去中心化票务与活动网络](/zh/blog/arcpass/)、[ArcAgent Market：AI Agent 服务交易市场](/zh/blog/arcagent-market/)、[ArcTrade：中小企业去中心化采购与供应链网络](/zh/blog/arctrade/)、[ArcCare：去中心化健康服务与家庭照护网络](/zh/blog/arccare/)、[ArcLicense：数字内容与 AI 数据授权交易网络](/zh/blog/arclicense/)、[ArcWork：去中心化自由职业与专业人才网络](/zh/blog/arcwork/)、[Open Application Network：让应用被发现、连接和组合](/zh/blog/open-application-network/)。
+相关文章：[ArcShop](/zh/blog/arcshop/)、[ArcTask](/zh/blog/arctask/)、[ArcRent](/zh/blog/arcrent/)、[ArcPass](/zh/blog/arcpass/)、[ArcAgent Market](/zh/blog/arcagent-market/)、[ArcTrade](/zh/blog/arctrade/)、[ArcCare](/zh/blog/arccare/)、[ArcLicense](/zh/blog/arclicense/)、[ArcWork](/zh/blog/arcwork/)、[ArcStay（OpenStay）](/zh/blog/openstay-digital-storefront/)、[GLOFTER](/zh/blog/glofter-photography-network/)、[OpenAds](/zh/blog/openads/)、[Open Application Network](/zh/blog/open-application-network/)。
