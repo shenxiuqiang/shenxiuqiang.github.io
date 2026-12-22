@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f1e9">
+  <meta name="description" content="非官方概念稿：ArcBlock 开发者文档首页改版设计提案，以任务为入口、以索引代替海报卡片。">
+  <meta name="robots" content="noindex, nofollow">
+  <title>非官方概念稿 · ArcBlock Docs 改版提案</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>try{if(localStorage.getItem('arc-docs-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="concept-notice" role="region" aria-label="非官方概念稿说明">
+    <strong>非官方概念稿</strong> · 基于 ArcBlock 公开文档首页的独立设计提案 · <a href="/zh/blog/arcblock-docs-homepage-redesign/">阅读设计说明</a>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="https://www.arcblock.io/zh/" aria-label="ArcBlock · 首页">
+        <svg width="199" height="56" fill="none" xmlns="http://www.w3.org/2000/svg" color-scheme="light dark" class="brand-svg" viewBox="0 0 199 56">
+
+
+<g clip-path="url(#clip0_4_439)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M72.553 16H68.2639L60 40H62.8192L64.5101 35.0891H76.3067L77.9976 40H80.8168L72.553 16ZM70.4084 17.9593L75.3889 32.4235H65.428L70.4084 17.9593ZM118.974 39.9908V16H130.579C133.719 16 136.263 18.5449 136.263 21.6842V23.4084C136.263 24.9194 135.674 26.2926 134.712 27.3107C136.416 28.2922 137.564 30.1321 137.564 32.24V34.3066C137.564 37.4459 135.019 39.9908 131.88 39.9908H118.974ZM130.839 26.5557H121.5V18.5263H130.579C132.323 18.5263 133.737 19.9402 133.737 21.6842V23.4084C133.737 25.0649 132.462 26.4235 130.839 26.5557ZM121.5 29.0926V37.4645H131.88C133.624 37.4645 135.037 36.0507 135.037 34.3066V32.24C135.037 30.4959 133.624 29.0821 131.88 29.0821L121.5 29.0926ZM144.849 39.9908V16H142.206V39.9908H144.849ZM85.2731 40V22.464H87.8223V24.5972C88.4789 23.4079 89.6865 22.6365 91.0266 22.53C91.1398 22.5227 91.4295 22.5173 91.4295 22.5173C94.8295 22.517 97.5859 25.2733 97.5859 28.6734V28.7405H94.9427V28.6734C94.9427 26.7331 93.3698 25.1602 91.4295 25.1602C89.4892 25.1602 87.9162 26.7331 87.9162 28.6734V40H85.2731ZM112.36 28.1938V28.6613H115.003V28.1938C115.003 25.037 112.444 22.478 109.287 22.478H106.546C103.39 22.478 100.831 25.037 100.831 28.1938V34.275C100.831 37.4317 103.39 39.9908 106.546 39.9908H109.287C112.444 39.9908 115.003 37.4317 115.003 34.275V33.8075H112.36V34.275C112.36 35.972 110.984 37.3477 109.287 37.3477H106.546C104.849 37.3477 103.474 35.972 103.474 34.275V28.1938C103.474 26.4968 104.849 25.1211 106.546 25.1211H109.287C110.984 25.1211 112.36 26.4968 112.36 28.1938ZM155.208 22.478H157.949C161.105 22.478 163.664 25.037 163.664 28.1938V34.275C163.664 37.4317 161.105 39.9908 157.949 39.9908H155.208C152.051 39.9908 149.492 37.4317 149.492 34.275V28.1938C149.492 25.037 152.051 22.478 155.208 22.478ZM152.135 28.1938C152.135 26.4968 153.511 25.1211 155.208 25.1211H157.949C159.646 25.1211 161.021 26.4968 161.021 28.1938V34.275C161.021 35.972 159.646 37.3477 157.949 37.3477H155.208C153.511 37.3477 152.135 35.972 152.135 34.275V28.1938ZM186.772 31.3696V40H184.129V16H186.772V28.7265H190.024L193.736 22.2971H196.788L192.298 30.0729L198.03 40H194.978L189.995 31.3696H186.772ZM178.438 28.1938V28.6613H181.082V28.1938C181.082 25.037 178.522 22.478 175.366 22.478H172.625C169.468 22.478 166.909 25.037 166.909 28.1938V34.275C166.909 37.4317 169.468 39.9908 172.625 39.9908H175.366C178.522 39.9908 181.082 37.4317 181.082 34.275V33.8075H178.438V34.275C178.438 35.972 177.063 37.3477 175.366 37.3477H172.625C170.928 37.3477 169.552 35.972 169.552 34.275V28.1938C169.552 26.4968 170.928 25.1211 172.625 25.1211H175.366C177.063 25.1211 178.438 26.4968 178.438 28.1938Z" class="wordmark" fill="#121319"/>
+<path opacity="0.6" fill-rule="evenodd" clip-rule="evenodd" d="M23.2525 26.4159V27.2819L22.5025 27.715L0.892578 40.1915L1.64264 41.4906L24.0026 28.5811L46.3625 41.4906L47.1126 40.1915L25.5027 27.715L24.7526 27.2819V26.4159V1.46292H23.2525V26.4159Z" fill="url(#paint0_linear_4_439)" style=""/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M24.0019 0L48.0038 13.8575V41.5725L24.0019 55.43L0 41.5725V13.8575L24.0019 0ZM2.25018 14.2905L17.1764 22.9082L24.0019 11.086L30.8274 22.9082L45.7536 14.2905L24.0019 1.73219L2.25018 14.2905ZM46.5037 15.5897L31.5775 24.2073L38.403 36.0295L24.752 43.911V53.2648L46.5037 40.7064V15.5897ZM23.2518 53.2648V43.911L9.60076 36.0295L16.4263 24.2073L1.50012 15.5897V40.7064L23.2518 53.2648ZM17.7254 24.9574L11.65 35.4804L23.2518 42.1788V29.0141V28.148L22.5018 27.715L17.7254 24.9574ZM24.752 42.1788L36.3538 35.4804L30.2784 24.9574L25.502 27.715L24.752 28.148V29.0141V42.1788ZM29.5283 23.6582L24.0019 14.0862L18.4755 23.6582L24.0019 26.8489L29.5283 23.6582Z" fill="url(#paint1_linear_4_439)" style=""/>
+</g>
+<defs>
+<lineargradient id="paint0_linear_4_439" x1="80.3387" y1="20.6154" x2="40.6188" y2="81.8368" gradientunits="userSpaceOnUse">
+<stop stop-color="#4EF1BA"/>
+<stop offset="0.501904" stop-color="#16CED1"/>
+<stop offset="1" stop-color="#3773F2"/>
+</lineargradient>
+<lineargradient id="paint1_linear_4_439" x1="24.0019" y1="-27.715" x2="-30.8596" y2="19.7964" gradientunits="userSpaceOnUse">
+<stop stop-color="#4EF1BA"/>
+<stop offset="0.501904" stop-color="#16CED1"/>
+<stop offset="1" stop-color="#3773F2"/>
+</lineargradient>
+<clippath id="clip0_4_439">
+<rect width="199" height="56" fill="white"/>
+</clippath>
+</defs>
+</svg>
+      </a>
+      <span class="header-divider" aria-hidden="true"></span>
+      <nav class="global-nav" aria-label="主导航">
+        <a href="https://www.arcblock.io/zh/articles/">文章</a>
+        <a href="https://www.arcblock.io/zh/products/">产品</a>
+        <a href="https://www.arcblock.io/zh/events/">活动</a>
+        <a href="https://www.arcblock.io/zh/learn/">学习</a>
+        <a class="is-current" href="https://www.arcblock.io/zh/docs/" aria-current="page">文档</a>
+        <a href="https://www.arcblock.io/zh/glossary/">术语</a>
+        <a href="https://www.arcblock.community/zh/">社区</a>
+      </nav>
+
+      <div class="header-tools">
+        <button class="search-trigger" id="openSearch" type="button" aria-label="搜索文档，快捷键 Command K">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4.2-4.2"></path></svg>
+          <span class="label">搜索文档</span>
+          <kbd>⌘ K</kbd>
+        </button>
+        <button class="icon-button lang-button" type="button" aria-label="切换语言：中文到 English">EN</button>
+        <button class="icon-button theme-button" id="themeToggle" type="button" aria-label="切换深浅色主题" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+        </button>
+        <a class="icon-button github-button" href="https://github.com/arcblock" aria-label="ArcBlock on GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+        </a>
+        <button class="icon-button menu-button" id="menuButton" type="button" aria-label="打开文档导航" aria-expanded="false" aria-controls="docsSidebar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-layout">
+    <aside class="sidebar" id="docsSidebar" aria-label="文档导航">
+      <div class="mobile-menu-head">
+        <span>文档导航</span>
+        <button class="icon-button" id="menuClose" type="button" aria-label="关闭文档导航">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+        </button>
+      </div>
+      <div class="sidebar-top">
+        <div class="sidebar-kicker">Developer docs</div>
+        <p class="sidebar-title">ArcBlock 文档</p>
+        <p class="sidebar-version">ARC 2.0.0-beta.28</p>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="文档目录">
+        <div class="nav-group">
+          <p class="nav-group-title">开始</p>
+          <a class="sidebar-link is-active" href="#top" aria-current="page"><span>文档概览</span></a>
+          <a class="sidebar-link" href="https://www.arcblock.io/zh/docs/blocklets/"><span>Blocklets</span><span class="side-arrow">→</span></a>
+          <a class="sidebar-link" href="https://www.arcblock.io/zh/docs/arc-cli/"><span>ARC CLI</span><span class="side-arrow">→</span></a>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group-title">理解系统</p>
+          <a class="sidebar-link" href="https://www.arcblock.io/zh/docs/architecture/"><span>ARC 架构</span><span class="side-arrow">→</span></a>
+          <a class="sidebar-link" href="https://www.arcblock.io/zh/docs/afs/"><span>AFS</span><span class="side-arrow">→</span></a>
+          <a class="sidebar-link" href="https://www.arcblock.io/zh/docs/aup/"><span>AUP</span><span class="side-arrow">→</span></a>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group-title">构建与参考</p>
+          <a class="sidebar-link" href="https://www.arcblock.io/zh/docs/web-device/"><span>Web Device</span><span class="side-arrow">→</span></a>
+          <a class="sidebar-link" href="https://www.arcblock.io/zh/docs/agent-access/"><span>Agent Access</span><span class="side-arrow">→</span></a>
+          <a class="sidebar-link" href="https://www.arcblock.io/zh/docs/identity-data-spaces/"><span>身份与数据空间</span><span class="side-arrow">→</span></a>
+        </div>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="side-note">
+          <b><span class="pulse-dot" aria-hidden="true"></span>Local-first</b>
+          从本地验证开始，不先依赖远端 server。
+        </div>
+      </div>
+    </aside>
+
+    <main class="docs-main" id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>ArcBlock developer documentation</p>
+          <h1 id="hero-title">从理解，<br>到<span class="accent">动手</span>。</h1>
+          <p class="hero-lede">ArcBlock 官方开发者文档。了解 ARC 如何运行 Blocklet，并从第一行命令开始构建。</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://www.arcblock.io/zh/docs/blocklets/">
+              <span>从 Blocklet 开始</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="btn-quiet" href="https://www.arcblock.io/zh/docs/architecture/">
+              <span>了解系统架构</span>
+              <span class="quiet-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-map" aria-labelledby="map-title">
+          <div class="map-head">
+            <span class="map-title" id="map-title"><i aria-hidden="true"></i>ARC 系统地图</span>
+            <span class="map-count">04 layers / 01 runtime</span>
+          </div>
+          <svg class="system-map" viewBox="0 0 460 400" role="img" aria-labelledby="map-svg-title map-svg-desc">
+            <title id="map-svg-title">ARC 系统地图</title>
+            <desc id="map-svg-desc">四个层级：最底层是 ARC 运行时，其上是 AFS 与身份，再上是 Blocklet，最上层是 AUP、Web Device 与 Agent 三种表面。</desc>
+            <defs>
+              <linearGradient id="mapBlocklet" x1="46" y1="160" x2="305" y2="247" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#23D9B8"></stop>
+                <stop offset="0.52" stop-color="#15C3A5"></stop>
+                <stop offset="1" stop-color="#0B9A88"></stop>
+              </linearGradient>
+              <linearGradient id="mapBase" x1="60" y1="300" x2="285" y2="377" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#124438"></stop>
+                <stop offset="1" stop-color="#08251E"></stop>
+              </linearGradient>
+              <filter id="slabShadow" x="-30%" y="-30%" width="160%" height="190%">
+                <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#06241C" flood-opacity=".14"></feDropShadow>
+              </filter>
+            </defs>
+
+            <g class="map-rail" aria-hidden="true">
+              <line x1="30" y1="20" x2="30" y2="390"></line>
+              <line x1="25" y1="64" x2="34" y2="64"></line>
+              <line x1="25" y1="152" x2="34" y2="152"></line>
+              <line x1="25" y1="240" x2="34" y2="240"></line>
+              <line x1="25" y1="328" x2="34" y2="328"></line>
+              <text x="15" y="67">04</text>
+              <text x="15" y="155">03</text>
+              <text x="15" y="243">02</text>
+              <text x="15" y="331">01</text>
+            </g>
+
+            <g class="system-layer system-layer--arc" filter="url(#slabShadow)">
+              <polygon class="slab-side slab-side--left" points="41,328 172,371 172,387 41,344"></polygon>
+              <polygon class="slab-side slab-side--right" points="303,328 303,344 172,387 172,371"></polygon>
+              <polygon class="slab-top" points="172,285 303,328 172,371 41,328"></polygon>
+              <path class="slab-inner" d="M172 300 271 333 172 362 74 332Z"></path>
+              <text class="slab-kicker" x="172" y="325" text-anchor="middle">ARC</text>
+              <text class="slab-small" x="172" y="341" text-anchor="middle">RUNTIME</text>
+            </g>
+
+            <g class="system-layer system-layer--afs" filter="url(#slabShadow)">
+              <polygon class="slab-side slab-side--left" points="41,240 172,283 172,299 41,256"></polygon>
+              <polygon class="slab-side slab-side--right" points="303,240 303,256 172,299 172,283"></polygon>
+              <polygon class="slab-top" points="172,197 303,240 172,283 41,240"></polygon>
+              <text class="slab-kicker slab-kicker--dark" x="172" y="237" text-anchor="middle">AFS + IDENTITY</text>
+              <text class="slab-small slab-small--dark" x="172" y="253" text-anchor="middle">DATA + TRUST</text>
+            </g>
+
+            <g class="system-layer system-layer--blocklet" filter="url(#slabShadow)">
+              <polygon class="slab-side slab-side--left" points="41,152 172,195 172,211 41,168"></polygon>
+              <polygon class="slab-side slab-side--right" points="303,152 303,168 172,211 172,195"></polygon>
+              <polygon class="slab-top" points="172,109 303,152 172,195 41,152"></polygon>
+              <text class="slab-kicker slab-kicker--dark slab-kicker--blocklet" x="172" y="147" text-anchor="middle">BLOCKLET</text>
+              <text class="slab-small slab-small--dark" x="172" y="163" text-anchor="middle">PACKAGE + INSTANCE</text>
+            </g>
+
+            <g class="system-layer system-layer--surfaces" filter="url(#slabShadow)">
+              <polygon class="slab-side slab-side--left" points="41,64 172,107 172,123 41,80"></polygon>
+              <polygon class="slab-side slab-side--right" points="303,64 303,80 172,123 172,107"></polygon>
+              <polygon class="slab-top" points="172,21 303,64 172,107 41,64"></polygon>
+              <text class="slab-kicker slab-kicker--dark" x="172" y="60" text-anchor="middle">AUP <tspan class="mid-dot">·</tspan> WEB <tspan class="mid-dot">·</tspan> AGENT</text>
+              <text class="slab-small slab-small--dark" x="172" y="76" text-anchor="middle">SURFACES</text>
+            </g>
+
+            <g class="map-menu" aria-hidden="true">
+              <line x1="303" y1="58" x2="322" y2="58"></line>
+              <circle cx="322" cy="58" r="2.2"></circle>
+              <text class="map-menu-k" x="331" y="55">SURFACES</text>
+              <text class="map-menu-v" x="331" y="69">AUP · WEB · AGENT</text>
+
+              <line x1="303" y1="146" x2="322" y2="146"></line>
+              <circle cx="322" cy="146" r="2.2"></circle>
+              <text class="map-menu-k" x="331" y="143">BUILD</text>
+              <text class="map-menu-v" x="331" y="157">BLOCKLET</text>
+
+              <line x1="303" y1="234" x2="322" y2="234"></line>
+              <circle cx="322" cy="234" r="2.2"></circle>
+              <text class="map-menu-k" x="331" y="231">STORE &amp; TRUST</text>
+              <text class="map-menu-v" x="331" y="245">AFS + IDENTITY</text>
+
+              <line x1="303" y1="322" x2="322" y2="322"></line>
+              <circle cx="322" cy="322" r="2.2"></circle>
+              <text class="map-menu-k" x="331" y="319">RUN</text>
+              <text class="map-menu-v" x="331" y="333">ARC</text>
+            </g>
+          </svg>
+        </figure>
+
+        <div class="mobile-map" aria-label="ARC 系统地图，自底向上">
+          <div class="mobile-map-head">
+            <span>ARC 系统地图</span>
+            <span>04 layers / 01 runtime</span>
+          </div>
+          <div class="mm-row mm-row--surface">
+            <span class="mm-num">04</span>
+            <span class="mm-copy"><b>AUP · Web Device · Agent</b><small>界面与能力表面</small></span>
+            <span class="mm-role">Surface</span>
+          </div>
+          <div class="mm-row mm-row--blocklet">
+            <span class="mm-num">03</span>
+            <span class="mm-copy"><b>Blocklet</b><small>Package + Instance</small></span>
+            <span class="mm-role">Build</span>
+          </div>
+          <div class="mm-row mm-row--afs">
+            <span class="mm-num">02</span>
+            <span class="mm-copy"><b>AFS + Identity</b><small>Data + Trust</small></span>
+            <span class="mm-role">Store</span>
+          </div>
+          <div class="mm-row mm-row--arc">
+            <span class="mm-num">01</span>
+            <span class="mm-copy"><b>ARC Runtime</b><small>Agentic Realm Computer</small></span>
+            <span class="mm-role">Run</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="quickstart" id="quickstart" aria-labelledby="quickstart-title">
+        <div class="section-head">
+          <div>
+            <p class="section-code"><span>01</span><span class="code-line"></span>QUICKSTART</p>
+            <h2 id="quickstart-title">先跑起来，再理解。</h2>
+          </div>
+          <p class="section-sub">用 ARC CLI 创建一个最小 Blocklet，并在本地运行。</p>
+        </div>
+
+        <div class="quickstart-grid">
+          <div class="quickstart-copy">
+            <p>不用先搭好一整套环境。ARC 的本地路径允许你从源码开始，验证声明与运行时契约，再走到下一步。</p>
+            <ol class="path">
+              <li>
+                <span class="path-num">01</span>
+                <span><strong>创建</strong><small>用 minimal-app recipe 开始</small></span>
+              </li>
+              <li>
+                <span class="path-num">02</span>
+                <span><strong>校验</strong><small>让声明与运行时契约对齐</small></span>
+              </li>
+              <li>
+                <span class="path-num">03</span>
+                <span><strong>运行</strong><small>在 localhost 上看到结果</small></span>
+              </li>
+            </ol>
+            <a class="text-link" href="https://www.arcblock.io/zh/docs/blocklets/"><span>读完整的 Blocklets 入门</span><span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="terminal" role="group" aria-label="在本地创建并运行第一个 Blocklet 的终端命令">
+            <div class="terminal-top">
+              <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="terminal-label">ARC CLI <span>/</span> LOCAL</span>
+              <span class="terminal-tag">minimal-app</span>
+            </div>
+            <div class="terminal-body">
+<pre><span class="t-line"><span class="t-prompt">$</span> <span class="t-arc">arc</span> blocklet create ./my-app \
+    <span class="t-flag">--recipe</span> minimal-app <span class="t-flag">--name</span> my-app</span>
+<span class="t-line"><span class="t-prompt">$</span> <span class="t-arc">arc</span> dsl validate ./my-app</span>
+<span class="t-line"><span class="t-prompt">$</span> <span class="t-arc">arc</span> service start <span class="t-flag">--blocklet</span> ./my-app \
+    <span class="t-flag">--port</span> 4939</span>
+<span class="t-line t-output"><span class="t-dot">●</span> <span class="t-url">http://my-app.localhost:4939/</span></span>
+
+<span class="t-line t-comment"># 本地优先：不需要远程 server</span></pre>
+            </div>
+            <div class="terminal-foot">
+              <span>示例取自 Blocklets › 入门</span>
+              <span>ARC 2.0.0-beta.28</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="docs-index" id="docs-index" aria-labelledby="index-title">
+        <div class="section-head">
+          <div>
+            <p class="section-code"><span>02</span><span class="code-line"></span>DOCUMENT INDEX</p>
+            <h2 id="index-title">按体系，找到下一篇。</h2>
+          </div>
+          <p class="section-sub">从构建、系统到参考，按主题浏览全部文档。</p>
+        </div>
+
+        <div class="index-grid">
+          <div class="index-col">
+            <div class="index-col-head">
+              <div>
+                <span class="col-index">01 / BUILD</span>
+                <h3>构建应用</h3>
+              </div>
+              <span class="index-count">3 篇</span>
+            </div>
+            <a class="doc-item" id="doc-blocklets" href="https://www.arcblock.io/zh/docs/blocklets/" data-doc>
+              <span class="doc-num">01</span>
+              <span class="doc-copy"><span class="doc-title">Blocklets</span><span class="doc-desc">Package 与 Instance、本地运行、manifest 与发布边界。</span></span>
+              <span class="doc-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="doc-item" id="doc-web-device" href="https://www.arcblock.io/zh/docs/web-device/" data-doc>
+              <span class="doc-num">02</span>
+              <span class="doc-copy"><span class="doc-title">Web Device</span><span class="doc-desc">用 ARC Web Device 构建静态站点与媒体体验。</span></span>
+              <span class="doc-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="doc-item" id="doc-agent-access" href="https://www.arcblock.io/zh/docs/agent-access/" data-doc>
+              <span class="doc-num">03</span>
+              <span class="doc-copy"><span class="doc-title">Agent Access</span><span class="doc-desc">外部 Agent 如何发现、连接并调用一个 Blocklet。</span></span>
+              <span class="doc-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="index-col">
+            <div class="index-col-head">
+              <div>
+                <span class="col-index">02 / SYSTEM</span>
+                <h3>理解系统</h3>
+              </div>
+              <span class="index-count">3 篇</span>
+            </div>
+            <a class="doc-item" id="doc-architecture" href="https://www.arcblock.io/zh/docs/architecture/" data-doc>
+              <span class="doc-num">04</span>
+              <span class="doc-copy"><span class="doc-title">ARC 架构</span><span class="doc-desc">AFS、AUP、Web Device、Blocklet 与身份的完整地图。</span></span>
+              <span class="doc-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="doc-item" id="doc-afs" href="https://www.arcblock.io/zh/docs/afs/" data-doc>
+              <span class="doc-num">05</span>
+              <span class="doc-copy"><span class="doc-title">AFS</span><span class="doc-desc">ARC 里 AFS 的路径、provider、能力与查询契约。</span></span>
+              <span class="doc-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="doc-item" id="doc-aup" href="https://www.arcblock.io/zh/docs/aup/" data-doc>
+              <span class="doc-num">06</span>
+              <span class="doc-copy"><span class="doc-title">AUP</span><span class="doc-desc">页面、事件和 primitive 的语义界面契约。</span></span>
+              <span class="doc-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="index-col">
+            <div class="index-col-head">
+              <div>
+                <span class="col-index">03 / REFERENCE</span>
+                <h3>工具与参考</h3>
+              </div>
+              <span class="index-count">3 篇</span>
+            </div>
+            <a class="doc-item" id="doc-cli" href="https://www.arcblock.io/zh/docs/arc-cli/" data-doc>
+              <span class="doc-num">07</span>
+              <span class="doc-copy"><span class="doc-title">ARC CLI</span><span class="doc-desc">在终端里创建、校验、构建和运行 Blocklet。</span></span>
+              <span class="doc-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="doc-item" id="doc-identity" href="https://www.arcblock.io/zh/docs/identity-data-spaces/" data-doc>
+              <span class="doc-num">08</span>
+              <span class="doc-copy"><span class="doc-title">身份与数据空间</span><span class="doc-desc">按 DID 划分的存储、会话视图与验证边界。</span></span>
+              <span class="doc-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="doc-item" id="doc-media" href="https://www.arcblock.io/zh/docs/media-assets/" data-doc>
+              <span class="doc-num">09</span>
+              <span class="doc-copy"><span class="doc-title">媒体资源</span><span class="doc-desc">ArcBlock 与 DID 的官方标识、组合和配色。</span></span>
+              <span class="doc-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="index-foot">
+          <span>正在找更早的内容？</span>
+          <a href="https://www.arcblock.io/zh/docs-legacy/">浏览从上一代站点迁移过来的文档 <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 56" width="30" height="36" aria-hidden="true"><path opacity="0.6" fill-rule="evenodd" clip-rule="evenodd" d="M23.2525 26.4159V27.2819L22.5025 27.715L0.892578 40.1915L1.64264 41.4906L24.0026 28.5811L46.3625 41.4906L47.1126 40.1915L25.5027 27.715L24.7526 27.2819V26.4159V1.46292H23.2525V26.4159Z" fill="url(#paint0_linear_4_439)" style=""/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M24.0019 0L48.0038 13.8575V41.5725L24.0019 55.43L0 41.5725V13.8575L24.0019 0ZM2.25018 14.2905L17.1764 22.9082L24.0019 11.086L30.8274 22.9082L45.7536 14.2905L24.0019 1.73219L2.25018 14.2905ZM46.5037 15.5897L31.5775 24.2073L38.403 36.0295L24.752 43.911V53.2648L46.5037 40.7064V15.5897ZM23.2518 53.2648V43.911L9.60076 36.0295L16.4263 24.2073L1.50012 15.5897V40.7064L23.2518 53.2648ZM17.7254 24.9574L11.65 35.4804L23.2518 42.1788V29.0141V28.148L22.5018 27.715L17.7254 24.9574ZM24.752 42.1788L36.3538 35.4804L30.2784 24.9574L25.502 27.715L24.752 28.148V29.0141V42.1788ZM29.5283 23.6582L24.0019 14.0862L18.4755 23.6582L24.0019 26.8489L29.5283 23.6582Z" fill="url(#paint1_linear_4_439)" style=""/>
+</svg>
+        </span>
+        <div>
+          <strong>ArcBlock</strong>
+          <p>为人与 AI Agent 构建的计算平台。</p>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="页脚导航">
+        <a href="https://github.com/arcblock">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://x.com/ArcBlock_io">X <span aria-hidden="true">↗</span></a>
+        <a href="https://www.arcblock.io/zh/docs/">文档</a>
+        <a href="https://www.arcblock.io/zh/publications/">出版物</a>
+      </nav>
+      <p class="footer-meta">© 2026 ArcBlock · 本站运行于 ARC</p>
+    </div>
+  </footer>
+
+  <dialog class="search-dialog" id="searchDialog" aria-labelledby="searchTitle">
+    <div class="search-dialog-head">
+      <label class="search-input-wrap" for="searchInput">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4.2-4.2"></path></svg>
+        <input id="searchInput" type="search" placeholder="搜索文档、概念与命令…" autocomplete="off" spellcheck="false">
+      </label>
+      <button class="search-close" id="closeSearch" type="button">ESC</button>
+    </div>
+    <div class="search-dialog-body">
+      <p class="search-label" id="searchHint">所有文档</p>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+    <div class="search-dialog-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+      <span><kbd>↵</kbd> 打开</span>
+      <span><kbd>esc</kbd> 关闭</span>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
