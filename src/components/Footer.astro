@@ -19,7 +19,7 @@ const year = new Date().getFullYear();
 		<p class="links">
 			<a href={localizePath(lang, '/rss.xml')}>RSS</a>
 			<span aria-hidden="true">·</span>
-			<a href={localizePath(lang, '/tip/')}>{t.footer.tip}</a>
+			<a href={`${localizePath(lang, '/tip/')}?utm_source=footer&utm_medium=link`}>{t.footer.tip}</a>
 			<span aria-hidden="true">·</span>
 			<a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">GitHub</a>
 			<span aria-hidden="true">·</span>

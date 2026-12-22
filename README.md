@@ -26,7 +26,7 @@ npm run preview # 预览构建产物
 
 - 中文：<https://shenxiuqiang.github.io/zh/tip/>，英文：<https://shenxiuqiang.github.io/en/tip/>；`/tip/` 会跳到中文页。
 - 页面文案在 `src/data/tipCopy.ts`，打赏地址、起算月份和动态月份计算在 `src/utils/tip.ts`。
-- 头图和页内二维码在 `public/images/tip/`，换地址或页面 URL 后运行 `npm run tip:qr` 重新生成二维码；`og-tip-zh.png` / `og-tip-en.png` 是 1200×630 的 X 分享图。
+- 头图、页内二维码和分享海报在 `public/images/tip/`，换地址或页面 URL 后运行 `npm run tip:qr` 重新生成二维码；`og-tip-*.png` 是 1200×630 的 X 分享图，`poster-tip-*.png` 是 1080×1350 的朋友圈海报。
 - 每篇文章末尾的入口由 `src/components/ArticleTip.astro` 提供，文章布局会自动引用，新文章不用手动加。
 
 ## 写一篇新文章

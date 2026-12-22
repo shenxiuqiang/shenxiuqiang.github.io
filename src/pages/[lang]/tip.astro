@@ -4,6 +4,7 @@ import { localizePath } from '../../i18n/utils';
 import { tipCopy } from '../../data/tipCopy';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getUnemployedMonths, TIP_ADDRESS, TIP_SINCE } from '../../utils/tip';
+import { getPosts } from '../../utils/posts';
 
 export function getStaticPaths() {
 	return LOCALES.map((lang) => ({ params: { lang } }));
@@ -12,8 +13,10 @@ export function getStaticPaths() {
 const { lang } = Astro.params as { lang: Lang };
 const c = tipCopy[lang];
 const months = getUnemployedMonths();
+const articleCount = (await getPosts(lang)).length;
 const other: Lang = lang === 'zh' ? 'en' : 'zh';
 const altUrl = localizePath(other, '/tip');
+const blogUrl = localizePath(lang, '/blog/');
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 const [shareBefore, shareAfter] = c.shareCopyTemplate.split('{months}');
 const shareText = c.shareCopyTemplate.replace('{months}', String(months));
@@ -71,6 +74,8 @@ const allSnow = [...snowflakes, ...cloudSnow];
 		data-msg-address-error={c.addressCopyError}
 		data-msg-share-copied={c.shareCopied}
 		data-msg-share-error={c.shareCopyError}
+		data-msg-page-copied={c.shareLinkCopied}
+		data-msg-page-error={c.shareLinkError}
 	>
 		<!-- 头图：左边是坦白与暗语，右边是这张打赏页自己的二维码 -->
 		<section class="tp-hero" aria-labelledby="tip-title">
@@ -179,13 +184,23 @@ const allSnow = [...snowflakes, ...cloudSnow];
 						}
 					</div>
 					<p class="tp-poem-foot">{c.poemFoot}</p>
+					<div class="tp-hero-actions">
+						<a class="tp-hero-cta tp-hero-cta-primary" href="#tip">
+							<span>{c.heroTipCta}</span>
+							<span aria-hidden="true">↓</span>
+						</a>
+						<a class="tp-hero-cta tp-hero-cta-secondary" href="#share">
+							<span>{c.heroShareCta}</span>
+							<span aria-hidden="true">↗</span>
+						</a>
+					</div>
 				</div>
 
 				<aside class="tp-qr-card" aria-label={c.heroQrTitle}>
 					<span class="tp-tape" aria-hidden="true"></span>
 					<div class="tp-qr-head">
 						<span>{c.heroQrLabel}</span>
-						<span>TIP JAR · 001</span>
+						<span>{c.heroQrMark}</span>
 					</div>
 					<div class="tp-qr-frame">
 						<img
@@ -197,14 +212,16 @@ const allSnow = [...snowflakes, ...cloudSnow];
 					</div>
 					<p class="tp-qr-title">{c.heroQrTitle}</p>
 					<p class="tp-qr-hint">{c.heroQrHint}</p>
+					<p class="tp-qr-wait">
+						<span class="tp-qr-wait-dot" aria-hidden="true"></span>
+						<span>
+							{c.heroWaitBefore} <strong data-tip-months>{months}</strong> {c.heroWaitAfter}
+						</span>
+					</p>
 					<span class="tp-qr-url">{pageUrl.replace(/^https?:\/\//, '')}</span>
 					<span class="tp-seal" aria-hidden="true">赏</span>
 				</aside>
 			</div>
-			<a class="tp-scroll" href="#confession">
-				<span>{c.scrollHint}</span>
-				<span aria-hidden="true">↓</span>
-			</a>
 		</section>
 
 		<!-- 01 / 现状：动态月份是这一屏的主角 -->
@@ -291,7 +308,7 @@ const allSnow = [...snowflakes, ...cloudSnow];
 							<p class="tp-pay-note">
 								{c.addressNote.map((line) => <span>{line}</span>)}
 							</p>
-							<ul class="tp-tag-list" aria-label="支持类型">
+							<ul class="tp-tag-list" aria-label={lang === 'zh' ? '支持类型' : 'Supported assets'}>
 								{c.addressTags.map((tag) => <li>{tag}</li>)}
 							</ul>
 							<p class="tp-pay-qr-note">{c.addressQrCaption}</p>
@@ -344,8 +361,11 @@ const allSnow = [...snowflakes, ...cloudSnow];
 						<button class="tp-btn tp-btn-ghost" type="button" data-copy-share>
 							<span data-copy-label>{c.shareCopy}</span>
 						</button>
+						<button class="tp-btn tp-btn-ghost" type="button" data-copy-page>
+							<span data-copy-label>{c.shareLinkCopy}</span>
+						</button>
 					</div>
-					<a class="tp-poster-link" href={c.heroImage} download>
+					<a class="tp-poster-link" href={c.posterImage} download>
 						<span aria-hidden="true">↓</span>
 						<span>{c.savePoster}</span>
 					</a>
@@ -354,9 +374,21 @@ const allSnow = [...snowflakes, ...cloudSnow];
 			<p class="tp-share-footnote">{c.shareFootnote}</p>
 		</section>
 
+		<section class="tp-writing" aria-labelledby="tp-writing-title">
+			<div class="tp-writing-copy">
+				<p class="tp-eyebrow">{c.writingEyebrow}</p>
+				<h2 id="tp-writing-title">{c.writingTitle}</h2>
+				<p class="tp-writing-body">{c.writingBody}</p>
+			</div>
+			<a class="tp-writing-link" href={blogUrl}>
+				<span class="tp-writing-count">{articleCount}</span>
+				<span class="tp-writing-unit">{c.writingUnit}</span>
+				<span class="tp-writing-cta">{c.backToWriting} <span aria-hidden="true">↗</span></span>
+			</a>
+		</section>
+
 		<div class="tp-page-foot">
 			<p>{c.pageFootnote}</p>
-			<a href={localizePath(lang, '/blog/')}>{c.backToWriting} <span aria-hidden="true">→</span></a>
 		</div>
 		<div class="tp-toast" role="status" aria-live="polite" data-tip-toast></div>
 	</div>
@@ -432,6 +464,23 @@ const allSnow = [...snowflakes, ...cloudSnow];
 			showToast(message);
 			copyShare.classList.toggle('is-error', !ok);
 			window.setTimeout(() => copyShare.classList.remove('is-error'), 2200);
+		});
+
+		const copyPageLink = root.querySelector<Copyable>('[data-copy-page]');
+		copyPageLink?.addEventListener('click', async () => {
+			const label = copyPageLink.querySelector<HTMLElement>('[data-copy-label]');
+			const ok = await copyText(dataset.shareUrl ?? window.location.href);
+			const message = ok ? (dataset.msgPageCopied ?? '') : (dataset.msgPageError ?? '');
+			if (label && ok) {
+				const old = label.textContent ?? '';
+				label.textContent = message;
+				window.setTimeout(() => {
+					label.textContent = old;
+				}, 2200);
+			}
+			showToast(message);
+			copyPageLink.classList.toggle('is-error', !ok);
+			window.setTimeout(() => copyPageLink.classList.remove('is-error'), 2200);
 		});
 
 		// 月份由访客打开页面时的日期重新计算，页面静态构建后不会僵在旧月份。
@@ -706,6 +755,63 @@ const allSnow = [...snowflakes, ...cloudSnow];
 		letter-spacing: 0.04em;
 	}
 
+	.tp-hero-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.65rem;
+		align-items: center;
+		margin-top: 1.55rem;
+	}
+
+	.tp-hero-cta {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.55rem;
+		min-height: 42px;
+		padding: 0.5rem 0.95rem;
+		border: 1px solid transparent;
+		border-radius: 2px;
+		font-family: var(--font-head);
+		font-size: 0.82rem;
+		font-weight: 650;
+		letter-spacing: 0.01em;
+		line-height: 1.3;
+		transition:
+			transform 0.15s ease,
+			background 0.15s ease,
+			border-color 0.15s ease;
+	}
+
+	.tp-hero-cta:hover {
+		text-decoration: none;
+		transform: translateY(-1px);
+	}
+
+	.tp-hero-cta-primary {
+		border-color: #f0c57b;
+		color: #142019;
+		background: #f0c57b;
+	}
+
+	.tp-hero-cta-primary:hover {
+		border-color: #ffda9c;
+		color: #142019;
+		background: #ffda9c;
+	}
+
+	.tp-hero-cta-secondary {
+		border-color: rgba(244, 233, 212, 0.34);
+		color: #f4e9d4;
+		background: rgba(244, 233, 212, 0.04);
+	}
+
+	.tp-hero-cta-secondary:hover {
+		border-color: rgba(244, 233, 212, 0.64);
+		color: #fff6e5;
+		background: rgba(244, 233, 212, 0.1);
+	}
+
 	.tp-qr-card {
 		position: relative;
 		justify-self: end;
@@ -785,6 +891,34 @@ const allSnow = [...snowflakes, ...cloudSnow];
 		letter-spacing: 0.04em;
 	}
 
+	.tp-qr-wait {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.42rem;
+		margin: 0.5rem 0 0;
+		color: rgba(28, 44, 32, 0.7);
+		font-family: var(--font-mono);
+		font-size: 0.6rem;
+		letter-spacing: 0.01em;
+		line-height: 1.45;
+	}
+
+	.tp-qr-wait strong {
+		color: #9d3a25;
+		font-size: 0.7rem;
+		font-weight: 700;
+	}
+
+	.tp-qr-wait-dot {
+		width: 5px;
+		height: 5px;
+		flex: 0 0 5px;
+		border-radius: 50%;
+		background: #b84b32;
+		box-shadow: 0 0 0 3px rgba(184, 75, 50, 0.12);
+	}
+
 	.tp-qr-url {
 		display: block;
 		margin-top: 0.78rem;
@@ -823,41 +957,6 @@ const allSnow = [...snowflakes, ...cloudSnow];
 		position: absolute;
 		inset: 4px;
 		border: 1px solid #a73d2c;
-	}
-
-	.tp-scroll {
-		position: relative;
-		z-index: 2;
-		display: inline-flex;
-		gap: 0.75rem;
-		align-items: center;
-		margin: 0 clamp(1.6rem, 5vw, 4.8rem);
-		padding-bottom: 1.3rem;
-		color: rgba(236, 224, 201, 0.6);
-		font-family: var(--font-mono);
-		font-size: 0.68rem;
-		letter-spacing: 0.045em;
-		line-height: 1.4;
-	}
-
-	.tp-scroll:hover {
-		color: #f4d196;
-		text-decoration: none;
-	}
-
-	.tp-scroll span:last-child {
-		display: inline-block;
-		animation: tp-nudge 1.8s ease-in-out infinite;
-	}
-
-	@keyframes tp-nudge {
-		0%,
-		100% {
-			transform: translateY(-2px);
-		}
-		50% {
-			transform: translateY(3px);
-		}
 	}
 
 	/* ---------- 通用章节 ---------- */
@@ -1462,7 +1561,7 @@ const allSnow = [...snowflakes, ...cloudSnow];
 	}
 
 	.tp-btn-primary {
-		flex: 1 1 135px;
+		flex: 1 1 105px;
 		color: #f8edd7;
 		background: #18271d;
 	}
@@ -1473,7 +1572,7 @@ const allSnow = [...snowflakes, ...cloudSnow];
 	}
 
 	.tp-btn-ghost {
-		flex: 1 1 135px;
+		flex: 1 1 105px;
 		color: #263628;
 		background: transparent;
 	}
@@ -1510,6 +1609,94 @@ const allSnow = [...snowflakes, ...cloudSnow];
 		color: rgba(255, 237, 208, 0.52);
 		font-size: 0.7rem;
 		line-height: 1.7;
+	}
+
+	.tp-writing {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) auto;
+		gap: clamp(2rem, 5vw, 5rem);
+		align-items: center;
+		margin-top: clamp(3.4rem, 6vw, 5rem);
+		padding: clamp(2rem, 4vw, 3.2rem) clamp(0.15rem, 1.4vw, 1.1rem) 0;
+		border-top: 1px solid var(--border);
+	}
+
+	.tp-writing h2 {
+		max-width: 720px;
+		margin: 0.55rem 0 0.85rem;
+		font-family: var(--tp-display);
+		font-size: clamp(2rem, 3.7vw, 3.1rem);
+		font-weight: 600;
+		letter-spacing: -0.045em;
+		line-height: 1.27;
+		text-wrap: balance;
+	}
+
+	.tp-page.lang-en .tp-writing h2 {
+		max-width: 780px;
+		font-size: clamp(1.9rem, 3.4vw, 2.9rem);
+		letter-spacing: -0.05em;
+	}
+
+	.tp-writing-body {
+		max-width: 580px;
+		margin: 0;
+		color: var(--text-soft);
+		font-size: 0.96rem;
+		line-height: 1.85;
+	}
+
+	.tp-writing-link {
+		display: grid;
+		grid-template-columns: auto 1fr;
+		column-gap: 0.65rem;
+		align-items: end;
+		min-width: 215px;
+		padding-left: clamp(1.3rem, 3vw, 2.5rem);
+		border-left: 1px solid var(--border);
+		color: var(--text);
+	}
+
+	.tp-writing-link:hover {
+		color: var(--text);
+		text-decoration: none;
+	}
+
+	.tp-writing-count {
+		grid-row: 1;
+		color: var(--tp-cinnabar);
+		font-family: var(--tp-display);
+		font-size: clamp(4rem, 6.5vw, 5.7rem);
+		font-weight: 600;
+		letter-spacing: -0.07em;
+		line-height: 0.8;
+		transition: color 0.15s ease;
+	}
+
+	.tp-writing-unit {
+		align-self: end;
+		padding-bottom: 0.15rem;
+		color: var(--text-soft);
+		font-family: var(--font-mono);
+		font-size: 0.7rem;
+		letter-spacing: 0.02em;
+		line-height: 1.4;
+	}
+
+	.tp-writing-cta {
+		grid-column: 1 / -1;
+		margin-top: 1rem;
+		color: var(--tp-cinnabar);
+		font-family: var(--font-mono);
+		font-size: 0.76rem;
+		font-weight: 600;
+		letter-spacing: 0.025em;
+		line-height: 1.5;
+		transition: color 0.15s ease;
+	}
+
+	.tp-writing-link:hover .tp-writing-cta {
+		color: var(--text);
 	}
 
 	.tp-page-foot {
@@ -1611,6 +1798,8 @@ const allSnow = [...snowflakes, ...cloudSnow];
 
 		.tp-kicker {
 			margin-bottom: 2rem;
+			font-size: 0.57rem;
+			letter-spacing: 0.065em;
 		}
 
 		.tp-hero h1 {
@@ -1638,6 +1827,7 @@ const allSnow = [...snowflakes, ...cloudSnow];
 				'head head'
 				'qr title'
 				'qr hint'
+				'qr wait'
 				'url url';
 			column-gap: 1rem;
 			row-gap: 0.15rem;
@@ -1673,6 +1863,12 @@ const allSnow = [...snowflakes, ...cloudSnow];
 			text-align: left;
 		}
 
+		.tp-qr-wait {
+			grid-area: wait;
+			justify-content: flex-start;
+			margin-top: 0.3rem;
+		}
+
 		.tp-qr-url {
 			grid-area: url;
 			margin-top: 0.65rem;
@@ -1684,11 +1880,6 @@ const allSnow = [...snowflakes, ...cloudSnow];
 		.tp-seal {
 			right: -10px;
 			bottom: -16px;
-		}
-
-		.tp-scroll {
-			margin: 0 1.25rem;
-			padding-bottom: 1.15rem;
 		}
 
 		.tp-section {
@@ -1748,6 +1939,20 @@ const allSnow = [...snowflakes, ...cloudSnow];
 			transform: none;
 		}
 
+		.tp-writing {
+			grid-template-columns: 1fr;
+			gap: 1.8rem;
+			padding-top: 2rem;
+		}
+
+		.tp-writing-link {
+			min-width: 0;
+			padding-top: 1.4rem;
+			padding-left: 0;
+			border-top: 1px solid var(--border);
+			border-left: 0;
+		}
+
 		.tp-page-foot {
 			flex-direction: column;
 			align-items: flex-start;
@@ -1755,19 +1960,17 @@ const allSnow = [...snowflakes, ...cloudSnow];
 	}
 
 	@media (max-width: 480px) {
-		.tp-page.lang-en .tp-qr-card {
-			display: block;
+		.tp-page.lang-en .tp-qr-title {
+			font-size: 0.84rem;
 		}
 
-		.tp-page.lang-en .tp-qr-frame {
-			width: 80%;
-			margin: 0.8rem auto 0.7rem;
+		.tp-page.lang-en .tp-qr-wait {
+			gap: 0.28rem;
+			font-size: 0.53rem;
 		}
 
-		.tp-page.lang-en .tp-qr-title,
-		.tp-page.lang-en .tp-qr-hint,
-		.tp-page.lang-en .tp-qr-url {
-			text-align: center;
+		.tp-page.lang-en .tp-qr-wait strong {
+			font-size: 0.64rem;
 		}
 
 		.tp-month-number {
@@ -1801,8 +2004,7 @@ const allSnow = [...snowflakes, ...cloudSnow];
 	}
 
 	@media (prefers-reduced-motion: reduce) {
-		.tp-snowfield i,
-		.tp-scroll span:last-child {
+		.tp-snowfield i {
 			animation: none;
 		}
 
@@ -1811,7 +2013,8 @@ const allSnow = [...snowflakes, ...cloudSnow];
 		}
 
 		.tp-toast,
-		.tp-btn {
+		.tp-btn,
+		.tp-hero-cta {
 			transition: none;
 		}
 	}

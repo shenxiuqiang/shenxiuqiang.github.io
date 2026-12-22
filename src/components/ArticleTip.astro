@@ -8,6 +8,7 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = useTranslations(lang);
+const tipHref = `${localizePath(lang, '/tip/')}?utm_source=article&utm_medium=tip_cta&utm_campaign=open_letter`;
 ---
 
 <aside class="article-tip" aria-label={t.articleTip.cta}>
@@ -16,7 +17,7 @@ const t = useTranslations(lang);
 		<p class="tip-eyebrow">{t.articleTip.eyebrow}</p>
 		<p class="tip-line">{t.articleTip.line}</p>
 	</div>
-	<a class="tip-link" href={localizePath(lang, '/tip/')}>
+	<a class="tip-link" href={tipHref}>
 		<span class="tip-link-main">{t.articleTip.cta} <span aria-hidden="true">→</span></span>
 		<span class="tip-link-wish">{t.articleTip.wish}</span>
 	</a>
