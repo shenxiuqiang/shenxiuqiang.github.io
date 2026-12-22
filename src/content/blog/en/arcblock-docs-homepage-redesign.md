@@ -104,7 +104,7 @@ Scroll down and you reach the document index that should have been visible from 
 
 ![The full desktop concept: Quickstart and the three-column document index.](/images/posts/arcblock-docs-homepage-redesign/after-desktop.webp)
 
-Typography now has a clear division of labor: serif for display, sans-serif for interface and body, mono for commands, version numbers, numbers, and annotations. In color, warm paper is the background and teal is reserved for what matters. **Hierarchy comes from contrast of role, not from very light gray text.** A dark theme is included, but it is another rendering of the same hierarchy, not the point of the redesign.
+Typography now has a clear division of labor: serif for display, sans-serif for interface and body, mono for commands, version numbers, numbers, and annotations. In color, warm paper is the background and teal is reserved for what matters. **Hierarchy comes from contrast of role, not from very light gray text.** A dark theme is included, but it is another rendering of the same hierarchy, not the point of the redesign ([see the dark theme](/images/posts/arcblock-docs-homepage-redesign/dark.webp)).
 
 Mobile does not crush three columns into two. It rebuilds the order: the system map becomes four horizontal layer bars, the Quickstart becomes horizontal steps, and the index becomes a single column — same reading order as desktop. The first screen needs one primary button and one text link.
 
