@@ -22,6 +22,13 @@ npm run build   # 构建到 dist/
 npm run preview # 预览构建产物
 ```
 
+## 打赏页
+
+- 中文：<https://shenxiuqiang.github.io/zh/tip/>，英文：<https://shenxiuqiang.github.io/en/tip/>；`/tip/` 会跳到中文页。
+- 页面文案在 `src/data/tipCopy.ts`，打赏地址、起算月份和动态月份计算在 `src/utils/tip.ts`。
+- 头图和页内二维码在 `public/images/tip/`，换地址或页面 URL 后运行 `npm run tip:qr` 重新生成二维码；`og-tip-zh.png` / `og-tip-en.png` 是 1200×630 的 X 分享图。
+- 每篇文章末尾的入口由 `src/components/ArticleTip.astro` 提供，文章布局会自动引用，新文章不用手动加。
+
 ## 写一篇新文章
 
 中文和英文各放一个文件，**文件名必须相同** —— 站点靠文件名把两个语言版本配对：
@@ -172,6 +179,7 @@ images: # 数组顺序 = 展示顺序
 | 配色、字体、间距 | `src/styles/global.css` 顶部的 CSS 变量 |
 | 「关于」页内容 | `src/content/pages/{zh,en}/about.md` |
 | 文章页排版 | `src/layouts/BlogPost.astro` |
+| 打赏页文案 / 地址 / 月份 | `src/data/tipCopy.ts` / `src/utils/tip.ts` |
 | 图集页排版（网格 / 筛选 / 灯箱） | `src/layouts/GalleryPost.astro` |
 | 代码块高亮主题 | `astro.config.mjs` 里的 `shikiConfig.theme` |
 | 加一种语言 | `src/i18n/ui.ts` 的 `LOCALES` + 补一份字典，TypeScript 会检查漏字段 |

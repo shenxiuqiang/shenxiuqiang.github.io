@@ -129,7 +129,15 @@ const zh = {
 		publishedOn: '发布于',
 	},
 
+	articleTip: {
+		eyebrow: '如果这篇对你有用',
+		line: '可以随喜打赏，或只是把它转给需要的人。',
+		cta: '去「网络乞丐」的打赏页',
+		wish: '特别想要 ABT',
+	},
+
 	footer: {
+		tip: '打赏',
 		builtWith: () =>
 			`由 <a href="https://astro.build" target="_blank" rel="noopener noreferrer">Astro</a> 构建，托管于 <a href="https://pages.github.com" target="_blank" rel="noopener noreferrer">GitHub Pages</a>`,
 	},
@@ -232,7 +240,15 @@ const en: typeof zh = {
 		publishedOn: 'Published',
 	},
 
+	articleTip: {
+		eyebrow: 'If this helped you',
+		line: 'You can leave a tip, or simply pass it on to someone who needs it.',
+		cta: 'Visit the tip page',
+		wish: 'ABT especially welcome',
+	},
+
 	footer: {
+		tip: 'Tip',
 		builtWith: () =>
 			`Built with <a href="https://astro.build" target="_blank" rel="noopener noreferrer">Astro</a>, hosted on <a href="https://pages.github.com" target="_blank" rel="noopener noreferrer">GitHub Pages</a>`,
 	},

@@ -2,6 +2,7 @@
 // 文章详情页 —— 按 Stitch「Technical Minimalist Editorial」设计稿实现：
 // 阅读进度条 + 面包屑 + 作者条 + 头图 + 正文/粘性侧栏两列 + 作者卡 + 上下篇导航。
 import AuthorCard from '../components/AuthorCard.astro';
+import ArticleTip from '../components/ArticleTip.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import PrevNext from '../components/PrevNext.astro';
 import TableOfContents from '../components/TableOfContents.astro';
@@ -148,6 +149,8 @@ const linkedinShareHref = `https://www.linkedin.com/sharing/share-offsite/?url=$
 	<div class="reader">
 		<article class="prose">
 			<slot />
+
+			<ArticleTip lang={lang} />
 
 			{tags.length > 0 && (
 				<ul class="tags post-tags">

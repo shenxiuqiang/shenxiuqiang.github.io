@@ -19,6 +19,8 @@ const year = new Date().getFullYear();
 		<p class="links">
 			<a href={localizePath(lang, '/rss.xml')}>RSS</a>
 			<span aria-hidden="true">·</span>
+			<a href={localizePath(lang, '/tip/')}>{t.footer.tip}</a>
+			<span aria-hidden="true">·</span>
 			<a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">GitHub</a>
 			<span aria-hidden="true">·</span>
 			<a href="/sitemap-index.xml">Sitemap</a>
@@ -51,13 +53,13 @@ const year = new Date().getFullYear();
 		margin: 0;
 	}
 
-	footer a {
+	footer :global(a) {
 		color: var(--text-soft);
 		text-decoration: underline;
 		text-underline-offset: 3px;
 	}
 
-	footer a:hover {
+	footer :global(a:hover) {
 		color: var(--accent);
 	}
 

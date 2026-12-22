@@ -1,0 +1,151 @@
+---
+import { type Lang } from '../i18n/ui';
+import { localizePath, useTranslations } from '../i18n/utils';
+
+interface Props {
+	lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<aside class="article-tip" aria-label={t.articleTip.cta}>
+	<div class="tip-stamp" aria-hidden="true">赏</div>
+	<div class="tip-copy">
+		<p class="tip-eyebrow">{t.articleTip.eyebrow}</p>
+		<p class="tip-line">{t.articleTip.line}</p>
+	</div>
+	<a class="tip-link" href={localizePath(lang, '/tip/')}>
+		<span class="tip-link-main">{t.articleTip.cta} <span aria-hidden="true">→</span></span>
+		<span class="tip-link-wish">{t.articleTip.wish}</span>
+	</a>
+</aside>
+
+<style>
+	.article-tip {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+		margin: 2.6rem 0 2rem;
+		padding: 1.15rem 1.25rem;
+		border: 1px solid var(--border);
+		border-left: 3px solid #b64a31;
+		border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+		background:
+			linear-gradient(90deg, rgba(182, 74, 49, 0.055), transparent 62%),
+			var(--surface-raised);
+	}
+
+	.tip-stamp {
+		display: grid;
+		place-items: center;
+		width: 44px;
+		height: 44px;
+		flex: 0 0 44px;
+		border: 1px solid #b64a31;
+		color: #b64a31;
+		background: var(--bg);
+		font-family: 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'SimSun', Georgia, serif;
+		font-size: 1.3rem;
+		font-weight: 700;
+		line-height: 1;
+		transform: rotate(-3deg);
+	}
+
+	:global(:root[data-theme='dark']) .tip-stamp {
+		color: #ea8b6d;
+		border-color: #ea8b6d;
+	}
+
+	:global(:root[data-theme='dark']) .article-tip {
+		border-left-color: #ea8b6d;
+	}
+
+	.tip-copy {
+		flex: 1;
+		min-width: 0;
+	}
+
+	.tip-eyebrow {
+		margin: 0 0 0.18rem;
+		color: var(--text-soft);
+		font-family: var(--font-mono);
+		font-size: 0.68rem;
+		letter-spacing: 0.045em;
+		line-height: 1.5;
+	}
+
+	.tip-line {
+		margin: 0;
+		color: var(--text-body);
+		font-size: 0.9rem;
+		line-height: 1.65;
+	}
+
+	.tip-link {
+		display: flex;
+		flex: 0 0 auto;
+		flex-direction: column;
+		align-items: flex-end;
+		gap: 0.24rem;
+		padding: 0.62rem 0.82rem;
+		border: 1px solid #b64a31;
+		border-radius: var(--radius-sm);
+		color: #9d3e2a;
+		text-align: right;
+		line-height: 1.35;
+		transition:
+			background 0.15s ease,
+			color 0.15s ease;
+	}
+
+	.tip-link:hover {
+		color: #fff8ea;
+		background: #a8422c;
+		text-decoration: none;
+	}
+
+	:global(:root[data-theme='dark']) .tip-link {
+		color: #ee9a7e;
+		border-color: #c66b51;
+	}
+
+	:global(:root[data-theme='dark']) .tip-link:hover {
+		color: #17130e;
+		background: #e78e70;
+	}
+
+	.tip-link-main {
+		font-family: var(--font-head);
+		font-size: 0.81rem;
+		font-weight: 600;
+		white-space: nowrap;
+	}
+
+	.tip-link-wish {
+		font-family: var(--font-mono);
+		font-size: 0.63rem;
+		letter-spacing: 0.02em;
+		white-space: nowrap;
+		opacity: 0.76;
+	}
+
+	@media (max-width: 620px) {
+		.article-tip {
+			flex-wrap: wrap;
+			gap: 0.85rem;
+			padding: 1rem;
+		}
+
+		.tip-copy {
+			flex-basis: calc(100% - 60px);
+		}
+
+		.tip-link {
+			align-items: flex-start;
+			width: 100%;
+			text-align: left;
+		}
+	}
+</style>

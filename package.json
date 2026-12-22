@@ -11,7 +11,8 @@
     "start": "astro dev",
     "build": "node scripts/fetch-page-views.mjs && astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "tip:qr": "node scripts/generate-tip-qr.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.0.3",
@@ -27,5 +28,8 @@
   },
   "allowScripts": {
     "esbuild": true
+  },
+  "devDependencies": {
+    "qrcode": "^1.5.4"
   }
 }

@@ -23,6 +23,7 @@ export default defineConfig({
 				const path = new URL(page).pathname;
 				if (path === '/') return false;
 				if (/^\/(about|blog)\/$/.test(path)) return false;
+				if (path === '/tip/') return false;
 				if (/^\/blog\/[^/]+\/$/.test(path)) return false;
 				// 分享中转页只是跳转工具，不应被搜索引擎收录
 				if (path.startsWith('/share/')) return false;
