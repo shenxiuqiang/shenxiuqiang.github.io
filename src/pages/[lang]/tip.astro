@@ -249,7 +249,7 @@ const allSnow = [...snowflakes, ...cloudSnow];
 				<div class="tp-ask-copy">
 					<p class="tp-eyebrow">{c.tipEyebrow}</p>
 					<h2 id="tip-section-title" class="tp-ask-title">
-						<span>{c.tipTitleLead}</span>
+						{c.tipTitleLead && <span>{c.tipTitleLead}</span>}
 						<strong>{c.tipTitleMain}</strong>
 					</h2>
 					<p class="tp-ask-text">{c.tipBody}</p>
