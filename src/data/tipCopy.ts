@@ -38,11 +38,9 @@ export interface TipCopy {
 	addressLabel: string;
 	addressType: string;
 	addressQrAlt: string;
-	addressQrCaption: string;
 	addressCopy: string;
 	addressCopied: string;
 	addressCopyError: string;
-	addressTags: string[];
 	addressNote: string[];
 	addressSafety: string;
 	shareChapter: string;
@@ -116,12 +114,10 @@ const zh: TipCopy = {
 	addressLabel: '打赏地址',
 	addressType: 'Ethereum · ERC-20 ABT',
 	addressQrAlt: '打赏地址 0x2B0512284Fd9B2582b704C00bc279741D98F3eE0 的二维码',
-	addressQrCaption: '扫地址二维码，或在钱包里粘贴地址',
-	addressCopy: '复制地址',
+	addressCopy: '复制',
 	addressCopied: '已复制 ✓',
 	addressCopyError: '复制失败，请手动选择地址',
-	addressTags: ['Ethereum 主网', 'ERC-20 ABT', 'DID:abt', 'ETH 原生币'],
-	addressNote: ['Ethereum 主网地址', '可接收 ETH 与 ERC-20 ABT（也是 DID:abt 地址）'],
+	addressNote: ['可接收 ETH 链上代币', '也是 ArcBlock 的 DID 原生币地址'],
 	addressSafety: '转账前请核对地址、币种和网络。链上转账不可撤销，请只打赏你输得起的金额。',
 	shareChapter: '把春天传下去',
 	shareEyebrow: '转发邀请 / PASS IT ON',
@@ -195,12 +191,10 @@ const en: TipCopy = {
 	addressLabel: 'Tip address',
 	addressType: 'Ethereum · ERC-20 ABT',
 	addressQrAlt: 'QR code for tip address 0x2B0512284Fd9B2582b704C00bc279741D98F3eE0',
-	addressQrCaption: 'Scan the address QR, or paste it into your wallet',
-	addressCopy: 'Copy address',
+	addressCopy: 'Copy',
 	addressCopied: 'Copied ✓',
 	addressCopyError: 'Copy failed. Please select the address manually.',
-	addressTags: ['Ethereum mainnet', 'ERC-20 ABT', 'DID:abt', 'ETH native'],
-	addressNote: ['Ethereum mainnet address', 'Accepts ETH and ERC-20 ABT (also a DID:abt address).'],
+	addressNote: ['Accepts ETH-based tokens', 'Also an ArcBlock DID native-coin address'],
 	addressSafety: 'Check the address, token, and network before sending. On-chain transfers are irreversible — only tip what you can afford to lose.',
 	shareChapter: 'Pass the spring along',
 	shareEyebrow: 'Your turn / PASS IT ON',
