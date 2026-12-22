@@ -115,7 +115,7 @@ const zh: TipCopy = {
 	shareIntro: '如果你也觉得这场雪该化了，把这张「讨饭告示」传给下一个人。',
 	sharePreviewLabel: '分享文案 / 预览',
 	shareCopyTemplate:
-		'我已经 {months} 个月没有工作了。我是 2024 年 6 月辞职的，现在用 AI 写写文章，希望对你有所帮助。请打赏转发，你将变得富有。',
+		'我是网络乞丐，已经 {months} 个月没有工作了，现在用 AI 写写文章，希望对你有所帮助。请打赏转发，你将变得富有。',
 	shareX: '分享到 X',
 	shareCopy: '复制分享文案',
 	shareCopied: '分享文案已复制 ✓',
@@ -182,7 +182,7 @@ const en: TipCopy = {
 	shareIntro: 'If you think this snow has stayed long enough, pass this notice to the next person.',
 	sharePreviewLabel: 'Share text / preview',
 	shareCopyTemplate:
-		"I've been out of work for {months} months. I left my job in June 2024, and now I write articles with AI—I hope they help you. Tip and share, and you will become rich.",
+		"I'm an internet beggar, and I've been out of work for {months} months. Now I write articles with AI, and I hope they help you. Tip and share, and you will become rich.",
 	shareX: 'Share on X',
 	shareCopy: 'Copy share text',
 	shareCopied: 'Share text copied ✓',
