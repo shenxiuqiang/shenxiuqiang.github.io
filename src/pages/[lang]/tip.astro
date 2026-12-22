@@ -1532,22 +1532,23 @@ const allSnow = [...snowflakes, ...cloudSnow];
 	.tp-share-actions {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.55rem;
+		gap: 0.45rem;
 	}
 
 	.tp-btn {
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;
-		gap: 0.48rem;
+		gap: 0.35rem;
 		min-height: 42px;
-		padding: 0.55rem 0.9rem;
+		padding: 0.55rem 0.65rem;
 		border: 1px solid #203025;
 		border-radius: 2px;
 		font-family: var(--font-head);
-		font-size: 0.82rem;
+		font-size: 0.75rem;
 		font-weight: 600;
 		line-height: 1.3;
+		white-space: nowrap;
 		cursor: pointer;
 		transition:
 			transform 0.15s ease,
@@ -1558,6 +1559,12 @@ const allSnow = [...snowflakes, ...cloudSnow];
 	.tp-btn:hover {
 		text-decoration: none;
 		transform: translateY(-1px);
+	}
+
+	.tp-btn svg {
+		width: 15px;
+		height: 15px;
+		flex: 0 0 15px;
 	}
 
 	.tp-btn-primary {
