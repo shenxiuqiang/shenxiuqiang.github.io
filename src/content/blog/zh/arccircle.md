@@ -3,7 +3,7 @@ title: 'ArcCircle：去中心化的小密圈，让每个圈子拥有自己的节
 description: 'ArcCircle 是面向私密付费社群与知识社区的去中心化网络构想：每个圈子运行独立节点，用户用一个 DID 加入多个圈子，会员资格、内容访问与收益分账可验证；AFS 与 AUP 让人和 AI 助手共享同一套交互表面。本文以「去中心化的小密圈」为切入点，解释它的产品逻辑、技术基础与实施路线。'
 pubDate: '2026-12-21'
 tags: ['ArcCircle', 'DID Mesh', 'AFS', 'AUP', 'AI Agent']
-cover: '/images/covers/arccircle.jpg'
+cover: '/images/covers/arccircle-zh.jpg'
 ---
 
 > **说明**：ArcCircle 是产品构想与目标架构，仍处在想法阶段，尚未发布。本文中的功能、经济参数和实现方式都是目标设想，不代表现有产品；具体协议与上线范围还需要验证。
@@ -19,6 +19,10 @@ cover: '/images/covers/arccircle.jpg'
 它的目标可以用宣传图上的那句话概括：
 
 **Your Community. Your Control. An Open Knowledge Network.**
+
+![ArcCircle 概念示意图：独立圈子节点、统一 DID 与 AI 助手](/images/posts/arccircle/arccircle-concept.webp)
+
+> 上图：ArcCircle 概念示意图，展示独立圈子、统一 DID 身份、会员权益与 AI 助手。
 
 ## 一、为什么「小密圈」需要另一种基础设施？
 
