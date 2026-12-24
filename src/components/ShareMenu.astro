@@ -1,0 +1,161 @@
+---
+// 分享按钮：X / LinkedIn 链接在构建时写入，运行时负责菜单开合、复制链接和系统分享。
+import { type Lang } from '../i18n/ui';
+import { useTranslations } from '../i18n/utils';
+
+interface Props {
+	lang: Lang;
+	title: string;
+}
+
+const { lang, title } = Astro.props;
+const t = useTranslations(lang);
+
+const shareUrl = new URL(Astro.url.pathname, Astro.site).href;
+const xShareHref = `/share/x/?text=${encodeURIComponent(title)}&url=${encodeURIComponent(shareUrl)}`;
+const linkedinShareHref = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareUrl)}`;
+---
+
+<div class="share" data-share-root>
+	<button class="ghost-btn share-button" type="button" aria-haspopup="true" aria-expanded="false">
+		<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.499 2.499 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5z"/></svg>
+		<span class="share-label">{t.post.share}</span>
+	</button>
+	<div class="share-menu" hidden>
+		<a data-share="x" href={xShareHref} target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+		<a data-share="linkedin" href={linkedinShareHref} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+		<button data-share="copy" type="button">{t.post.copyLink}</button>
+		<button data-share="native" type="button" hidden>{t.post.shareNative}</button>
+	</div>
+</div>
+
+<script>
+	document.querySelectorAll<HTMLElement>('[data-share-root]').forEach((root) => {
+		const button = root.querySelector<HTMLButtonElement>('.share-button');
+		const menu = root.querySelector<HTMLElement>('.share-menu');
+		if (!button || !menu) return;
+
+		const pageUrl = window.location.href;
+		const pageTitle = document.title;
+		const copyBtn = menu.querySelector<HTMLButtonElement>('[data-share="copy"]');
+		const nativeBtn = menu.querySelector<HTMLButtonElement>('[data-share="native"]');
+
+		// 支持 Web Share API 的设备（多为移动端）显示「系统分享」
+		if (navigator.share && nativeBtn) nativeBtn.hidden = false;
+
+		const closeMenu = () => {
+			menu.hidden = true;
+			button.setAttribute('aria-expanded', 'false');
+		};
+
+		button.addEventListener('click', (event) => {
+			event.stopPropagation();
+			const opening = menu.hidden;
+			menu.hidden = !opening;
+			button.setAttribute('aria-expanded', String(opening));
+		});
+
+		document.addEventListener('click', (event) => {
+			if (!menu.hidden && !menu.contains(event.target as Node)) closeMenu();
+		});
+
+		document.addEventListener('keydown', (event) => {
+			if (event.key === 'Escape') closeMenu();
+		});
+
+		menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
+
+		copyBtn?.addEventListener('click', async () => {
+			try {
+				await navigator.clipboard.writeText(pageUrl);
+				const original = copyBtn.textContent;
+				copyBtn.textContent = '✓';
+				setTimeout(() => {
+					copyBtn.textContent = original;
+					closeMenu();
+				}, 1200);
+			} catch {}
+		});
+
+		nativeBtn?.addEventListener('click', async () => {
+			closeMenu();
+			try {
+				await navigator.share({ title: pageTitle, url: pageUrl });
+			} catch {}
+		});
+	});
+</script>
+
+<style>
+	.share {
+		position: relative;
+	}
+
+	.ghost-btn {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		padding: 0.4rem 0.85rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-sm);
+		background: var(--surface);
+		color: var(--text-soft);
+		font-family: var(--font-mono);
+		font-size: 0.78rem;
+		cursor: pointer;
+		transition:
+			color 0.15s ease,
+			border-color 0.15s ease,
+			background 0.15s ease;
+	}
+
+	.ghost-btn:hover {
+		color: var(--accent);
+		border-color: var(--accent);
+	}
+
+	.share-menu {
+		position: absolute;
+		top: calc(100% + 6px);
+		right: 0;
+		z-index: 40;
+		min-width: 150px;
+		display: flex;
+		flex-direction: column;
+		padding: 0.3rem;
+		background: var(--surface-raised);
+		border: 1px solid var(--border);
+		border-radius: var(--radius);
+		box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+	}
+
+	/* 上面的 display:flex 会压过 UA 的 [hidden] 规则，必须显式补回 */
+	.share-menu[hidden] {
+		display: none;
+	}
+
+	.share-menu a,
+	.share-menu button {
+		display: block;
+		width: 100%;
+		padding: 0.45rem 0.7rem;
+		border: none;
+		border-radius: var(--radius-sm);
+		background: none;
+		color: var(--text-body);
+		font-family: var(--font-mono);
+		font-size: 0.78rem;
+		text-align: left;
+		cursor: pointer;
+		transition:
+			color 0.15s ease,
+			background 0.15s ease;
+	}
+
+	.share-menu a:hover,
+	.share-menu button:hover {
+		color: var(--accent);
+		background: var(--accent-soft);
+		text-decoration: none;
+	}
+</style>

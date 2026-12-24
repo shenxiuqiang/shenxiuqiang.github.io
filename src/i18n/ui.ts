@@ -122,8 +122,12 @@ const zh = {
 		/** 单张图下方的「查看原图」链接 */
 		viewOriginal: '查看原图 ↗',
 		readArticle: '阅读相关文章 →',
+		previous: '上一张',
+		next: '下一张',
+		close: '关闭',
+		lightboxCount: (cur: number, total: number) => `${cur} / ${total}`,
 		/** 灯箱里的提示 */
-		hint: '点击图片可放大查看原图 · Esc 关闭',
+		hint: '点击图片可放大查看原图 · ← → 切换 · Esc 关闭',
 		updatedOn: '更新于',
 	},
 
@@ -258,7 +262,11 @@ const en: typeof zh = {
 		filterAll: (n: number) => `All ${n}`,
 		viewOriginal: 'Open full size ↗',
 		readArticle: 'Read the related article →',
-		hint: 'Click an image to open it full size · Esc to close',
+		previous: 'Previous image',
+		next: 'Next image',
+		close: 'Close',
+		lightboxCount: (cur: number, total: number) => `${cur} / ${total}`,
+		hint: 'Click an image to open the lightbox · ← → to browse · Esc to close',
 		updatedOn: 'Updated',
 	},
 

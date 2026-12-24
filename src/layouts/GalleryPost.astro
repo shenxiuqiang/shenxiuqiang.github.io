@@ -11,6 +11,7 @@ import ArticleTip from '../components/ArticleTip.astro';
 import AuthorCard from '../components/AuthorCard.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import PrevNext from '../components/PrevNext.astro';
+import ShareMenu from '../components/ShareMenu.astro';
 import { type Lang } from '../i18n/ui';
 import { localizePath, useTranslations } from '../i18n/utils';
 import { getGroups, type GalleryEntry } from '../utils/gallery';
@@ -65,6 +66,7 @@ const ogImage = d.cover ?? shots[0]?.src;
 					</>
 				)}
 			</span>
+			<ShareMenu lang={lang} title={d.title} />
 		</div>
 
 		<h1>{d.title}</h1>
@@ -164,12 +166,17 @@ const ogImage = d.cover ?? shots[0]?.src;
 	</div>
 
 	<!-- 灯箱：默认用 hidden 藏着，JS 打开。没有 JS 时图片链接直接新标签打开原图 -->
-	<div class="lightbox" id="lightbox" hidden>
-		<button class="lb-close" id="lightbox-close" type="button" aria-label="关闭">✕</button>
+	<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label={d.title} hidden>
+		<button class="lb-close" id="lightbox-close" type="button" aria-label={t.gallery.close}>✕</button>
+		<button class="lb-nav lb-prev" id="lightbox-prev" type="button" aria-label={t.gallery.previous}>‹</button>
 		<figure>
 			<img id="lightbox-img" src="" alt="" />
-			<figcaption id="lightbox-caption"></figcaption>
+			<figcaption aria-live="polite">
+				<span id="lightbox-caption"></span>
+				<span class="lb-count" id="lightbox-count"></span>
+			</figcaption>
 		</figure>
+		<button class="lb-nav lb-next" id="lightbox-next" type="button" aria-label={t.gallery.next}>›</button>
 	</div>
 </BaseLayout>
 
@@ -193,44 +200,107 @@ const ogImage = d.cover ?? shots[0]?.src;
 	const lightbox = document.getElementById('lightbox');
 	const lightboxImg = document.getElementById('lightbox-img') as HTMLImageElement | null;
 	const lightboxCaption = document.getElementById('lightbox-caption');
+	const lightboxCount = document.getElementById('lightbox-count');
 	const closeBtn = document.getElementById('lightbox-close');
-
-	const closeLightbox = () => {
-		if (!lightbox) return;
-		lightbox.hidden = true;
-		document.body.style.removeProperty('overflow');
-		if (lightboxImg) lightboxImg.src = '';
-	};
+	const prevBtn = document.getElementById('lightbox-prev');
+	const nextBtn = document.getElementById('lightbox-next');
 
 	if (lightbox && lightboxImg) {
-		document.querySelectorAll<HTMLAnchorElement>('a.shot-open').forEach((link) => {
+		const shotLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('a.shot-open'));
+		let lightboxLinks: HTMLAnchorElement[] = [];
+		let lightboxIndex = 0;
+		let lastOpener: HTMLElement | null = null;
+
+		const closeLightbox = () => {
+			lightbox.hidden = true;
+			document.body.style.removeProperty('overflow');
+			lightboxImg.src = '';
+			lastOpener?.focus();
+			lastOpener = null;
+		};
+
+		const renderLightbox = () => {
+			const link = lightboxLinks[lightboxIndex];
+			if (!link) return;
+			const img = link.querySelector('img');
+			// 图注跟着图片走，方便大图模式下也知道自己在看哪一张
+			const figure = link.closest('figure');
+			const title = figure?.querySelector('h2')?.textContent?.trim() ?? '';
+			const caption = figure?.querySelector('figcaption p')?.textContent ?? '';
+
+			lightboxImg.src = link.getAttribute('href') ?? '';
+			lightboxImg.alt = img?.alt ?? '';
+			if (lightboxCaption) {
+				lightboxCaption.textContent = caption ? `${title} — ${caption}` : title;
+			}
+			if (lightboxCount) {
+				lightboxCount.textContent = `${lightboxIndex + 1} / ${lightboxLinks.length}`;
+			}
+		};
+
+		// 只浏览当前筛选后可见的图片，并在首尾之间循环
+		const showLightbox = (index: number) => {
+			if (lightboxLinks.length === 0) return;
+			lightboxIndex = (index + lightboxLinks.length) % lightboxLinks.length;
+			renderLightbox();
+		};
+
+		const visibleLinks = () =>
+			shotLinks.filter((link) => !link.closest('figure')?.hidden);
+
+		shotLinks.forEach((link) => {
 			link.addEventListener('click', (event) => {
 				// 让「在新标签打开」仍然是默认行为，只在支持灯箱时接管
 				event.preventDefault();
-				const img = link.querySelector('img');
-				// 图注跟着图片走，方便大图模式下也知道自己在看哪一张
-				const figure = link.closest('figure');
-				const title = figure?.querySelector('h2')?.textContent ?? '';
-				const caption = figure?.querySelector('figcaption p')?.textContent ?? '';
-
-				lightboxImg.src = link.getAttribute('href') ?? '';
-				lightboxImg.alt = img?.alt ?? '';
-				if (lightboxCaption) {
-					lightboxCaption.textContent = caption ? `${title} — ${caption}` : title;
-				}
+				lightboxLinks = visibleLinks();
+				lightboxIndex = Math.max(0, lightboxLinks.indexOf(link));
+				lastOpener = link;
+				renderLightbox();
 				lightbox.hidden = false;
 				document.body.style.overflow = 'hidden';
+				closeBtn?.focus();
 			});
 		});
 
+		prevBtn?.addEventListener('click', () => showLightbox(lightboxIndex - 1));
+		nextBtn?.addEventListener('click', () => showLightbox(lightboxIndex + 1));
 		closeBtn?.addEventListener('click', closeLightbox);
+
 		// 点背景关闭（点图片本身不关闭）
 		lightbox.addEventListener('click', (event) => {
 			if (event.target === lightbox) closeLightbox();
 		});
+
 		document.addEventListener('keydown', (event) => {
-			if (event.key === 'Escape' && !lightbox.hidden) closeLightbox();
+			if (lightbox.hidden) return;
+			if (event.key === 'Escape') closeLightbox();
+			else if (event.key === 'ArrowLeft') {
+				event.preventDefault();
+				showLightbox(lightboxIndex - 1);
+			} else if (event.key === 'ArrowRight') {
+				event.preventDefault();
+				showLightbox(lightboxIndex + 1);
+			}
 		});
+
+		// 移动端：左右滑动切换
+		let touchStartX = 0;
+		lightbox.addEventListener(
+			'touchstart',
+			(event) => {
+				touchStartX = event.changedTouches[0]?.clientX ?? 0;
+			},
+			{ passive: true },
+		);
+		lightbox.addEventListener(
+			'touchend',
+			(event) => {
+				if (lightbox.hidden) return;
+				const dx = (event.changedTouches[0]?.clientX ?? 0) - touchStartX;
+				if (Math.abs(dx) > 50) showLightbox(lightboxIndex + (dx < 0 ? 1 : -1));
+			},
+			{ passive: true },
+		);
 	}
 
 	// 返回列表：优先回到进入这一辑之前所在的列表页（交给列表页的 SaveListUrl 写入）
@@ -569,9 +639,66 @@ const ogImage = d.cover ?? shots[0]?.src;
 		background: rgba(255, 255, 255, 0.18);
 	}
 
+	.lb-nav {
+		position: absolute;
+		top: 50%;
+		z-index: 2;
+		width: 2.8rem;
+		height: 2.8rem;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		transform: translateY(-50%);
+		border: 1px solid rgba(255, 255, 255, 0.25);
+		border-radius: 999px;
+		background: rgba(255, 255, 255, 0.08);
+		color: #f0f6fc;
+		font-family: var(--font-body);
+		font-size: 1.7rem;
+		line-height: 1;
+		cursor: pointer;
+		transition: background 0.15s ease;
+	}
+
+	.lb-nav:hover {
+		background: rgba(255, 255, 255, 0.18);
+	}
+
+	.lb-prev {
+		left: 1rem;
+	}
+
+	.lb-next {
+		right: 1rem;
+	}
+
+	.lb-count {
+		display: block;
+		margin-top: 0.3rem;
+		font-family: var(--font-mono);
+		font-size: 0.72rem;
+		opacity: 0.65;
+	}
+
 	@media (max-width: 860px) {
 		.shots {
 			grid-template-columns: 1fr;
+		}
+	}
+
+	@media (max-width: 600px) {
+		.lb-nav {
+			width: 2.25rem;
+			height: 2.25rem;
+			font-size: 1.4rem;
+		}
+
+		.lb-prev {
+			left: 0.5rem;
+		}
+
+		.lb-next {
+			right: 0.5rem;
 		}
 	}
 </style>
