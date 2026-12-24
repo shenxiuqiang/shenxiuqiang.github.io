@@ -29,6 +29,10 @@ cover: '/images/posts/bafkreifg5kpisbxwwlgrhubebtggo3yqkqiusv3q3sszqvvjdtfhg2jds
 
 我们希望这套模式能在全球逐步生长：**规则开放、参与者多元、单店有尊严、中间层可替换。**
 
+![ArcStay（OpenStay）概念示意图：独立旅宿、Stay Hub、智能预订与 DID 信任](/images/posts/arcstay/arcstay-concept.webp)
+
+> 上图：ArcStay（OpenStay）概念示意图，展示独立旅宿、Stay Hub、智能预订与 DID 信任。
+
 ---
 
 ## 为什么需要一种新的想象

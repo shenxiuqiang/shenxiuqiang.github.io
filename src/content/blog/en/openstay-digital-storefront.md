@@ -28,6 +28,10 @@ cover: '/images/posts/bafkreifg5kpisbxwwlgrhubebtggo3yqkqiusv3q3sszqvvjdtfhg2jds
 
 We want this model to grow worldwide with **open rules, many participants, dignity for single properties, and replaceable middle layers**.
 
+![ArcStay (OpenStay) concept illustration: independent stays, Stay Hubs, smart booking, and DID-based trust](/images/posts/arcstay/arcstay-concept.webp)
+
+> Above: the ArcStay (OpenStay) concept illustration, showing independent stays, Stay Hubs, smart booking, and DID-based trust.
+
 ---
 
 ## Why another way of thinking helps
