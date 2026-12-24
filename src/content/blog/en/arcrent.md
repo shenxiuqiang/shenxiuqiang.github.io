@@ -14,6 +14,10 @@ A weekend booking for a film crew, a gimbal needed for one wedding, a cutting ma
 
 Airbnb, Fat Llama, and Zuzuche have shown that accommodation, household items, and cars can each support a rental network. ArcRent targets categories with more professional supply and heavier contracts and handovers: equipment, vehicles, venues, and commercial gear — not another classifieds site.
 
+![ArcRent concept illustration: cameras, cars, a camper van, a bicycle, and a mobile rental app](/images/posts/arcrent/arcrent-concept.webp)
+
+> Above: the ArcRent concept illustration, showing rental categories, trusted handovers, and cross-shop discovery.
+
 ## 1. The problem is not "can't find it" but "can't rent with confidence"
 
 - **Opaque availability.** Whether a unit is free, when it comes back, and whether accessories are included usually require asking. Calendars are not synchronized, so double-bookings and no-shows happen.
