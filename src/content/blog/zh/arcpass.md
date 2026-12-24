@@ -12,6 +12,10 @@ cover: '/images/covers/arcpass-zh.jpg'
 
 大麦、Eventbrite、Ticketmaster 证明了平台模式在支付、出票、核销和客服上的效率。ArcPass 不准备第一天就正面复制它们，而是先服务规则灵活、与观众关系密切、却最难获得平台入口的活动：独立音乐现场、展览、培训与线下沙龙。
 
+![ArcPass 概念示意图：音乐节现场、手机上的电子门票、可转赠凭证与活动网络](/images/posts/arcpass/arcpass-concept.webp)
+
+> 上图：ArcPass 概念示意图，展示音乐节门票、可验证凭证、转让与活动发现。
+
 ## 一、痛点：票卖出去之后，关系就断了
 
 对主办方：

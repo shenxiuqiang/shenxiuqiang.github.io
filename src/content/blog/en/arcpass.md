@@ -12,6 +12,10 @@ Ticketing is not especially friendly to organizers or audiences: commissions, fe
 
 Damai, Eventbrite, and Ticketmaster have shown how efficient the platform model is at payments, ticketing, validation, and customer service. ArcPass will not try to copy them head-on on day one. It starts with events that have flexible rules, close audience relationships, and the hardest time getting platform placement: independent music shows, exhibitions, training, and offline salons.
 
+![ArcPass concept illustration: a music festival, a mobile ticket, transferable credentials, and an events network](/images/posts/arcpass/arcpass-concept.webp)
+
+> Above: the ArcPass concept illustration, showing festival tickets, verifiable credentials, transfers, and event discovery.
+
 ## 1. The pain: the relationship ends when the ticket is sold
 
 For organizers:
