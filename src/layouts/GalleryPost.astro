@@ -69,21 +69,24 @@ const ogImage = d.cover ?? shots[0]?.src;
 			<ShareMenu lang={lang} title={d.title} />
 		</div>
 
-		<h1>{d.title}</h1>
-		<p class="lede">{d.description}</p>
-
-		{
-			d.facts.length > 0 && (
-				<ul class="facts">
-					{d.facts.map((fact) => (
-						<li>
-							<strong>{fact.value}</strong>
-							<span>{fact.label}</span>
-						</li>
-					))}
-				</ul>
-			)
-		}
+		<div class:list={['masthead', { 'has-facts': d.facts.length > 0 }]}>
+			<div class="masthead-copy">
+				<h1>{d.title}</h1>
+				<p class="lede">{d.description}</p>
+			</div>
+			{
+				d.facts.length > 0 && (
+					<ul class="facts">
+						{d.facts.map((fact) => (
+							<li>
+								<strong>{fact.value}</strong>
+								<span>{fact.label}</span>
+							</li>
+						))}
+					</ul>
+				)
+			}
+		</div>
 
 		<div class="intro">
 			<slot />
@@ -124,7 +127,10 @@ const ogImage = d.cover ?? shots[0]?.src;
 							<span class="zoom" aria-hidden="true">⤢</span>
 						</a>
 						<figcaption>
-							<span class="idx">{pad(i + 1)}</span>
+							<div class="shot-meta">
+								<span class="idx">{pad(i + 1)}</span>
+								<span class="shot-group">{shot.group}</span>
+							</div>
 							<h2>
 								{shot.article ? (
 									<a href={localizePath(lang, `/blog/${shot.article}`)}>{shot.title}</a>
@@ -326,6 +332,21 @@ const ogImage = d.cover ?? shots[0]?.src;
 		max-width: 54rem;
 	}
 
+	.masthead {
+		display: grid;
+		gap: 1.25rem 3rem;
+		margin-bottom: 1.5rem;
+	}
+
+	.masthead.has-facts {
+		grid-template-columns: minmax(0, 1fr) minmax(15rem, 20rem);
+		align-items: start;
+	}
+
+	.masthead-copy {
+		min-width: 0;
+	}
+
 	.crumbs {
 		display: flex;
 		align-items: center;
@@ -361,50 +382,62 @@ const ogImage = d.cover ?? shots[0]?.src;
 	}
 
 	h1 {
-		margin-bottom: 0.75rem;
+		margin-bottom: 0.65rem;
+		font-size: clamp(2.1rem, 3.8vw, 2.75rem);
+		line-height: 1.18;
+		letter-spacing: -0.03em;
+		text-wrap: balance;
 	}
 
 	.lede {
 		font-size: 1.05rem;
 		color: var(--text-soft);
-		line-height: 1.6;
-		margin-bottom: 1.5rem;
+		line-height: 1.65;
+		margin-bottom: 0;
+		text-wrap: balance;
 	}
 
-	/* 数据条：宅基地 / 坡度 / 门洞 / 天井 这类一眼能看完的数字 */
+	/* 数据：左栏是导语，右栏是这辑图集的几个关键数字 */
 	.facts {
 		list-style: none;
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
-		gap: 0.9rem;
-		margin: 0 0 1.75rem;
-		padding: 1.1rem 0 0;
-		border-top: 1px solid var(--border);
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0.9rem 1.25rem;
+		margin: 0;
+		padding: 1rem 1.15rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius);
+		background: var(--surface);
 	}
 
 	.facts li {
 		margin: 0;
 		display: flex;
 		flex-direction: column;
-		gap: 0.15rem;
+		gap: 0.1rem;
 		min-width: 0;
 	}
 
 	.facts strong {
 		font-family: var(--font-head);
-		font-size: 1.35rem;
+		font-size: 1.18rem;
 		font-weight: 600;
 		color: var(--text);
 		letter-spacing: -0.01em;
+		line-height: 1.3;
 	}
 
 	.facts span {
-		font-size: 0.8rem;
+		font-size: 0.75rem;
+		line-height: 1.45;
 		color: var(--text-soft);
 	}
 
 	.intro {
-		margin-bottom: 1.5rem;
+		margin-bottom: 1.6rem;
+		font-size: 0.95rem;
+		line-height: 1.8;
+		color: var(--text-body);
 	}
 
 	.intro :global(ul) {
@@ -426,33 +459,32 @@ const ogImage = d.cover ?? shots[0]?.src;
 	.chips {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.5rem;
+		gap: 0 1.4rem;
 	}
 
 	.chip {
-		padding: 0.4rem 0.95rem;
-		border: 1px solid var(--border);
-		border-radius: 999px;
-		background: var(--surface-raised);
+		padding: 0.45rem 0.05rem;
+		border: 0;
+		border-bottom: 2px solid transparent;
+		border-radius: 0;
+		background: transparent;
 		color: var(--text-soft);
-		font-family: var(--font-mono);
-		font-size: 0.78rem;
+		font-family: var(--font-body);
+		font-size: 0.86rem;
+		font-weight: 500;
 		cursor: pointer;
 		transition:
 			color 0.15s ease,
-			border-color 0.15s ease,
-			background 0.15s ease;
+			border-color 0.15s ease;
 	}
 
 	.chip:hover {
 		color: var(--accent);
-		border-color: var(--accent);
 	}
 
 	.chip.active {
-		background: var(--accent);
-		border-color: var(--accent);
-		color: var(--on-accent);
+		color: var(--text);
+		border-bottom-color: var(--accent);
 	}
 
 	.hint {
@@ -466,18 +498,15 @@ const ogImage = d.cover ?? shots[0]?.src;
 	.shots {
 		display: grid;
 		grid-template-columns: repeat(2, minmax(0, 1fr));
-		gap: 1.5rem;
+		gap: 2.25rem 1.75rem;
 		margin: 1.75rem 0 0;
 	}
 
 	.shot {
 		margin: 0;
-		background: var(--surface-raised);
-		border: 1px solid var(--border);
-		border-radius: var(--radius-lg);
-		overflow: hidden;
 		display: flex;
 		flex-direction: column;
+		min-width: 0;
 	}
 
 	.shot[hidden] {
@@ -487,8 +516,16 @@ const ogImage = d.cover ?? shots[0]?.src;
 	.shot-open {
 		display: block;
 		position: relative;
+		overflow: hidden;
+		border: 1px solid var(--border);
+		border-radius: calc(var(--radius) + 2px);
 		background: var(--bg-soft);
 		line-height: 0;
+		transition: border-color 0.15s ease;
+	}
+
+	.shot-open:hover {
+		border-color: var(--border-strong);
 	}
 
 	.shot-open img {
@@ -497,6 +534,11 @@ const ogImage = d.cover ?? shots[0]?.src;
 		object-fit: contain;
 		border-radius: 0;
 		display: block;
+		transition: transform 0.45s ease;
+	}
+
+	.shot-open:hover img {
+		transform: scale(1.012);
 	}
 
 	.shot-open .zoom {
@@ -524,9 +566,17 @@ const ogImage = d.cover ?? shots[0]?.src;
 	}
 
 	.shot figcaption {
-		padding: 1rem 1.15rem 1.15rem;
-		display: grid;
-		gap: 0.3rem;
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		padding: 0.95rem 0 0;
+	}
+
+	.shot-meta {
+		display: flex;
+		align-items: center;
+		gap: 0.55rem;
 	}
 
 	.shot .idx {
@@ -536,10 +586,22 @@ const ogImage = d.cover ?? shots[0]?.src;
 		color: var(--text-soft);
 	}
 
+	.shot-group {
+		border-left: 1px solid var(--border);
+		padding-left: 0.55rem;
+		font-family: var(--font-mono);
+		font-size: 0.68rem;
+		letter-spacing: 0.02em;
+		line-height: 1.4;
+		color: var(--text-soft);
+	}
+
 	.shot h2 {
 		font-family: var(--font-head);
-		font-size: 1.05rem;
+		font-size: 1.16rem;
 		font-weight: 600;
+		line-height: 1.35;
+		letter-spacing: -0.02em;
 		margin: 0;
 		color: var(--text);
 	}
@@ -555,8 +617,10 @@ const ogImage = d.cover ?? shots[0]?.src;
 
 	.shot p {
 		margin: 0;
-		font-size: 0.88rem;
+		font-size: 0.9rem;
+		line-height: 1.65;
 		color: var(--text-body);
+		text-wrap: pretty;
 	}
 
 	.shot-actions {
@@ -564,17 +628,29 @@ const ogImage = d.cover ?? shots[0]?.src;
 		flex-wrap: wrap;
 		align-items: baseline;
 		gap: 0.35rem 1rem;
-		margin-top: 0.35rem;
+		margin-top: auto;
+		padding-top: 0.5rem;
 	}
 
 	.shot .full,
 	.shot .article-link {
 		font-family: var(--font-mono);
-		font-size: 0.75rem;
-		color: var(--accent);
+		font-size: 0.74rem;
+	}
+
+	.shot .full {
+		color: var(--text-soft);
 	}
 
 	.shot .article-link {
+		color: var(--accent);
+	}
+
+	.shot .full:hover {
+		color: var(--text);
+	}
+
+	.shot .article-link:hover {
 		color: var(--accent2);
 	}
 
@@ -681,8 +757,32 @@ const ogImage = d.cover ?? shots[0]?.src;
 	}
 
 	@media (max-width: 860px) {
+		.masthead.has-facts {
+			grid-template-columns: 1fr;
+			align-items: start;
+			gap: 1rem;
+		}
+
+		.facts {
+			max-width: 28rem;
+		}
+
 		.shots {
 			grid-template-columns: 1fr;
+		}
+	}
+
+	@media (max-width: 720px) {
+		h1 {
+			font-size: 1.8rem;
+		}
+
+		.lede {
+			font-size: 1rem;
+		}
+
+		.intro {
+			font-size: 0.92rem;
 		}
 	}
 
@@ -699,6 +799,12 @@ const ogImage = d.cover ?? shots[0]?.src;
 
 		.lb-next {
 			right: 0.5rem;
+		}
+	}
+
+	@media (hover: none) {
+		.shot-open .zoom {
+			opacity: 0.85;
 		}
 	}
 </style>

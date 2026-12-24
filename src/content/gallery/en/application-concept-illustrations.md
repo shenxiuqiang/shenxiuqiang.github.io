@@ -3,19 +3,19 @@ title: 'ArcBlock Application Concept Gallery'
 description: 'Six application concept illustrations from the blog — rentals, ticketing, local services, stays, communities, and the agent-native internet. Every image links back to the article it came from.'
 pubDate: '2026-12-24'
 tags: ['ArcBlock', 'Product Concepts', 'AI Agent']
-cover: '/images/posts/arcrent/arcrent-concept.webp'
+cover: '/images/gallery/application-concept-illustrations/arcrent-concept-wide.webp'
 facts:
   - { value: '6', label: 'article illustrations' }
   - { value: '6', label: 'related articles' }
 groups: ['Commerce & events', 'Local services', 'Community & network']
 images:
-  - src: '/images/posts/arcrent/arcrent-concept.webp'
+  - src: '/images/gallery/application-concept-illustrations/arcrent-concept-wide.webp'
     alt: 'ArcRent concept illustration: cameras, cars, a camper van, a bicycle, and a mobile rental app'
     title: 'ArcRent: Rental operators as network nodes'
     caption: 'Cameras, cars, camper vans, and bicycles, and one entry point for cross-shop discovery and booking.'
     group: 'Commerce & events'
     article: 'arcrent'
-    aspect: '3 / 2'
+    aspect: '16 / 9'
   - src: '/images/posts/arcpass/arcpass-concept.webp'
     alt: 'ArcPass concept illustration: a music festival, a mobile ticket, and an events network'
     title: 'ArcPass: Festival tickets and an events network'

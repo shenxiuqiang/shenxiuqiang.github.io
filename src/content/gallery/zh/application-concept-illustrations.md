@@ -3,19 +3,19 @@ title: 'ArcBlock 应用构想图集'
 description: '从文章里挑出的六张 App 概念插图：租赁、票务、本地服务、旅宿、社群和智能体入口。每张图都能回到它所属的文章。'
 pubDate: '2026-12-24'
 tags: ['ArcBlock', '产品构想', 'AI Agent']
-cover: '/images/posts/arcrent/arcrent-concept.webp'
+cover: '/images/gallery/application-concept-illustrations/arcrent-concept-wide.webp'
 facts:
   - { value: '6 张', label: '文章插图' }
   - { value: '6 篇', label: '相关文章' }
 groups: ['交易与活动', '生活与服务', '社群与网络']
 images:
-  - src: '/images/posts/arcrent/arcrent-concept.webp'
+  - src: '/images/gallery/application-concept-illustrations/arcrent-concept-wide.webp'
     alt: 'ArcRent 概念图：相机、汽车、房车、自行车与手机上的租赁应用界面'
     title: 'ArcRent：租赁商成为网络节点'
     caption: '相机、汽车、房车与自行车等租赁品类，以及一个跨店发现与预约的入口。'
     group: '交易与活动'
     article: 'arcrent'
-    aspect: '3 / 2'
+    aspect: '16 / 9'
   - src: '/images/posts/arcpass/arcpass-concept.webp'
     alt: 'ArcPass 概念图：音乐节现场、手机电子门票与活动网络'
     title: 'ArcPass：音乐节门票与活动网络'
