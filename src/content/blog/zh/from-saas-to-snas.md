@@ -1,12 +1,12 @@
 ---
 title: '从 SaaS 到 SNaS：当软件不再是一个平台，而是一张服务网络'
-description: 'AI 正在把开发 SaaS 的成本降下来。当“能开发”不再稀缺，用户为什么还要选你的 SaaS？本文从一次 ChatGPT 对话整理出一套判断框架：哪些 SaaS 适合去中心化、六个值得重新设计的领域、三层结构、优先级与商业模式，以及一个更大的方向——从 SaaS 到 SNaS（Software Network as a Service）。'
+description: 'AI 正在把开发 SaaS 的成本降下来。当“能开发”不再稀缺，用户为什么还要选你的 SaaS？本文整理出一套判断框架：哪些 SaaS 适合去中心化、六个值得重新设计的领域、三层结构、优先级与商业模式，以及一个更大的方向——从 SaaS 到 SNaS（Software Network as a Service）。'
 pubDate: '2026-12-24'
 tags: ['SaaS', 'SNaS', '去中心化', 'AI Agent', 'ArcBlock']
 cover: '/images/covers/from-saas-to-snas-zh.jpg'
 ---
 
-> 说明：本文根据我与 ChatGPT 的一次对话整理、改写，是一份产品方向的思考，不代表 ArcBlock 的官方路线图；文中提到的 Arc 系列应用都处在构想阶段，不代表已经上线的功能。
+> 说明：本文是一份产品方向的思考，不代表 ArcBlock 的官方路线图；文中提到的 Arc 系列应用都处在构想阶段，不代表已经上线的功能。
 
 如果每个人都能用 AI 快速开发一个 SaaS，用户为什么还要选择你的 SaaS？
 
