@@ -4,11 +4,13 @@ import { localizePath, useTranslations } from '../i18n/utils';
 
 interface Props {
 	lang: Lang;
+	/** 来源标记，用来区分文章、图集等位置的打赏入口 */
+	source?: string;
 }
 
-const { lang } = Astro.props;
+const { lang, source = 'article' } = Astro.props;
 const t = useTranslations(lang);
-const tipHref = `${localizePath(lang, '/tip/')}?utm_source=article&utm_medium=tip_cta&utm_campaign=open_letter`;
+const tipHref = `${localizePath(lang, '/tip/')}?utm_source=${encodeURIComponent(source)}&utm_medium=tip_cta&utm_campaign=open_letter`;
 ---
 
 <aside class="article-tip" aria-label={t.articleTip.cta}>

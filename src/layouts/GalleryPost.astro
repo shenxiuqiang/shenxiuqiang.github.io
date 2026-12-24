@@ -7,6 +7,7 @@
 //   · 侧栏不放字数/阅读时长（对图集没意义），只在最前面放数据条。
 // 刻意保留了文章页的「返回列表」「作者卡」「上一篇 / 下一篇」，
 // 这样从文章列表点进图集不会觉得换了个网站。
+import ArticleTip from '../components/ArticleTip.astro';
 import AuthorCard from '../components/AuthorCard.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import PrevNext from '../components/PrevNext.astro';
@@ -155,6 +156,8 @@ const ogImage = d.cover ?? shots[0]?.src;
 				))}
 			</ul>
 		)}
+
+		<ArticleTip lang={lang} source="gallery" />
 
 		<AuthorCard lang={lang} />
 		<PrevNext lang={lang} prev={prev} next={next} base="/gallery" />
