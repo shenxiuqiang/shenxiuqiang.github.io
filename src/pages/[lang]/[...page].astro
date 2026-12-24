@@ -2,6 +2,7 @@
 import type { GetStaticPathsOptions, Page } from 'astro';
 import FeaturedPosts from '../../components/FeaturedPosts.astro';
 import HeroConstellation from '../../components/HeroConstellation.astro';
+import HomeCategoryNav from '../../components/HomeCategoryNav.astro';
 import Pagination from '../../components/Pagination.astro';
 import PostList from '../../components/PostList.astro';
 import SaveListUrl from '../../components/SaveListUrl.astro';
@@ -9,7 +10,13 @@ import { SITE_TITLE } from '../../consts';
 import { LOCALES, type Lang } from '../../i18n/ui';
 import { localizePath, useTranslations } from '../../i18n/utils';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getPosts, PAGE_SIZE, warnMissingTranslations, type BlogPost } from '../../utils/posts';
+import {
+	getAllCategories,
+	getPosts,
+	PAGE_SIZE,
+	warnMissingTranslations,
+	type BlogPost,
+} from '../../utils/posts';
 
 // 首页也是分页列表：/zh/ 是第 1 页（带简介），/zh/2/、/zh/3/ … 是后续页
 export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
@@ -25,6 +32,7 @@ const { lang } = Astro.params as { lang: Lang };
 const page = Astro.props.page as Page<BlogPost>;
 const t = useTranslations(lang);
 const isFirstPage = page.currentPage === 1;
+const categories = isFirstPage ? await getAllCategories(lang) : [];
 
 await warnMissingTranslations();
 
@@ -35,6 +43,9 @@ const altUrl = localizePath(other, '/');
 <BaseLayout lang={lang} title={SITE_TITLE} description={t.siteDescription} altUrl={altUrl} wide>
 	{/* 知识星图 Hero 只在第 1 页显示 */}
 	{isFirstPage && <HeroConstellation lang={lang} />}
+
+	{/* 头图下方：一条轻量的文章分类导航（只出现在第 1 页） */}
+	{isFirstPage && <HomeCategoryNav lang={lang} categories={categories} />}
 
 	{/* 置顶推荐：只在第 1 页、文章列表上方出现 */}
 	{isFirstPage && <FeaturedPosts posts={page.data} lang={lang} />}

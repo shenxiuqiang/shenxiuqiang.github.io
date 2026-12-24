@@ -1,0 +1,96 @@
+---
+// 首页头图下方的一条轻量分类导航：一行看完四个主分类，直达对应列表。
+import { type Lang } from '../i18n/ui';
+import { localizePath, useTranslations } from '../i18n/utils';
+import type { CategoryInfo } from '../utils/posts';
+
+interface Props {
+	lang: Lang;
+	categories: CategoryInfo[];
+}
+
+const { lang, categories } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<nav class="home-categories" aria-label={t.taxonomy.categoryFilter}>
+	<span class="label">{t.taxonomy.categories}</span>
+	{
+		categories.map((category) => (
+			<a href={localizePath(lang, `/categories/${category.slug}`)}>
+				{category.name[lang]}
+				<span class="count">{category.count}</span>
+			</a>
+		))
+	}
+	<a class="all" href={localizePath(lang, '/categories')}>
+		{t.taxonomy.allCategories}
+	</a>
+</nav>
+
+<style>
+	.home-categories {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 0.25rem 0.35rem;
+		margin: 1.15rem 0 2rem;
+		padding: 0.55rem 0.75rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius);
+		background: var(--surface);
+	}
+
+	.label {
+		font-family: var(--font-mono);
+		font-size: 0.7rem;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--text-soft);
+		margin-right: 0.45rem;
+	}
+
+	.home-categories a {
+		padding: 0.25rem 0.55rem;
+		border-radius: var(--radius-sm);
+		color: var(--text-body);
+		font-size: 0.88rem;
+		line-height: 1.5;
+		text-decoration: none;
+		transition:
+			color 0.15s ease,
+			background 0.15s ease;
+	}
+
+	.home-categories a:hover {
+		color: var(--accent);
+		background: var(--accent-soft);
+	}
+
+	.count {
+		margin-left: 0.3em;
+		font-family: var(--font-mono);
+		font-size: 0.7em;
+		color: var(--text-soft);
+	}
+
+	.home-categories .all {
+		margin-left: auto;
+		font-family: var(--font-mono);
+		font-size: 0.72rem;
+		color: var(--text-soft);
+		white-space: nowrap;
+	}
+
+	@media (max-width: 560px) {
+		.home-categories {
+			padding: 0.6rem 0.65rem;
+		}
+
+		.home-categories .all {
+			margin-left: 0;
+			width: 100%;
+			padding-top: 0.2rem;
+		}
+	}
+</style>
