@@ -2,6 +2,7 @@
 title: 'Blocklet底层支持DHT的建议'
 description: '随着去中心化应用（DApp）的快速发展，ArcBlock平台通过Blocklet框架为开发者提供了模块化、低门槛的开发体验。然而，在实际应用中，去中心化部署带来的节点发现和数据聚合难题限制了DApp的用户体验和生态扩展。如何在保持去中心化特性的同时，简化开发者在服务发现和节点管理…'
 pubDate: '2025-04-08'
+category: 'engineering'
 tags: ['Blocklet', 'NFT', 'Web3']
 cover: '/images/covers/blocklet-dht-proposal.jpg'
 ---

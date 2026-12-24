@@ -2,6 +2,9 @@
 title: '建议 ArcBlock 开源一个去中心化相册（Decentralized Album）作为生态示范项目'
 description: 'ArcBlock 团队投入了大量资源开发 Aistro。我认为 Aistro 是一个不错的 AI 应用，也展示了 ArcBlock 在 AI Agent、AI Workflow 等方向的能力。'
 pubDate: '2026-06-19'
+category: 'product'
+series: 'decentralized-album'
+seriesOrder: 3
 tags: ['Blocklet', 'GLOFTER', 'DID', 'AI']
 cover: '/images/covers/open-source-album-proposal.jpg'
 ---

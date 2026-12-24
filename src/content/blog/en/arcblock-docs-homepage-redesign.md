@@ -2,6 +2,7 @@
 title: 'From Poster Wall to Field Manual: A Redesign Proposal for the ArcBlock Docs Homepage'
 description: 'ArcBlock’s docs homepage already has the right words. The problem is structural: nine poster-like cards sit at the same level, descriptions get cut off, and a new developer cannot see where to start. This is an AI-assisted UX diagnosis and a clickable redesign concept: search and navigation first, get running before reading, let the brand geometry explain the system, and replace covers with an index.'
 pubDate: '2026-12-22'
+category: 'insight'
 tags: ['ArcBlock', 'Documentation', 'UX', 'Design', 'AI']
 cover: '/images/covers/arcblock-docs-homepage-redesign-en.jpg'
 ---

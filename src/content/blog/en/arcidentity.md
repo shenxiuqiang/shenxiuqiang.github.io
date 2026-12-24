@@ -2,6 +2,9 @@
 title: 'ArcIdentity: DAO Member Identity and Contribution Credentials'
 description: 'ArcIdentity is a concept for verifiable identity and contribution credentials in DAOs: anchored by a DID, it turns membership, skills, contributions, task completion, and endorsements into selectively disclosable credentials, with cross-DAO verification, appeals, and corrections. Identity is not owned by a single organization, and one negative assessment should never become a permanent ban. This article covers design principles, core capabilities, composition, and boundaries.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 3
 tags: ['DAO', 'ArcIdentity', 'Identity', 'VC']
 cover: '/images/covers/arcidentity-en.jpg'
 ---
@@ -77,7 +80,3 @@ The first release can do four things: bind a DID; issue, verify, and revoke one 
 The questions to validate are concrete: can a member complete verification without contacting the original administrator? Can a verifier tell a fact from an evaluation? Can an incorrect record be corrected? Do credentials still work after a migration or tool change? Can a holder disclose less without losing the opportunity?
 
 The failure mode of an identity system is not that nobody uses it. It is that it keeps people out. ArcIdentity aims to make trust portable and keep judgment in context, not to turn a person into a permanent file.
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

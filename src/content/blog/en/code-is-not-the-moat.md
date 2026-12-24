@@ -2,6 +2,7 @@
 title: 'Code Is No Longer the Moat — Ecosystems Are: Software Production and the DAO Collaboration Economy in the AI Era'
 description: 'AI is driving the cost of software toward zero, and competition is shifting from code and features to ecosystems, collaboration, and value distribution. This article maps the path of the software industry in the AI era: open source and open protocols, ecosystem moats, DAO governance, and AI agents as a new productive force.'
 pubDate: '2026-12-17'
+category: 'insight'
 tags: ['AI', 'Open Source', 'DAO', 'DID']
 cover: '/images/covers/code-is-not-the-moat-en.jpg'
 ---

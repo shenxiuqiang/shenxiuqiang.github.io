@@ -2,6 +2,9 @@
 title: 'ArcCircle: Decentralized Private Communities'
 description: 'ArcCircle is a concept for a decentralized network of private paid communities and knowledge communities: each circle runs its own node, members use one DID to join many circles, and membership, content access, and revenue sharing can be verified. AFS and AUP let people and AI assistants share one interaction surface. This article explains the idea, its technical foundation, and a phased roadmap.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 8
 tags: ['ArcCircle', 'DID Mesh', 'AFS', 'AUP', 'AI Agent']
 cover: '/images/covers/arccircle-en.jpg'
 ---
@@ -260,7 +263,3 @@ What creators should feel is: the members are theirs, the content is theirs, the
 ---
 
 Reference: [Revisiting the 2020 DApps Architecture: From One Client to Many Nodes to AFS and AUP Shared by Humans and AI](https://www.arcblock.io/en/articles/from-graphql-standard-client-to-afs-and-aup-revisited/)
-
----
-
-This article is part of the ArcBlock Open Application Network series. Related reading: [The ArcBlock Ecosystem: From Applications to an Open Business Internet](/en/blog/arcblock-ecosystem/), [Open Application Network: Making Applications Discoverable, Connected, and Composable](/en/blog/open-application-network/).

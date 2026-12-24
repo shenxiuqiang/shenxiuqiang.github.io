@@ -2,6 +2,9 @@
 title: 'The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration'
 description: 'AI makes applications cheaper to build, and open source makes code reusable. What determines whether an ecosystem lasts is collaboration, governance, and value distribution. This article maps an open collaboration stack of 19 independent DAO tools, how they compose, how to avoid rebuilding the same thing, and the opportunity of a DAO as a Service Network.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 1
 tags: ['DAO', 'Open Collaboration', 'ArcBlock', 'AI Agent', 'Open Source']
 cover: '/images/covers/dao-tooling-en.jpg'
 ---

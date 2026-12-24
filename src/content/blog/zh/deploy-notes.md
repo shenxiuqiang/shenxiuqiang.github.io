@@ -2,6 +2,7 @@
 title: 'GitHub Pages 部署：几个容易踩的坑'
 description: 'base 路径、Pages 的 Source 设置、构建缓存 —— 从零部署时最容易卡住的几个地方。'
 pubDate: '2026-09-15'
+category: 'engineering'
 tags: ['GitHub Pages', 'CI/CD', 'Astro']
 ---
 

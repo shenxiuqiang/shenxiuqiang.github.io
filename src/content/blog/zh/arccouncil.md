@@ -2,6 +2,9 @@
 title: 'ArcCouncil：委员会与授权管理'
 description: 'ArcCouncil 是 DAO 委员会与授权管理的产品构想：为技术、产品、财务、安全与社区委员会定义成员、任期、授权范围、预算权限、多签审批和撤销机制，让日常决策不必每次都全员投票，同时保留可追踪的问责。本文讨论它解决的问题、核心功能、典型流程、工具组合与 MVP 验证路径。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 5
 tags: ['DAO', 'ArcCouncil', 'Governance', 'Delegation']
 cover: '/images/covers/arccouncil-zh.jpg'
 ---
@@ -88,7 +91,3 @@ ArcCouncil 本身不直接产生收入，但降低了组织扩大预算和委托
 - 普通成员能否查清「谁批准了什么」，以及成员离开后权限是否失效。
 
 **如果委员会只让决定更快，却让成员更难知道发生了什么，那它只是把不透明搬进了更正式的房间。** ArcCouncil 想验证另一种可能：不是每个决定都投票，但每个被授权的决定都可追溯、可收回。
-
----
-
-本文是「DAO 工具生态」系列的一部分。相关阅读：[DAO 工具生态：让去中心化应用从单打独斗走向开放协作](/zh/blog/dao-tooling/)。

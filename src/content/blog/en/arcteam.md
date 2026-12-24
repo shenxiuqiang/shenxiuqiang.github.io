@@ -2,6 +2,9 @@
 title: 'ArcTeam: Forming Temporary Teams and Collaborating on Talent'
 description: 'ArcTeam is a concept for forming temporary teams in DAOs and open-source projects: members present their skills, past contributions, and availability through DIDs and verifiable credentials; projects match them to a brief and assemble a team with tasks, milestones, and revenue terms agreed up front. It is not a job board, but a way to make cross-organization, cross-region project collaboration accountable.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 9
 tags: ['DAO', 'ArcTeam', 'Talent', 'Collaboration']
 cover: '/images/covers/arcteam-en.jpg'
 ---
@@ -90,7 +93,3 @@ Do not begin by building a "global talent network." A more realistic MVP: pick o
 The first phase consists of profiles, briefs, and Team Rooms, plus a two-sided closing record; no complex matching or cross-chain payments yet. The questions to validate are specific: will project owners entrust real budget to a temporary team? Will members contribute without an employment relationship? Do the agreed terms reduce disputes at closing? If the answers are yes, add explainable matching and cross-organization credentials.
 
 ArcTeam is not trying to fix "recruiting." It wants a DAO to need people without relying on personal networks and luck. **Get the right people found, make the collaboration explicit, and let the contribution remain.**
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

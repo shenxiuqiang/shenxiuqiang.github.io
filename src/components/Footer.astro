@@ -17,6 +17,10 @@ const year = new Date().getFullYear();
 	<div class="inner">
 		<p>&copy; {year} {AUTHOR} · <span set:html={t.footer.builtWith()} /></p>
 		<p class="links">
+			<a href={localizePath(lang, '/categories')}>{t.taxonomy.categories}</a>
+			<span aria-hidden="true">·</span>
+			<a href={localizePath(lang, '/series')}>{t.taxonomy.series}</a>
+			<span aria-hidden="true">·</span>
 			<a href={localizePath(lang, '/rss.xml')}>RSS</a>
 			<span aria-hidden="true">·</span>
 			<a href={`${localizePath(lang, '/tip/')}?utm_source=footer&utm_medium=link`}>{t.footer.tip}</a>

@@ -2,6 +2,7 @@
 title: '代码不再是壁垒，生态才是：AI 时代的软件生产方式与 DAO 协作经济'
 description: 'AI 让软件的生产成本趋近于零，竞争的焦点正从代码与功能转向生态、协作与分配。本文梳理 AI 时代软件产业的演进路径：开源与开放协议、生态壁垒、DAO 治理，以及 AI Agent 如何成为生态中的新型生产力。'
 pubDate: '2026-12-17'
+category: 'insight'
 tags: ['AI', 'Open Source', 'DAO', 'DID']
 cover: '/images/covers/code-is-not-the-moat-zh.jpg'
 ---

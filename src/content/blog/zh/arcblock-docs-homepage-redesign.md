@@ -2,6 +2,7 @@
 title: '从海报墙到技术手册：给 ArcBlock 文档首页的一次改版建议'
 description: 'ArcBlock 文档首页的文案已经足够好，但信息结构仍像一面封面墙：九张卡片同级并列，说明被截断，新手找不到第一步。本文分享一次由 AI 协助完成的 UX 诊断与可交互改版概念：搜索与目录前置、先跑起来再理解、让品牌几何成为系统地图、用索引替代海报墙。'
 pubDate: '2026-12-22'
+category: 'insight'
 tags: ['ArcBlock', '文档', 'UX', '设计', 'AI']
 cover: '/images/covers/arcblock-docs-homepage-redesign-zh.jpg'
 ---

@@ -2,6 +2,9 @@
 title: 'ArcPass：去中心化票务与活动网络'
 description: 'ArcPass 是面向主办方的去中心化票务与活动网络构想：活动节点自主发行门票凭证，转让、退票、限价与分账按发行规则执行，DID 管理参与凭证与活动关系，Hub 跨平台聚合活动，AI Agent 在授权下发现活动。'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 6
 tags: ['ArcPass', 'DID Mesh', 'NFT', 'Ticketing']
 cover: '/images/covers/arcpass-zh.jpg'
 ---
@@ -159,7 +162,3 @@ ArcPass 想回答的问题不是"NFT 能不能当门票"，而是：**如果主�
 用户不必理解 NFT 或链，只需感受到：票是真的、退得回来、转得明白、不会被随便加价。主办方则应感受到：规则可自主配置、观众关系留得住、结算清楚。
 
 **Your Event. Your Audience. Your Rules.**
-
----
-
-本文是「ArcBlock 开放应用网络」系列的一部分。相关阅读：[ArcBlock 生态：从一个应用到一个开放商业互联网](/zh/blog/arcblock-ecosystem/)、[Open Application Network：让应用被发现、连接和组合](/zh/blog/open-application-network/)。

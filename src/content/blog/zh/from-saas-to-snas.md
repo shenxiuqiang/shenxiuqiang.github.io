@@ -2,6 +2,9 @@
 title: '从 SaaS 到 SNaS：当软件不再是一个平台，而是一张服务网络'
 description: 'AI 正在把开发 SaaS 的成本降下来。当“能开发”不再稀缺，用户为什么还要选你的 SaaS？本文整理出一套判断框架：哪些 SaaS 适合去中心化、六个值得重新设计的领域、三层结构、优先级与商业模式，以及一个更大的方向——从 SaaS 到 SNaS（Software Network as a Service）。'
 pubDate: '2026-12-24'
+category: 'insight'
+series: 'open-application-network'
+seriesOrder: 13
 tags: ['SaaS', 'SNaS', '去中心化', 'AI Agent', 'ArcBlock']
 cover: '/images/covers/from-saas-to-snas-zh.jpg'
 ---

@@ -2,6 +2,9 @@
 title: 'AI 让开发者不再稀缺，但治理更稀缺：回应 Robert Mao 的 DAO 之问'
 description: 'Robert Mao 在 X 上提出：AI 让一个人 + Agent 就能完成产品，大部分 DAO 可能失去意义。本文回应这个判断：AI 降低的是生产成本，不是可信协调成本；开源给可验证与退出，治理决定谁运营、谁定规则、收益怎么分。DAO 工具的重心，应该从众包开发转向治理公共资产。'
 pubDate: '2026-12-21'
+category: 'insight'
+series: 'dao-tooling'
+seriesOrder: 21
 tags: ['DAO', 'AI Agent', 'Open Source', 'Governance', 'ArcBlock']
 cover: '/images/covers/ai-dao-governance-zh.jpg'
 ---

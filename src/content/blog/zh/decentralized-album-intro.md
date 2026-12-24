@@ -2,6 +2,9 @@
 title: '理解去中心化相册：你的照片，你做主'
 description: '每位创作者都经历过这样的痛苦：'
 pubDate: '2025-11-16'
+category: 'product'
+series: 'decentralized-album'
+seriesOrder: 1
 tags: ['Blocklet', '去中心化相册']
 cover: '/images/posts/bafkreicalom4du3w4jp4bga3pgrsztklwntmzn6gyfpjjf6cu3fkom2nfu.webp'
 ---

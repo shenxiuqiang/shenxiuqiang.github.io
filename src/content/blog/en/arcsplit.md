@@ -2,6 +2,9 @@
 title: 'ArcSplit: Automated Revenue Sharing'
 description: 'ArcSplit is a concept for automated revenue sharing: when a DAO, open-source project, or independent app earns revenue, it is distributed across developers, design, content, growth, community, service providers, Hubs, and infrastructure using fixed shares, task contribution, transaction contribution, promotion results, contribution points, milestones, or a mix. It supports periodic settlement, nested team splits, conditional triggers, weight reviews, and freezes, disputes, and appeals.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 11
 tags: ['DAO', 'ArcSplit', 'Revenue Sharing', 'Incentives']
 cover: '/images/covers/arcsplit-en.jpg'
 ---
@@ -109,7 +112,3 @@ Do not build a general engine for seven algorithms first. The MVP can be one app
 Run it for one real month: revenue comes in, the breakdown is computed and published, objections are collected, and payment follows human confirmation. The questions are specific: do members understand why they got what they got? Are objections actually resolved? Next period, are enough people still willing to stay and keep doing the work? If not, no sophisticated algorithm will solve distribution.
 
 ArcSplit is not trying to replace negotiation with code. It wants the result of negotiation to be executable, checkable, and correctable. **How the money is split determines who stays to do the work.**
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

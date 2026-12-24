@@ -2,6 +2,9 @@
 title: 'ArcCare：去中心化健康服务与家庭照护网络'
 description: 'ArcCare 是一个去中心化健康服务与家庭照护网络构想：医院、护理机构与独立护理人员运行服务节点，用户授权后跨机构共享必要记录，DID 与可验证凭证用于身份和资质核验。本文讨论隐私、授权、责任与分阶段落地。'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 11
 tags: ['ArcCare', 'Health Care', 'Privacy', 'DID']
 cover: '/images/covers/arccare-zh.jpg'
 ---
@@ -146,7 +149,3 @@ ArcCare 的目标不是用区块链重做医疗，而是谨慎地补上一个具
 这需要很多非技术工作：合规评估、机构合作、专业监督、保险和应急流程。如果这些基础成立，开放网络可以帮助分散的照护服务形成更连续、更可追责的协作；如果不成立，再漂亮的技术架构也不应该进入真实医疗场景。
 
 **照护不是流量生意。先保证安全和信任，再谈网络规模。**
-
----
-
-本文是「ArcBlock 开放应用网络」系列的一部分。相关阅读：[ArcBlock 生态：从一个应用到一个开放商业互联网](/zh/blog/arcblock-ecosystem/)、[Open Application Network：让应用被发现、连接和组合](/zh/blog/open-application-network/)。

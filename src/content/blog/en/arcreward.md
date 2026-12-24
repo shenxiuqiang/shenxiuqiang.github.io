@@ -2,6 +2,9 @@
 title: 'ArcReward: Contribution Rewards and Incentive Distribution'
 description: 'ArcReward is a concept for contribution rewards and incentive distribution: it links contribution records, points, rewards, and revenue, separates recognition from payment, and supports points, stablecoins, tokens, and NFTs under DAO-defined budgets and rules.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 16
 tags: ['DAO', 'ArcReward', 'Rewards', 'Incentives']
 cover: '/images/covers/arcreward-en.jpg'
 ---
@@ -69,7 +72,3 @@ Clear rules reduce private promises and disputes, contributors can understand th
 Choose one DAO and one budget cycle, limit rewards to three to five categories, and use a fixed budget, public rules, and human review. Start with non-transferable points and one stablecoin, run the full loop of evidence, review, reward, appeal, and payment, and only then consider tokens or NFTs. Do not promise token convertibility at the start; that turns community incentives into speculation.
 
 Conclusion: The point of ArcReward is not to turn every contribution into a token. It is to let an organization say clearly: we saw this contribution and this is how it was confirmed; this is the rule and budget under which we will recognize or reward it; and if there is no cash, we can still acknowledge it another way. Keep contribution proof separate from economic reward, and a community will not be reduced to a price.
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

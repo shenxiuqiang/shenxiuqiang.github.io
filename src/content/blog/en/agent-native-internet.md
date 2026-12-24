@@ -2,6 +2,7 @@
 title: 'The Agent-Native Internet: From App Gateways to an Open Service Network'
 description: 'Trends in the Agent-Native Internet: node discovery, platform challenges, and infrastructure opportunities'
 pubDate: '2026-10-09'
+category: 'insight'
 tags: ['AI', 'Agent', 'Internet', 'Web3']
 cover: '/images/posts/agent-native-internet.webp'
 ---

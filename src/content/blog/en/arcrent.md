@@ -2,6 +2,9 @@
 title: 'ArcRent: A Decentralized Rental Network'
 description: 'ArcRent is a concept for a decentralized rental network built around professional operators, in which inventory nodes own stock, pricing, and availability, Hubs aggregate providers for discovery, DID-signed contracts and handover records make deposits and damage disputes verifiable, and AI agents compare price, stock, distance, and terms; this article covers the product structure, trust mechanisms, business model, and a phased roadmap.'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 5
 tags: ['ArcRent', 'DID Mesh', 'AI Agent', 'Rental']
 cover: '/images/covers/arcrent-en.jpg'
 ---
@@ -153,7 +156,3 @@ Rental is not a one-time payment; it is a time-bound trust. ArcRent wants to tes
 It does not require users to understand DIDs, NFTs, or on-chain records. They should experience only: **it is in stock, the terms are clear, pickup and return are easy, and the deposit comes back cleanly.** For operators, it should mean: the inventory is still yours, the customers are still yours, and you set the rules.
 
 **Your Inventory. Your Terms. Your Customers.**
-
----
-
-This article is part of the ArcBlock Open Application Network series. Related reading: [The ArcBlock Ecosystem: From Applications to an Open Business Internet](/en/blog/arcblock-ecosystem/), [Open Application Network: Making Applications Discoverable, Connected, and Composable](/en/blog/open-application-network/).

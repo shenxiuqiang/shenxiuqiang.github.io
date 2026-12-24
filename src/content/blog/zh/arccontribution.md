@@ -2,6 +2,9 @@
 title: 'ArcContribution：贡献记录与贡献评价'
 description: 'ArcContribution 是 DAO 的贡献记录与评价工具构想：记录代码、Bug 修复、设计、文档、社区答疑、用户引导、内容、资金、资源协调和推广等贡献，整合 GitHub、ArcWork、ArcBounty 等数据，并综合质量、影响、维护责任和同行评审来评价，而不是只看代币持有量、提交次数、工作时长或 AI 代码量。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 14
 tags: ['DAO', 'ArcContribution', 'Contribution', 'Reputation']
 cover: '/images/covers/arccontribution-zh.jpg'
 ---
@@ -79,7 +82,3 @@ MVP 不建议一开始做全组织、全类型的自动评分。更现实的起�
 验证：新贡献者是否被识别？安静的工作是否进入视野？争议是否被认真处理？评审成本是否可承受？刷贡献是否被发现？奖励是否与真实影响相关？
 
 贡献记录的价值，不是把人变成分数，而是让那些没有代币、没有声量、却让项目继续运转的人，被看见并被公平对待。评价永远会有争议；重要的是争议有证据、有规则、有申诉。
-
----
-
-本文是「DAO 工具生态」系列的一部分。相关阅读：[DAO 工具生态：让去中心化应用从单打独斗走向开放协作](/zh/blog/dao-tooling/)。

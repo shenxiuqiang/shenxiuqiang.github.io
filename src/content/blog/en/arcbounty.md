@@ -2,6 +2,9 @@
 title: 'ArcBounty: An Open Bounty Marketplace for Contributions'
 description: 'ArcBounty is a product concept for an open bounty marketplace: DAOs publish bounties, contributors claim and deliver work, and payment follows human acceptance. Tasks cover development, bugs, design, documentation, translation, promotion, content, security audits, testing, and user feedback; it can run standalone or embed in ArcWork. This article covers the workflow, an ArcBlog full-text search example at 500 USDC, AI review boundaries, incentives, and risks.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 8
 tags: ['DAO', 'ArcBounty', 'Bounty', 'Open Source']
 cover: '/images/covers/arcbounty-en.jpg'
 ---
@@ -73,7 +76,3 @@ Bounty funds should come from a treasury, a grant, or project revenue, not token
 Start with one open-source project, around ten bounties, and two or three task types such as development, documentation, and bug fixes. Have maintainers accept work manually, connect basic CI, and do not let AI make final decisions. Confirm that the budget is reserved, that acceptance criteria are workable, and how disputes are handled before opening the marketplace or allowing third-party publishers.
 
 Useful metrics include time from publication to first valid claim, delivery completion rate, first-pass acceptance rate, rework rounds, dispute rate, share of repeat contributors, and actual cost per accepted delivery. **A bounty market is not validated by how many contributors registered. It is validated by whether anyone is willing to complete a second task.**
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

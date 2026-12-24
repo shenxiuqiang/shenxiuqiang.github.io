@@ -2,6 +2,9 @@
 title: '去中心化相册（Decentralized Album）产品需求文档（PRD）'
 description: '去中心化相册的产品需求文档：让用户真正拥有自己的照片，基于去中心化存储、DID 身份与 P2P 分享的完整设计。'
 pubDate: '2025-11-15'
+category: 'product'
+series: 'decentralized-album'
+seriesOrder: 2
 tags: ['Blocklet', '去中心化相册']
 cover: '/images/covers/decentralized-album-prd.jpg'
 ---

@@ -2,6 +2,9 @@
 title: 'ArcDispute: Dispute Resolution for DAOs'
 description: 'ArcDispute is a concept for dispute resolution in DAOs: classified evidence, statements from both sides, mediation, expert review, arbitration, and appeals for disputes over task delivery, contributor rewards, revenue splits, member conduct, and payments, with decisions connected to enforcement. This article covers the process, evidence standards, safeguards against false accusations, and boundaries.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 19
 tags: ['DAO', 'ArcDispute', 'Dispute', 'Arbitration']
 cover: '/images/covers/arcdispute-en.jpg'
 ---
@@ -71,7 +74,3 @@ Beyond that, professional services are possible: mediators, reviewers, and panel
 ## 8. A realistic MVP
 
 A realistic starting point is one DAO and one dispute type, such as task acceptance and reward payment, with a clear evidence checklist and reviewer rules, run through mediation, a small review panel, and one limited appeal. Early cases can use historical disputes or simulated funds without moving real assets; once the process is stable and enforcement responsibility is clear, real payments can be connected. The things to watch are not whether a ruling was produced but whether disputes resolve earlier, whether both sides understand the reasoning, whether enforcement happens, and whether repeated appeals or clear bias appear.
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

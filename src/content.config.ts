@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { CATEGORY_SLUGS, SERIES_SLUGS } from './data/taxonomy';
 
 /**
  * 内容集合（Content Collections）= Astro 对 Markdown 的结构化封装。
@@ -24,6 +25,11 @@ const blogSchema = z.object({
 	pubDate: z.coerce.date(),
 	updatedDate: z.coerce.date().optional(),
 	tags: z.array(z.string()).default([]),
+	// 主分类：互斥，用于 /categories/<slug>/ 页面
+	category: z.enum(CATEGORY_SLUGS),
+	// 系列：可选，用于 /series/<slug>/ 页面；同一系列内按 seriesOrder 升序排列
+	series: z.enum(SERIES_SLUGS).optional(),
+	seriesOrder: z.number().int().positive().optional(),
 	// draft: true 的文章只在本地 dev 时可见，不会发布到线上
 	draft: z.boolean().default(false),
 	// 封面图：public/ 下的路径，例如 /images/posts/xxx.webp

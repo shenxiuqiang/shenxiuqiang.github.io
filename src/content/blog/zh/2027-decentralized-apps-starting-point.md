@@ -2,6 +2,7 @@
 title: '2027：去中心化应用的起点，也是中心化平台失去默认地位的一年'
 description: 'AI 降低了软件开发的门槛，也重组了科技公司的工程组织。本文沿着裁员、资深工程师创业、开放应用网络与 AI Agent 的链条，推演 2027 年为何可能是去中心化应用的起点，以及中心化平台真正的危机所在。'
 pubDate: '2026-12-21'
+category: 'insight'
 tags: ['AI', '去中心化应用', 'DID', '创业']
 cover: '/images/covers/2027-decentralized-apps-zh.jpg'
 ---

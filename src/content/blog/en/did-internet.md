@@ -2,6 +2,7 @@
 title: 'No IP, No DNS — Just DID: How ArcBlock Is Rewriting How the Internet Connects'
 description: 'Most people understand the internet in terms of IP addresses, DNS, and HTTPS certificates. ArcBlock’s DID Mesh proposes replacing domains and centralized CAs with DIDs: DID Names as an on-chain naming trust root, DID-TLS for mutual authentication in 1-RTT, and afs-mesh so devices and friends can network without public IPs. This article explains, for newcomers, why this architecture deserves to be called a foundational breakthrough.'
 pubDate: '2026-12-18'
+category: 'insight'
 tags: ['DID', 'DID Mesh', 'AFS', 'ARC', 'TLS']
 cover: '/images/covers/did-internet-en.jpg'
 ---

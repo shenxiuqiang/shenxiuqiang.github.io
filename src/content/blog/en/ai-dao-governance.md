@@ -2,6 +2,9 @@
 title: 'AI Makes Developers Less Scarce — Governance More Scarce: A Reply to Robert Mao'
 description: 'Robert Mao argued on X that with AI, one person plus an agent can build almost anything, so most DAOs may lose their purpose. This article responds: AI lowers the cost of production, not the cost of credible coordination. Open source gives verifiability and exit; governance decides who operates, sets rules, and shares value. DAO tooling should shift from crowdsourcing development to governing public assets.'
 pubDate: '2026-12-21'
+category: 'insight'
+series: 'dao-tooling'
+seriesOrder: 21
 tags: ['DAO', 'AI Agent', 'Open Source', 'Governance', 'ArcBlock']
 cover: '/images/covers/ai-dao-governance-en.jpg'
 ---

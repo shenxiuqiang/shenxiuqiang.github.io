@@ -2,6 +2,9 @@
 title: 'ArcRules: DAO Charters and Rule Management'
 description: 'ArcRules is a product concept for managing DAO charters as versioned, deliberated, and executable organizational rules. It covers membership, contribution recognition, spending, revenue distribution, proposal thresholds, permission transfer, dispute handling, and dissolution or forking, with a rule editor, change proposals, approvals, execution conditions, permission binding, and version audit. This article explains why it matters, its core features, a typical workflow, its place among other DAO tools, and the limits of a rules DSL.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 6
 tags: ['DAO', 'ArcRules', 'Governance', 'Rules']
 cover: '/images/covers/arcrules-en.jpg'
 ---
@@ -87,7 +90,3 @@ The questions are concrete:
 - Is the prior version still available and understandable?
 
 **The point of rules is not to control people but to make the organization's commitments testable.** If ArcRules only adds documents and does not help members find the basis faster or resolve disputes more easily, it has turned one Markdown file into more Markdown files.
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

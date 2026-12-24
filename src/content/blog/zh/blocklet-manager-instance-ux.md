@@ -2,6 +2,7 @@
 title: '从「Open Instance」的困惑出发：Blocklet Manager 实例管理设计建议'
 description: '一个按钮同时承担打开应用、管理实例和进入 ARC 控制台的职责，很容易走错。本文从 didmail-server 的实际体验出发，讨论 Blocklet Manager 的实例入口模型，并给出以实例详情页和 Surface 选择器为核心的改进建议。'
 pubDate: '2026-12-05'
+category: 'insight'
 tags: ['ARC', 'Blocklet', 'DX', '产品设计']
 cover: '/images/covers/blocklet-manager-instance-ux.jpg'
 ---

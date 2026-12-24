@@ -1,0 +1,75 @@
+---
+import { type SeriesSlug, getSeriesMeta } from '../../../data/taxonomy';
+import { LOCALES, type Lang } from '../../../i18n/ui';
+import { localizePath, useTranslations } from '../../../i18n/utils';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SeriesPostList from '../../../components/SeriesPostList.astro';
+import { getAllSeries, getPostsBySeries } from '../../../utils/posts';
+
+export async function getStaticPaths() {
+	const paths = [];
+	for (const lang of LOCALES) {
+		const series = await getAllSeries(lang);
+		for (const item of series) {
+			paths.push({ params: { lang, series: item.slug } });
+		}
+	}
+	return paths;
+}
+
+const { lang, series: seriesSlug } = Astro.params as { lang: Lang; series: SeriesSlug };
+const t = useTranslations(lang);
+const meta = getSeriesMeta(seriesSlug);
+const posts = await getPostsBySeries(lang, seriesSlug);
+
+if (!meta) {
+	throw new Error(`未知系列：${seriesSlug}`);
+}
+
+const other: Lang = lang === 'zh' ? 'en' : 'zh';
+const otherHasSeries = (await getAllSeries(other)).some((item) => item.slug === seriesSlug);
+const altUrl = localizePath(other, otherHasSeries ? `/series/${seriesSlug}` : '/series');
+---
+
+<BaseLayout
+	lang={lang}
+	title={`${meta.name[lang]} · ${t.taxonomy.series}`}
+	description={meta.description[lang]}
+	altUrl={altUrl}
+	wide
+>
+	<p class="back"><a href={localizePath(lang, '/series')}>{t.taxonomy.backToSeries}</a></p>
+	<p class="eyebrow">
+		{t.taxonomy.series} · {t.taxonomy.seriesCount(posts.length)}
+	</p>
+	<h1>{meta.name[lang]}</h1>
+	<p class="lede">{meta.description[lang]}</p>
+
+	<SeriesPostList posts={posts} lang={lang} />
+</BaseLayout>
+
+<style>
+	.back {
+		margin-bottom: 1.5rem;
+		font-size: 0.9rem;
+	}
+
+	.eyebrow {
+		margin: 0 0 0.4rem;
+		font-family: var(--font-mono);
+		font-size: 0.75rem;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--accent);
+	}
+
+	h1 {
+		margin-bottom: 0.6rem;
+	}
+
+	.lede {
+		color: var(--text-soft);
+		margin-bottom: 2rem;
+		max-width: 48rem;
+	}
+</style>

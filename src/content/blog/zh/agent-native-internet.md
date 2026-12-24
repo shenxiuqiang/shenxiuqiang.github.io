@@ -2,6 +2,7 @@
 title: '智能体原生互联网：从 App 入口到开放服务网络'
 description: 'Agent-Native Internet 的发展趋势、节点发现、平台挑战与基础设施机会'
 pubDate: '2026-10-09'
+category: 'insight'
 tags: ['AI', 'Agent', 'Internet', 'Web3']
 cover: '/images/posts/agent-native-internet.webp'
 ---

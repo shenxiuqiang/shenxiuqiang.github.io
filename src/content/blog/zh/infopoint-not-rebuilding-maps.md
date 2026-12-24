@@ -2,6 +2,9 @@
 title: 'InfoPoint 并不是“重构世界地图”：关于空间 Runtime、渐进式架构与商业落地的一些解释'
 description: '最近发布了 InfoPoint 白皮书后，收到不少反馈。'
 pubDate: '2026-05-23'
+category: 'insight'
+series: 'infopoint'
+seriesOrder: 3
 tags: ['InfoPoint', 'DID', 'Web3', 'AI']
 cover: '/images/covers/infopoint-not-rebuilding-maps.jpg'
 ---

@@ -2,6 +2,7 @@
 title: '给 Astro 静态博客加上每篇文章的阅读量（GA4 Data API + 构建时拉取）'
 description: 'Google Analytics 只收集数据、不提供前端读取接口。本文介绍如何在构建时通过 GA4 Data API 拉取每篇文章的访问量，静态渲染到页面上，并用 GitHub Actions 定时刷新。零服务器、零第三方计数服务。'
 pubDate: '2026-10-09'
+category: 'engineering'
 tags: ['Astro', 'Google Analytics', 'GitHub Pages']
 cover: '/images/posts/astro-ga4-page-views.webp'
 ---

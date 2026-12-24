@@ -2,6 +2,9 @@
 title: 'ArcProposal：DAO 提案与投票系统'
 description: 'ArcProposal 是面向 DAO 的提案与投票系统构想：把提案从一张投票页面扩展为从提出、讨论、修订、投票到执行与结果验证的完整流程。提案通过后可生成任务、预算申请和执行记录，并整理讨论中的争议点。本文讨论其核心功能、示例流程、AI 边界与风险。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 4
 tags: ['DAO', 'ArcProposal', 'Governance', 'Voting']
 cover: '/images/covers/arcproposal-zh.jpg'
 ---
@@ -77,7 +80,3 @@ AI 可以总结讨论、提取争议点与未决问题、比较版本、检查�
 要验证的不是「有多少人投了票」，而是：成员是否在投票前真正读过和支持过？异议是否被保留？执行者是否按里程碑交付？事后能否重建「为什么做、做了什么、结果如何」？整个周期是否比群聊更快、更清楚？
 
 治理的质量，不在于页面上有多少票，而在于决定由谁执行、如何验证、出了问题能否找到记录。ArcProposal 想让提案有始有终。
-
----
-
-本文是「DAO 工具生态」系列的一部分。相关阅读：[DAO 工具生态：让去中心化应用从单打独斗走向开放协作](/zh/blog/dao-tooling/)。

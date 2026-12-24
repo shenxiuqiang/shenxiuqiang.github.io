@@ -2,6 +2,9 @@
 title: 'ArcFederation: DAO Federations and Cross-Organization Collaboration'
 description: 'ArcFederation is a concept for DAO federations and cross-organization collaboration: agreements, cross-DAO proposals, joint projects and funds, shared tasks, service exchange, revenue sharing, and dispute paths, while each DAO keeps its own governance and treasury.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 17
 tags: ['DAO', 'ArcFederation', 'Federation', 'Collaboration']
 cover: '/images/covers/arcfederation-en.jpg'
 ---
@@ -69,7 +72,3 @@ Cooperation lets a DAO with a specialized capability earn revenue and helps smal
 Start with two DAOs and one clearly bounded project: state the goal, acceptance criteria, and license once, without a joint fund or a third party. After one delivery works, add a capped joint fund and revenue sharing. Measure the time from proposal to approval, delivery quality, module reuse, dispute resolution, and whether both sides would collaborate again.
 
 Conclusion: The point of ArcFederation is not to make a DAO bigger, but to make independent DAOs able to collaborate credibly. A DAO can keep its members, rules, and treasury while signing a bounded agreement with another organization. If every DAO rebuilds the same wheel, the ecosystem fragments; if cooperation becomes easier, DAOs can specialize. The most valuable infrastructure may not be the largest DAO, but many small DAOs that can work together reliably.
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

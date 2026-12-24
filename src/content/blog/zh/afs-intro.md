@@ -2,6 +2,9 @@
 title: 'AFS 从入门到实战：理解 ArcBlock 面向 AI Agent 的资源世界'
 description: '第一次看到 AFS，很容易产生一个直觉：它是不是类似 Linux 文件系统，只不过把文件提供给 AI Agent？'
 pubDate: '2026-09-19'
+category: 'guide'
+series: 'arc-from-zero'
+seriesOrder: 5
 tags: ['AFS', 'Blocklet', 'DID', 'AI']
 cover: '/images/posts/bafkreig5ot2phg5to2mow4ji7mndcgbz3mmmimyapsvnbixsvqnmymthge.webp'
 ---

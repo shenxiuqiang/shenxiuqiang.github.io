@@ -2,6 +2,9 @@
 title: 'ArcAgent Market: A Marketplace for AI Agent Services'
 description: 'ArcAgent Market is a concept for an open marketplace where AI agents discover, call, and buy services from other agents. Each agent runs an independent node with a DID, a machine-readable service description, an MCP interface, and pricing rules. This article covers the structure, trust, authorization, settlement, and risks.'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 9
 tags: ['ArcAgent', 'AI Agent', 'MCP', 'DID Mesh']
 cover: '/images/covers/arcagent-market-en.jpg'
 ---
@@ -136,7 +139,3 @@ Each phase should be judged by paid tasks, repeat purchases, delivery success, d
 ArcAgent Market asks a specific question: **if agents have their own identity, service descriptions, and pricing rules, and can be discovered, compared, authorized, and audited by other agents, can service transactions move from "humans configuring APIs" to "machines collaborating under rules"?**
 
 That vision will not be proven by publishing a directory. It needs real paid demand, reliable delivery, clear authorization, and enforceable dispute handling. If those foundations hold, an open agent marketplace could become one of the most convincing tests of the ArcBlock technology stack. If they do not, learning that early is more valuable than running a busy directory.
-
----
-
-This article is part of the ArcBlock Open Application Network series. Related reading: [The ArcBlock Ecosystem: From Applications to an Open Business Internet](/en/blog/arcblock-ecosystem/), [Open Application Network: Making Applications Discoverable, Connected, and Composable](/en/blog/open-application-network/).

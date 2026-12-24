@@ -2,6 +2,9 @@
 title: 'ArcTreasury：DAO 财库管理'
 description: 'ArcTreasury 是面向 DAO 的财库管理工具构想：以多签钱包管理多链资产，记录收支、预算、支出申请与审批，支持自动支付和可读的财务报告，并为储备与风险设定边界。它要回答的不是"钱放在哪"，而是"谁可以花、花在什么上、谁批准、事后能否核对"。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 10
 tags: ['DAO', 'ArcTreasury', 'Treasury', 'Multisig']
 cover: '/images/covers/arctreasury-zh.jpg'
 ---
@@ -91,7 +94,3 @@ AI 适合重复而可核对的财务工作：给到账和发票分类；为申�
 选三到五个真实支出场景跑一个月：服务器、设计外包、社区奖励、储备划拨。要验证的问题很朴素：申请是否变清楚？审批是否更快、更有根据？报告是否能看懂？如果这些都无法坚持，更复杂的自动化只会放大混乱。
 
 ArcTreasury 的价值不是把 DAO 变成公司，而是让资金的使用可以被理解、被授权、被核对。**钱怎么花，应该和钱花在哪里一样清楚。**
-
----
-
-本文是「DAO 工具生态」系列的一部分。相关阅读：[DAO 工具生态：让去中心化应用从单打独斗走向开放协作](/zh/blog/dao-tooling/)。

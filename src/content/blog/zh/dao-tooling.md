@@ -2,6 +2,9 @@
 title: 'DAO 工具生态：让去中心化应用从单打独斗走向开放协作'
 description: 'AI 让应用生产变便宜，开源让代码可复用，但真正决定生态能否持续的，是协作、治理和利益分配。本文整理一套由 19 个独立 DAO 工具组成的开放协作栈，并讨论它们如何组合、如何避免重复造轮子，以及 DAO as a Service Network 的机会。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 1
 tags: ['DAO', '开放协作', 'ArcBlock', 'AI Agent', 'Open Source']
 cover: '/images/covers/dao-tooling-zh.jpg'
 ---

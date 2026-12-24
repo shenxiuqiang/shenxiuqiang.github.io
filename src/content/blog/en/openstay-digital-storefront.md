@@ -2,6 +2,9 @@
 title: 'OpenStay : A Digital Storefront for Every Property'
 description: 'What this is: A community discussion draft. It invites feedback and co-design; it is not a committed product roadmap from any company.'
 pubDate: '2026-03-21'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 4
 tags: ['Blocklet', 'OpenStay']
 cover: '/images/posts/bafkreifg5kpisbxwwlgrhubebtggo3yqkqiusv3q3sszqvvjdtfhg2jdsm.webp'
 ---

@@ -2,6 +2,7 @@
 title: 'ARC 代理配置指南'
 description: '通过环境变量为 ARC 后台实例设置 HTTP 和 HTTPS 代理，配置本地地址例外，并验证实例的出站连接。'
 pubDate: '2026-11-11'
+category: 'engineering'
 tags: ['ARC', 'Networking', 'macOS']
 cover: '/images/covers/arc-proxy-configuration.jpg'
 ---

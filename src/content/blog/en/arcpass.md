@@ -2,6 +2,9 @@
 title: 'ArcPass: A Decentralized Ticketing and Events Network'
 description: 'ArcPass is a concept for a decentralized ticketing and events network in which organizers run their own event nodes, issue tickets as rule-bearing digital credentials, and manage participation records with DIDs, while Hubs aggregate events across platforms, resale, refunds, price caps, and revenue splits follow issuance rules, and AI agents discover events within user-authorized interests; this article covers the product structure, trust mechanisms, business model, and a phased roadmap.'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 6
 tags: ['ArcPass', 'DID Mesh', 'NFT', 'Ticketing']
 cover: '/images/covers/arcpass-en.jpg'
 ---
@@ -156,7 +159,3 @@ The question ArcPass wants to answer is not "can an NFT be a ticket?" but: **if 
 Users should not need to understand NFTs or blockchains. They should experience tickets that are real, refundable, transferable on clear terms, and not casually marked up. Organizers should experience rules they can configure, audiences they can keep, and settlements they can understand.
 
 **Your Event. Your Audience. Your Rules.**
-
----
-
-This article is part of the ArcBlock Open Application Network series. Related reading: [The ArcBlock Ecosystem: From Applications to an Open Business Internet](/en/blog/arcblock-ecosystem/), [Open Application Network: Making Applications Discoverable, Connected, and Composable](/en/blog/open-application-network/).

@@ -2,6 +2,7 @@
 title: 'Deploying to GitHub Pages: A Few Easy Pitfalls'
 description: 'The base path, the Pages Source setting, build caching — the spots where a from-scratch deploy most often gets stuck.'
 pubDate: '2026-09-15'
+category: 'engineering'
 tags: ['GitHub Pages', 'CI/CD', 'Astro']
 ---
 

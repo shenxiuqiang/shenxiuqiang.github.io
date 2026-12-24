@@ -2,6 +2,9 @@
 title: 'ArcLicense: A Network for Licensing Digital Content and AI Data'
 description: 'ArcLicense is a concept for a licensing network for digital content and AI data: creators publish works, rights metadata, and license terms from their own nodes, while buyers and agents acquire purpose-specific licenses. On-chain records cover license credentials, transactions, and revenue splits, not the content itself.'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 12
 tags: ['ArcLicense','AI Data','Licensing','NFT']
 cover: '/images/covers/arclicense-en.jpg'
 ---
@@ -135,7 +138,3 @@ Start from GLOFTER's photography supply and a clear buyer segment, not every con
 ArcLicense wants to test a simple proposition: when license terms are machine-readable, content does not have to leave the creator, and transactions and splits can be verified, can photographers, musicians, designers, and data holders earn more directly from licensing, and can brands and AI companies obtain traceable, lawful sources more easily?
 
 It will not solve copyright automatically or make misappropriation disappear. What it can do is make clear who allows what use under which conditions, and provide discovery, transactions, and records for that permission. **License the Use. Keep the Work.**
-
----
-
-This article is part of the ArcBlock Open Application Network series. Related reading: [The ArcBlock Ecosystem: From Applications to an Open Business Internet](/en/blog/arcblock-ecosystem/), [Open Application Network: Making Applications Discoverable, Connected, and Composable](/en/blog/open-application-network/).

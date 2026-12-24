@@ -2,6 +2,9 @@
 title: 'DIDMail：基于 ArcBlock 的去中心化加密邮件系统'
 description: '在 Web3 通信需求日益增长的背景下，DIDMail 作为一款基于 ArcBlock 平台构建的去中心化加密邮件系统，为用户提供了一种更安全、更自主的数字通信方式。'
 pubDate: '2026-09-06'
+category: 'guide'
+series: 'didmail'
+seriesOrder: 3
 tags: ['Blocklet', 'DIDMail', 'NFT', 'DID']
 cover: '/images/posts/bafkreiegz2pkmcirofcjfemfoigtxorurctff7s5wcbqghzfdihrahz3ge.webp'
 ---

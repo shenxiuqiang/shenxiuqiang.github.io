@@ -1,0 +1,56 @@
+---
+import { LOCALES, type Lang } from '../../../i18n/ui';
+import { localizePath, useTranslations } from '../../../i18n/utils';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SeriesGrid from '../../../components/SeriesGrid.astro';
+import { getAllSeries } from '../../../utils/posts';
+
+export function getStaticPaths() {
+	return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params as { lang: Lang };
+const t = useTranslations(lang);
+const series = await getAllSeries(lang);
+const other: Lang = lang === 'zh' ? 'en' : 'zh';
+---
+
+<BaseLayout
+	lang={lang}
+	title={t.taxonomy.series}
+	description={t.taxonomy.seriesDescription}
+	altUrl={localizePath(other, '/series')}
+	wide
+>
+	<p class="back"><a href={localizePath(lang, '/blog')}>{t.blog.backToList}</a></p>
+	<p class="eyebrow">{t.taxonomy.browseSeries}</p>
+	<h1>{t.taxonomy.series}</h1>
+	<p class="lede">{t.taxonomy.seriesDescription}</p>
+
+	<SeriesGrid series={series} lang={lang} />
+</BaseLayout>
+
+<style>
+	.back {
+		margin-bottom: 1.5rem;
+		font-size: 0.9rem;
+	}
+
+	.eyebrow {
+		margin: 0 0 0.4rem;
+		font-family: var(--font-mono);
+		font-size: 0.75rem;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--accent);
+	}
+
+	h1 {
+		margin-bottom: 0.6rem;
+	}
+
+	.lede {
+		color: var(--text-soft);
+		margin-bottom: 2rem;
+	}
+</style>

@@ -2,6 +2,7 @@
 title: '2027: The Starting Point of Decentralized Apps, and the Year Central Platforms Lose Their Default Status'
 description: 'AI lowers the bar for building software and restructures how technology companies organize engineering. Following the chain from layoffs to senior engineers starting companies, open application networks, and AI agents, this article argues why 2027 may be the starting point for decentralized apps — and where the real crisis for centralized platforms lies.'
 pubDate: '2026-12-21'
+category: 'insight'
 tags: ['AI', 'Decentralized Apps', 'DID', 'Startups']
 cover: '/images/covers/2027-decentralized-apps-en.jpg'
 ---

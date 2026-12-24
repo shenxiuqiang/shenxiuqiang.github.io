@@ -1,5 +1,14 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { BLOG_COLLECTION, type Lang } from '../i18n/ui';
+import {
+	CATEGORIES,
+	SERIES,
+	getSeriesMeta,
+	type CategoryMeta,
+	type CategorySlug,
+	type SeriesMeta,
+	type SeriesSlug,
+} from '../data/taxonomy';
 
 /** 中英文文章的公共类型，两个集合的 frontmatter 结构完全一致 */
 export type BlogPost = CollectionEntry<'blogZh'> | CollectionEntry<'blogEn'>;
@@ -44,6 +53,76 @@ export async function getAllTags(lang: Lang): Promise<TagInfo[]> {
 export async function getPostsByTag(lang: Lang, tag: string): Promise<BlogPost[]> {
 	const posts = await getPosts(lang);
 	return posts.filter((post) => post.data.tags.includes(tag));
+}
+
+export interface CategoryInfo extends CategoryMeta {
+	count: number;
+}
+
+/** 某个语言下所有主分类及文章数（按 taxonomy 中定义的固定顺序） */
+export async function getAllCategories(lang: Lang): Promise<CategoryInfo[]> {
+	const posts = await getPosts(lang);
+	const counts = new Map<string, number>();
+	for (const post of posts) {
+		counts.set(post.data.category, (counts.get(post.data.category) ?? 0) + 1);
+	}
+	return CATEGORIES.map((category) => ({ ...category, count: counts.get(category.slug) ?? 0 }));
+}
+
+/** 某个语言下属于指定主分类的文章 */
+export async function getPostsByCategory(lang: Lang, category: CategorySlug): Promise<BlogPost[]> {
+	const posts = await getPosts(lang);
+	return posts.filter((post) => post.data.category === category);
+}
+
+function bySeriesOrder(a: BlogPost, b: BlogPost): number {
+	const ao = a.data.seriesOrder ?? Number.MAX_SAFE_INTEGER;
+	const bo = b.data.seriesOrder ?? Number.MAX_SAFE_INTEGER;
+	return ao - bo || a.data.pubDate.valueOf() - b.data.pubDate.valueOf();
+}
+
+export interface SeriesInfo extends SeriesMeta {
+	posts: BlogPost[];
+	count: number;
+}
+
+/** 某个语言下所有有内容的系列，按 taxonomy 中定义的固定顺序 */
+export async function getAllSeries(lang: Lang): Promise<SeriesInfo[]> {
+	const posts = await getPosts(lang);
+	return SERIES.map((series) => {
+		const items = posts.filter((post) => post.data.series === series.slug).sort(bySeriesOrder);
+		return { ...series, posts: items, count: items.length };
+	}).filter((series) => series.count > 0);
+}
+
+/** 某个语言下属于指定系列的文章，按 seriesOrder 排序 */
+export async function getPostsBySeries(lang: Lang, series: SeriesSlug): Promise<BlogPost[]> {
+	const posts = await getPosts(lang);
+	return posts.filter((post) => post.data.series === series).sort(bySeriesOrder);
+}
+
+export interface SeriesContext extends SeriesMeta {
+	posts: BlogPost[];
+	index: number;
+	prev?: BlogPost;
+	next?: BlogPost;
+}
+
+/** 某篇文章所在的系列（用于文章底部的系列导航） */
+export async function getSeriesContext(lang: Lang, slug: string): Promise<SeriesContext | undefined> {
+	const posts = await getPosts(lang);
+	const current = posts.find((post) => post.id === slug);
+	const seriesSlug = current?.data.series;
+	if (!seriesSlug) return undefined;
+
+	const meta = getSeriesMeta(seriesSlug);
+	if (!meta) return undefined;
+
+	const items = posts.filter((post) => post.data.series === seriesSlug).sort(bySeriesOrder);
+	const index = items.findIndex((post) => post.id === slug);
+	if (index < 0) return undefined;
+
+	return { ...meta, posts: items, index, prev: items[index - 1], next: items[index + 1] };
 }
 
 /**

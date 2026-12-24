@@ -2,6 +2,9 @@
 title: 'OpenStay（开放宿联）：让每一家旅店拥有自己的「数字店面」'
 description: '文档性质：社区讨论稿，征求意见与共创，不代表任何公司已承诺的开发计划。'
 pubDate: '2026-03-21'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 4
 tags: ['Blocklet', 'OpenStay']
 cover: '/images/posts/bafkreifg5kpisbxwwlgrhubebtggo3yqkqiusv3q3sszqvvjdtfhg2jdsm.webp'
 ---

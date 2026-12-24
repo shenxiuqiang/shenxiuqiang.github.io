@@ -2,6 +2,9 @@
 title: 'ArcLicense：数字内容与 AI 数据授权交易网络'
 description: 'ArcLicense 是一个数字内容与 AI 数据授权网络构想：创作者在自己的节点发布作品、权利元数据与授权规则，买方与 Agent 按用途购买许可；链上只记录授权凭证、交易与分账，内容仍由创作者掌控。'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 12
 tags: ['ArcLicense','AI Data','Licensing','NFT']
 cover: '/images/covers/arclicense-zh.jpg'
 ---
@@ -133,7 +136,3 @@ DID Mesh 不等于全网搜索，AFS 也不承诺跨 Provider 的全局索引；
 ArcLicense 想验证的是：当授权条款可以被机器读取、内容不必离开创作者、交易与分账可以被验证时，摄影师、音乐人、设计师和数据持有人能否获得更直接的许可收入，品牌和 AI 公司能否更容易获得可追溯的合法来源？
 
 它不会自动解决版权，也不会让盗用消失。它能做的是把“谁在什么条件下允许什么使用”讲清楚，并为这种许可提供发现、交易和记录。**License the Use. Keep the Work.**
-
----
-
-本文是「ArcBlock 开放应用网络」系列的一部分。相关阅读：[ArcBlock 生态：从一个应用到一个开放商业互联网](/zh/blog/arcblock-ecosystem/)、[Open Application Network：让应用被发现、连接和组合](/zh/blog/open-application-network/)。

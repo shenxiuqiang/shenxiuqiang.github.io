@@ -46,6 +46,9 @@ title: '文章标题'          # 必填
 description: '一句话摘要'   # 必填，用于列表页和 SEO
 pubDate: '2026-10-07'      # 必填，中英两个文件必须一致
 updatedDate: '2026-10-10'  # 选填
+category: 'engineering'    # 必填：insight / product / guide / engineering
+series: 'arc-from-zero'    # 选填：属于哪个系列
+seriesOrder: 3             # 系列内阅读顺序（1 开始）
 tags: ['Astro', '笔记']     # 选填，默认 []
 draft: false               # 选填，true = 只在本地 dev 可见
 ---
@@ -56,6 +59,12 @@ draft: false               # 选填，true = 只在本地 dev 可见
 1. 在 `src/content/blog/zh/` 写一篇中文文章
 2. 让 AI 翻译成英文，输出到 `src/content/blog/en/`（同名文件）
 3. `git push`，中英文同时上线
+
+### 分类、系列与标签
+
+- **分类**（`category`，必填）：四选一，`insight`（观察与思考）、`product`（产品与构想）、`guide`（技术指南）、`engineering`（工程实践）。显示名和说明在 `src/data/taxonomy.ts`，列表页是 `/zh/categories/` 与 `/zh/categories/<slug>/`。
+- **系列**（`series` + `seriesOrder`，选填）：一组按顺序阅读的文章。系列的标题和说明也在 `src/data/taxonomy.ts`；文章会自动出现在 `/zh/series/<slug>/`，文章底部也会显示系列导航。不要在正文里手写「本文是某某系列的一部分」。
+- **标签**（`tags`）：自由关键词。`/zh/blog/` 的标签筛选默认折叠在「按标签浏览」里，单独的标签页仍然保留。
 
 ### 缺少英文版时会怎样
 

@@ -2,6 +2,9 @@
 title: 'ArcWork: A Decentralized Network for Freelancers and Professionals'
 description: 'ArcWork is a concept for a decentralized freelance network: professionals own an independent DID plus verifiable credentials for skills, work history, portfolios, and reviews, while clients discover them through Talent Hubs and contract directly. AI agents can match talent from natural-language briefs. This article covers trust, contracts, payments, and rollout risks.'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 7
 tags: ['ArcWork', 'Freelance', 'AI Agent', 'DID']
 cover: '/images/covers/arcwork-en.jpg'
 ---
@@ -148,7 +151,3 @@ Metrics should include paid projects, repeat purchases, dispute rate, fraud rate
 ArcWork is not trying to deny the value of platforms. It asks a concrete question: **if professionals own their identity and portable reputation, clients can discover them through multiple Hubs, both sides contract and settle directly, and agents can assist within authorized limits, will freelance relationships be more stable than an account plus a rating plus platform search?**
 
 Competition will be fierce, and demand will not arrive just because protocols are open. For this direction to work, the premise is not a slightly smaller commission. It is that clients find more trustworthy people and professionals keep the relationships they have built. **Your Work. Your Reputation. Your Relationships.**
-
----
-
-This article is part of the ArcBlock Open Application Network series. Related reading: [The ArcBlock Ecosystem: From Applications to an Open Business Internet](/en/blog/arcblock-ecosystem/), [Open Application Network: Making Applications Discoverable, Connected, and Composable](/en/blog/open-application-network/).

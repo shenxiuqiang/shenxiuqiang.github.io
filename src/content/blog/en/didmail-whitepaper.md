@@ -2,6 +2,9 @@
 title: 'DIDMail Technical White Paper: A Decentralized, Secure, and User-Controlled Communication Protocol'
 description: 'Traditional email, a relic of a centralized internet, operates on a model of custodial trust that is no longer tenable. Its architecture is…'
 pubDate: '2025-11-12'
+category: 'product'
+series: 'didmail'
+seriesOrder: 2
 tags: ['DIDMail', 'DID']
 cover: '/images/covers/didmail-whitepaper.jpg'
 ---

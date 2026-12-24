@@ -2,6 +2,9 @@
 title: 'ArcCare: A Decentralized Health and Home Care Network'
 description: 'ArcCare is a concept for a decentralized health and home care network: hospitals, care providers, and independent caregivers run service nodes, and users authorize the minimum necessary records to be shared across organizations. DID and verifiable credentials support identity and license checks. This article covers privacy, consent, liability, and a cautious rollout.'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 11
 tags: ['ArcCare', 'Health Care', 'Privacy', 'DID']
 cover: '/images/covers/arccare-en.jpg'
 ---
@@ -146,7 +149,3 @@ ArcCare is not an attempt to rebuild medicine on a blockchain. It is a cautious 
 That requires a great deal of non-technical work: compliance review, institutional partnerships, professional supervision, insurance, and emergency procedures. If those foundations hold, an open network can help fragmented care services coordinate more continuously and accountably. If they do not, even an elegant technical architecture has no business entering real medical settings.
 
 **Care is not a traffic business. Safety and trust come before network scale.**
-
----
-
-This article is part of the ArcBlock Open Application Network series. Related reading: [The ArcBlock Ecosystem: From Applications to an Open Business Internet](/en/blog/arcblock-ecosystem/), [Open Application Network: Making Applications Discoverable, Connected, and Composable](/en/blog/open-application-network/).

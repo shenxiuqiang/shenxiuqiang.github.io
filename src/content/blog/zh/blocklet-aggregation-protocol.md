@@ -2,6 +2,7 @@
 title: 'Blocklet聚合数据协议：去中心化生态的桥梁'
 description: '随着去中心化应用（DApp）的普及，ArcBlock的Blocklet框架为开发者提供了模块化、低门槛的开发体验。然而，在去中心化环境下，聚合节点与应用节点之间的数据交互面临诸多挑战：如何高效获取分散节点的数据？如何支持不同应用的多样化需求？如何减少开发者的重复工作？本文基于这些…'
 pubDate: '2025-04-08'
+category: 'engineering'
 tags: ['Blocklet', 'Web3']
 cover: '/images/posts/bafkreiehzx634pr6yccrxpkktcpl52vomzul663z55xzsishgdnqf5sbou.webp'
 ---

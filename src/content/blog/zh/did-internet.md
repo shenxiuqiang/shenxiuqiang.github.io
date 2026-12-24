@@ -2,6 +2,7 @@
 title: '不问 IP，只认 DID：ArcBlock 如何重写互联网的连接方式'
 description: '大多数人理解的互联网是 IP、DNS 和 HTTPS 证书。ArcBlock 的 DID Mesh 试图用 DID 取代域名与中心化 CA：DID Names 做链上名字服务，DID-TLS 在 1-RTT 内双向认证，afs-mesh 让设备与好友无需公网 IP 自动组网。本文用新人能看懂的方式，解释这套架构为什么值得称为一次底层突破。'
 pubDate: '2026-12-18'
+category: 'insight'
 tags: ['DID', 'DID Mesh', 'AFS', 'ARC', 'TLS']
 cover: '/images/covers/did-internet-zh.jpg'
 ---

@@ -2,6 +2,9 @@
 title: 'ArcDAO: A Decentralized Organization Management Platform'
 description: 'ArcDAO is a concept for decentralized organization management: every DAO gets an independent organization space for members, roles, multi-level permissions, contribution records, multisig, and governance. It does not require a token and can be combined with ArcIdentity, ArcProposal, and ArcTreasury. This article covers the product logic, a typical workflow, the role of AI, and the minimum viable path.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 2
 tags: ['DAO', 'ArcDAO', 'Organization', 'DID']
 cover: '/images/covers/arcdao-en.jpg'
 ---
@@ -84,7 +87,3 @@ The first release should cover one main line: create an organization space, join
 The question is not how many organizations registered. It is whether a project can stop maintaining its member list in a spreadsheet, whether a member can use their history to explain why they belong, whether a dispute has rules, records, and a responsible person when it arises, and whether the organization can keep running after moving to another deployment.
 
 Treating a DAO as a digital organization means making membership, permissions, and responsibility clear before talking about tokens, voting, and incentives. ArcDAO aims to be that layer.
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

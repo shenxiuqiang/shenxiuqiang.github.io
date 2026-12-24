@@ -2,6 +2,9 @@
 title: 'ArcCommons: A Platform for Open Source Commons'
 description: 'ArcCommons is a concept for a catalog of open source public assets stewarded by DAOs: reusable components, protocol specifications, and design patterns are registered with dependencies, maintainers, security advisories, and consumers so DAOs can reuse first, fork carefully, and co-fund maintenance. This article covers the product logic, core features, incentive design, and boundaries.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 18
 tags: ['DAO', 'ArcCommons', 'Open Source', 'Commons']
 cover: '/images/covers/arccommons-en.jpg'
 ---
@@ -67,7 +70,3 @@ Two distortions should be avoided: demanding free labor because something is pub
 The first version does not need a blockchain, a token, or a large component library. A smaller and more testable MVP would be an open, signed asset registry and search page covering a few high-frequency categories such as identity, payments, and booking; dependency declarations from consumers; maintainer profiles; security advisories; and links for funding. Code stays in its original repositories.
 
 The real test is not how many projects are listed but whether three behaviors happen: do teams consult the catalog before starting, do they actually reuse or improve assets they find, and do maintainers receive sustained support? With page views but no upstream fixes and no funding flows, ArcCommons is still a list of links.
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

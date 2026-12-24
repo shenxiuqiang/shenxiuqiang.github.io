@@ -2,6 +2,9 @@
 title: 'ArcRules：DAO 章程与规则管理'
 description: 'ArcRules 是 DAO 章程与规则管理的产品构想：把章程视为可版本化、可审议、可执行的组织规则，覆盖成员加入、贡献认定、资金支出、收益分配、提案门槛、权限转移、争议处理和解散分叉，并提供规则编辑器、变更提案、审批、执行条件、权限绑定和审计记录。本文讨论它为什么重要、核心功能、典型流程、与其他工具的关系，以及规则 DSL 的边界。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 6
 tags: ['DAO', 'ArcRules', 'Governance', 'Rules']
 cover: '/images/covers/arcrules-zh.jpg'
 ---
@@ -86,7 +89,3 @@ AI 可以协助把讨论整理成结构化条款，指出矛盾、未定义的�
 - 规则变更是否真的经过审议，而非管理员静默修改？
 
 **规则的意义不是把人管住，而是让组织的承诺可以被检验。** 如果 ArcRules 只增加文档数量，却不能让成员更快找到依据、让争议更容易解释，它只是把一份 Markdown 变成了更多份。
-
----
-
-本文是「DAO 工具生态」系列的一部分。相关阅读：[DAO 工具生态：让去中心化应用从单打独斗走向开放协作](/zh/blog/dao-tooling/)。

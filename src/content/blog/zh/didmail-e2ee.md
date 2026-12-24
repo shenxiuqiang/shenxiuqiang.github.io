@@ -2,6 +2,9 @@
 title: 'DIDMail 端到端加密（E2EE）原理与安全说明'
 description: '端到端加密（E2EE）是一种通信安全模型：'
 pubDate: '2025-10-19'
+category: 'guide'
+series: 'didmail'
+seriesOrder: 4
 tags: ['DIDMail', 'DID']
 cover: '/images/covers/didmail-e2ee.jpg'
 ---

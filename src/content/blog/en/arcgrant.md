@@ -2,6 +2,9 @@
 title: 'ArcGrant: DAO Grants and Fund Management'
 description: 'ArcGrant is a concept for an open grants marketplace for DAOs: program publishing, applications and review, voting, milestone management, staged disbursement, deliverable acceptance, and fund-use reporting. This article examines how it could direct capital toward overlooked builders and public goods, and what still needs validation.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 12
 tags: ['DAO', 'ArcGrant', 'Grants', 'Milestones']
 cover: '/images/covers/arcgrant-en.jpg'
 ---
@@ -77,7 +80,3 @@ Start by testing: do applicants from outside the existing circle actually get a 
 If the answer is no, adding more voting mechanisms or on-chain features will not make grants better.
 
 What ArcGrant should aim for is not a bigger budget but a more credible way to allocate it: **a new idea should not have to become famous first, the public should be able to inspect where money went, and work that delivers real value should keep being used.**
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

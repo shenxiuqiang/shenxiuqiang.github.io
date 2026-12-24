@@ -2,6 +2,9 @@
 title: 'ArcGrant：DAO 资助与基金管理'
 description: 'ArcGrant 是面向 DAO 的开放资助市场构想：资助计划发布、申请与评审、投票审批、里程碑管理、分阶段拨款、成果验收和资金使用报告。本文讨论它如何把资金投向尚未被看见的开发者与公共品，以及现阶段需要验证的边界。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 12
 tags: ['DAO', 'ArcGrant', 'Grants', 'Milestones']
 cover: '/images/covers/arcgrant-zh.jpg'
 ---
@@ -77,7 +80,3 @@ MVP 不必一开始就做「全网资助平台」。更现实的起点是：一�
 否则，增加更多投票机制或链上功能也不会让资助变好。
 
 ArcGrant 想争取的不是更大预算，而是更可信的分配方式：**让一个新想法不必先成为名人才能被发现，让公众可以检查资金去向，让真正有价值的交付继续被使用。**
-
----
-
-本文是「DAO 工具生态」系列的一部分。相关阅读：[DAO 工具生态：让去中心化应用从单打独斗走向开放协作](/zh/blog/dao-tooling/)。

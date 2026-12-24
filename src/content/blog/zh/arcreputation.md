@@ -2,6 +2,9 @@
 title: 'ArcReputation：跨 DAO 声誉网络'
 description: 'ArcReputation 是跨 DAO 声誉网络的产品构想：基于 DID 与可验证贡献凭证，按领域、来源和上下文展示成员的历史表现，支持选择性披露、凭证撤回与多个 DAO 独立评价，而不是由中心机构给出一个总分。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 15
 tags: ['DAO', 'ArcReputation', 'Reputation', 'VC']
 cover: '/images/covers/arcreputation-zh.jpg'
 ---
@@ -68,7 +71,3 @@ AI 适合整理带引用的凭证摘要、指出证据缺口、识别过期或�
 更现实的起点是一个 DAO 签发、一个 DAO 查询，聚焦一个领域与少量凭证，先跑通绑定、披露、验证、撤回与申诉，再用于真实招募参考。观察重点不是凭证数量，而是能否节省时间、识别已撤回凭证并处理争议。
 
 结语：ArcReputation 回答的不是“这个人在 DAO 世界值多少分”，而是“谁，在什么领域，基于什么任务和证据，认为他做过什么”。当多个独立组织能可靠回答这个问题，声誉就不再是某个机构的数据库，而成为跨 DAO 协作的共同基础设施。
-
----
-
-本文是「DAO 工具生态」系列的一部分。相关阅读：[DAO 工具生态：让去中心化应用从单打独斗走向开放协作](/zh/blog/dao-tooling/)。

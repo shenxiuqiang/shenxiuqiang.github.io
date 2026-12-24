@@ -3,6 +3,9 @@ title: 'The ArcBlock Ecosystem: From Applications to an Open Business Internet'
 description: 'This is the ArcBlock application ecosystem as I am still imagining it: ArcShop, ArcTask, ArcRent, ArcPass, ArcAgent Market, ArcTrade, ArcCare, ArcLicense, and ArcWork, together with ArcStay, ArcCircle, GLOFTER, ArcBlog, and OpenAds, are all still product ideas of mine. This article explains why they might share identity, connectivity, discovery, and economic mechanisms.'
 pubDate: '2026-12-20'
 updatedDate: '2026-12-21'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 2
 tags: ['ArcBlock', 'Open Ecosystem', 'DID Mesh', 'AI Agent']
 cover: '/images/covers/arcblock-ecosystem-en.jpg'
 ---

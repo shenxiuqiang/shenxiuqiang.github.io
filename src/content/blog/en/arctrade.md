@@ -2,6 +2,9 @@
 title: 'ArcTrade: A Decentralized Procurement and Supply Chain Network for SMEs'
 description: 'ArcTrade is a concept for a decentralized procurement network for SMEs: suppliers run independent nodes for catalogs, credentials, and quotes, while buyers issue RFQs and AI agents compare price, lead time, and fulfillment within authorized limits. Enterprises keep their data and customer relationships.'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 10
 tags: ['ArcTrade','Supply Chain','B2B','AI Agent']
 cover: '/images/covers/arctrade-en.jpg'
 ---
@@ -179,7 +182,3 @@ ArcTrade wants to test a concrete question: **if SME suppliers own their nodes a
 It should not require buyers to understand DIDs, NFTs, or wallets. For a buyer, the experience should simply be more complete quotes, easier comparison, more verifiable suppliers, and someone accountable when something goes wrong. For a supplier, it should mean owning a catalog, customers, and quoting capability without being locked into one platform.
 
 **Your Suppliers. Your Data. Your Relationships.**
-
----
-
-This article is part of the ArcBlock Open Application Network series. Related reading: [The ArcBlock Ecosystem: From Applications to an Open Business Internet](/en/blog/arcblock-ecosystem/), [Open Application Network: Making Applications Discoverable, Connected, and Composable](/en/blog/open-application-network/).

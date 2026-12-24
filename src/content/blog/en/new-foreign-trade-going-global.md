@@ -2,6 +2,7 @@
 title: 'The New Global Trade: Where Does an Ordinary Person’s First Million Come From?'
 description: 'Exporting has gone through five generations of business models — capacity, cross-border e-commerce, social selling, AI-run trade, and local operations abroad. You can start with one country, one kind of buyer, and one product.'
 pubDate: '2026-11-28'
+category: 'insight'
 tags: ['Foreign Trade', 'Global Markets', 'AI', 'Entrepreneurship']
 cover: '/images/covers/new-foreign-trade-going-global-en.jpg'
 ---

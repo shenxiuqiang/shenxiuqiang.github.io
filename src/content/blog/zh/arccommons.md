@@ -2,6 +2,9 @@
 title: 'ArcCommons：开源公共资产管理平台'
 description: 'ArcCommons 是一个开源公共资产目录与 DAO 维护网络构想：把可复用的组件、协议规范和设计模式登记为公共资产，记录依赖关系、维护者、安全问题和实际使用方，让 DAO 优先复用、谨慎分叉、共同出资维护。本文讨论它的产品逻辑、核心功能、激励设计与边界。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 18
 tags: ['DAO', 'ArcCommons', 'Open Source', 'Commons']
 cover: '/images/covers/arccommons-zh.jpg'
 ---
@@ -63,7 +66,3 @@ ArcCommons 是**开源公共资产目录与关系网络**：索引已有仓库�
 初始版本不需要区块链、代币或庞大组件库。MVP 可以是：开放、可签署的资产登记与检索页面，覆盖身份、支付、预约等少数高频类别；让使用方登记依赖；提供维护者档案、安全公告和资助入口；代码仍留在原仓库。
 
 验证的是：团队立项前会不会先查；查到后是否复用或参与改进；维护者是否获得持续支持。否则，它仍只是一个链接列表。
-
----
-
-本文是「DAO 工具生态」系列的一部分。相关阅读：[DAO 工具生态：让去中心化应用从单打独斗走向开放协作](/zh/blog/dao-tooling/)。

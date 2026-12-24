@@ -2,6 +2,9 @@
 title: 'ArcTask: A Decentralized Local Services Network'
 description: 'ArcTask is a concept for a local services network built on DID Mesh, NFT Factory, and the ABT economy: service providers run independent service nodes, users discover and book them through multiple Hubs, and AI agents match needs by location, price, reviews, and capability. This article covers market logic, product architecture, trust mechanisms, business model, and a phased roadmap.'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 7
 tags: ['ArcTask', 'DID Mesh', 'AI Agent', 'Local Services']
 cover: '/images/covers/arctask-en.jpg'
 ---

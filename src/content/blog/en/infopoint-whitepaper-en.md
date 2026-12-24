@@ -2,6 +2,7 @@
 title: 'InfoPoint Whitepaper - A DID-Native Spatial Discovery and AI Retrieval Infrastructure'
 description: 'Version 0.9 Draft'
 pubDate: '2026-05-22'
+category: 'product'
 tags: ['Blocklet', 'InfoPoint', 'DID', 'AI']
 cover: '/images/covers/infopoint-whitepaper-en.jpg'
 ---

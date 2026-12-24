@@ -2,6 +2,9 @@
 title: 'ArcProposal: A Proposal and Voting System for DAOs'
 description: 'ArcProposal is a concept for a proposal and voting system for DAOs: it expands a proposal from a voting page into a full process of drafting, discussion, amendment, voting, execution, and result verification. Passed proposals can generate tasks, budget requests, and execution records, and discussion can be summarized around the points of disagreement. This article covers core capabilities, an illustrative workflow, the role of AI, and risks.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 4
 tags: ['DAO', 'ArcProposal', 'Governance', 'Voting']
 cover: '/images/covers/arcproposal-en.jpg'
 ---
@@ -77,7 +80,3 @@ The first release can be limited to one organization and two or three proposal t
 What to validate is not how many people voted, but whether members actually read and supported a proposal before the vote, whether objections were preserved, whether the executor delivered against milestones, whether the record can later reconstruct why something was done, what was done, and how it turned out, and whether the cycle is faster and clearer than chat.
 
 The quality of governance is not how many votes appear on a page. It is who executes a decision, how it is verified, and whether a record exists when something goes wrong. ArcProposal aims to give proposals a beginning and an end.
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

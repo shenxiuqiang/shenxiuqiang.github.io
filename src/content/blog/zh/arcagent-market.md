@@ -2,6 +2,9 @@
 title: 'ArcAgent Market：AI Agent 服务交易市场'
 description: 'ArcAgent Market 是一个 Agent 服务交易网络构想：每个 Agent 是独立节点，拥有 DID、服务描述、MCP 接口和收费规则，可被其他 Agent 发现、调用与购买。本文讨论其结构、信任与授权。'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 9
 tags: ['ArcAgent', 'AI Agent', 'MCP', 'DID Mesh']
 cover: '/images/covers/arcagent-market-zh.jpg'
 ---
@@ -136,7 +139,3 @@ ArcAgent Market 的价值不在于让 Agent"更自由地花钱"，而在于让 A
 ArcAgent Market 想验证的问题很具体：**当 Agent 拥有自己的身份、服务描述和收费规则，并被其他 Agent 发现、比较、授权和审计时，服务交易能否从"人来配置 API"变成"机器按规则协作"？**
 
 这不是靠发布目录就能成立的愿景。它需要真实的付费需求、可靠的交付、清晰的授权和可执行的争议处理。如果这些基础成立，Agent 之间的开放交易网络会成为 ArcBlock 技术组合最有说服力的验证场之一；如果不成立，尽早知道也比做一个热闹的目录更有价值。
-
----
-
-本文是「ArcBlock 开放应用网络」系列的一部分。相关阅读：[ArcBlock 生态：从一个应用到一个开放商业互联网](/zh/blog/arcblock-ecosystem/)、[Open Application Network：让应用被发现、连接和组合](/zh/blog/open-application-network/)。

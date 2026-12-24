@@ -2,6 +2,7 @@
 title: 'Configure an HTTP proxy for ARC'
 description: 'Set HTTP and HTTPS proxy variables for ARC background instances, configure local exclusions, and verify outbound connections.'
 pubDate: '2026-11-11'
+category: 'engineering'
 tags: ['ARC', 'Networking', 'macOS']
 cover: '/images/covers/arc-proxy-configuration.jpg'
 ---

@@ -2,6 +2,9 @@
 title: 'ArcRent：去中心化租赁网络'
 description: 'ArcRent 面向专业租赁商构建去中心化租赁网络：租赁节点自管库存与档期，Hub 跨店聚合，DID 与可验证的交接记录约束押金和损坏争议，AI Agent 比较价格、库存、距离与租赁条件。'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 5
 tags: ['ArcRent', 'DID Mesh', 'AI Agent', 'Rental']
 cover: '/images/covers/arcrent-zh.jpg'
 ---
@@ -153,7 +156,3 @@ DID Mesh 解决已知 DID 之间的连接、认证与授权，**不是跨库搜�
 它不要求用户理解 DID、NFT 或链上记录。用户应感受到的只是：**有货、条款清楚、取还省事、押金退得明白。** 对租赁商来说，则是：库存还是自己的，客户还是自己的，规则可以自己定。
 
 **Your Inventory. Your Terms. Your Customers.**
-
----
-
-本文是「ArcBlock 开放应用网络」系列的一部分。相关阅读：[ArcBlock 生态：从一个应用到一个开放商业互联网](/zh/blog/arcblock-ecosystem/)、[Open Application Network：让应用被发现、连接和组合](/zh/blog/open-application-network/)。

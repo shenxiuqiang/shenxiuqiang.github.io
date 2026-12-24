@@ -2,6 +2,9 @@
 title: 'ArcTreasury: DAO Treasury Management'
 description: 'ArcTreasury is a concept for DAO treasury management: multi-chain assets held in multisig wallets, with income and expense records, budgets, spend requests, approval flows, automated payments, and readable financial reports under explicit reserve and risk rules. The question is not where the money sits, but who may spend it, on what, with whose approval, and whether it can be reconciled afterward.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 10
 tags: ['DAO', 'ArcTreasury', 'Treasury', 'Multisig']
 cover: '/images/covers/arctreasury-en.jpg'
 ---
@@ -91,7 +94,3 @@ Do not build multi-chain support, automated payments, and complex signing polici
 Run three to five real spending scenarios for a month: servers, design outsourcing, community rewards, a reserve transfer. The questions are modest: are requests clearer? Is approval faster and better grounded? Can a report be understood? If a team cannot sustain even this, more automation will only amplify the chaos.
 
 ArcTreasury's value is not turning a DAO into a company. It is making the use of funds understandable, authorized, and reconcilable. **How money is spent should be as clear as where it went.**
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

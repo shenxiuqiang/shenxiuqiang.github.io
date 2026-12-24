@@ -2,6 +2,9 @@
 title: 'Open Application Network：让应用被发现、连接和组合'
 description: '应用商店让用户找到 App，却把发现权和流量集中在平台手里。Open Application Network 试图用 DID、NFT Factory、AUP、AFS 和 MCP，把应用变成可独立运营、被多个 Hub 发现、被用户和 AI Agent 组合的节点。本文解释它是什么、如何运转，以及为什么它是 AI 时代应用分发的新一层。'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 1
 tags: ['Open Application Network', '应用发现', 'DID Mesh', 'AI Agent']
 cover: '/images/covers/open-application-network-zh.jpg'
 ---

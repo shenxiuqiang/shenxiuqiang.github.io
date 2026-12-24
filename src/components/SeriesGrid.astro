@@ -1,0 +1,135 @@
+---
+// 系列卡片网格。首页/文章列表和 /series/ 总览共用。
+import { type Lang } from '../i18n/ui';
+import { localizePath, useTranslations } from '../i18n/utils';
+import type { SeriesInfo } from '../utils/posts';
+
+interface Props {
+	lang: Lang;
+	series: SeriesInfo[];
+}
+
+const { lang, series } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<ul class="series-grid">
+	{
+		series.map((item, index) => (
+			<li>
+				<a class="series-card" href={localizePath(lang, `/series/${item.slug}`)}>
+					<span class="topline">
+						<span class="kicker">
+							<span class="index">{String(index + 1).padStart(2, '0')}</span>
+							{t.taxonomy.series}
+						</span>
+						<span class="count">{t.taxonomy.seriesCount(item.count)}</span>
+					</span>
+					<h3>{item.name[lang]}</h3>
+					<p>{item.description[lang]}</p>
+					<span class="cta">
+						{t.taxonomy.readSeries} <span aria-hidden="true">→</span>
+					</span>
+				</a>
+			</li>
+		))
+	}
+</ul>
+
+<style>
+	.series-grid {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 1rem;
+	}
+
+	.series-card {
+		height: 100%;
+		display: flex;
+		flex-direction: column;
+		padding: 1.15rem 1.3rem;
+		background: var(--surface-raised);
+		border: 1px solid var(--border);
+		border-radius: var(--radius);
+		color: inherit;
+		text-decoration: none;
+		transition:
+			border-color 0.15s ease,
+			background 0.15s ease;
+	}
+
+	.series-card:hover {
+		border-color: var(--accent);
+		background: var(--surface-hover);
+		text-decoration: none;
+	}
+
+	.topline {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 0.5rem;
+	}
+
+	.kicker,
+	.count,
+	.cta {
+		font-family: var(--font-mono);
+		font-size: 0.7rem;
+		letter-spacing: 0.05em;
+		color: var(--text-soft);
+	}
+
+	.kicker {
+		color: var(--accent);
+		text-transform: uppercase;
+	}
+
+	.index {
+		opacity: 0.65;
+		margin-right: 0.35rem;
+	}
+
+	.series-card h3 {
+		font-family: var(--font-head);
+		font-size: 1.08rem;
+		font-weight: 600;
+		line-height: 1.35;
+		color: var(--text);
+		margin: 0.55rem 0 0.35rem;
+		letter-spacing: -0.01em;
+	}
+
+	.series-card:hover h3 {
+		color: var(--accent);
+	}
+
+	.series-card p {
+		font-size: 0.87rem;
+		line-height: 1.58;
+		color: var(--text-body);
+		margin: 0 0 0.9rem;
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+
+	.cta {
+		margin-top: auto;
+		color: var(--text-soft);
+	}
+
+	.series-card:hover .cta {
+		color: var(--accent);
+	}
+
+	@media (max-width: 720px) {
+		.series-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>

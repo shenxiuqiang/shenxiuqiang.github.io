@@ -2,6 +2,9 @@
 title: 'ArcReputation: A Cross-DAO Reputation Network'
 description: 'ArcReputation is a concept for a cross-DAO reputation network: verifiable contribution credentials issued by independent DAOs, presented by domain, source, and context with selective disclosure and revocation, instead of one global score controlled by a central authority.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 15
 tags: ['DAO', 'ArcReputation', 'Reputation', 'VC']
 cover: '/images/covers/arcreputation-en.jpg'
 ---
@@ -71,7 +74,3 @@ DAOs save repeated due diligence. Contributors can accumulate portable records o
 A better starting point is one DAO issuing and one DAO querying in a single domain, with a small set of credentials. Run DID binding, selective disclosure, verification, revocation, and appeal through one recruitment reference. Measure whether the process saves time, identifies revoked credentials, and resolves disputes, not how many credentials were issued.
 
 Conclusion: ArcReputation is not trying to answer "How much is this person worth in the DAO world?" It is trying to answer "Who, in which domain, based on what task and evidence, believes this person has done what?" When multiple independent organizations can answer that question reliably, reputation stops being one organization's database and becomes shared infrastructure for collaboration across DAOs.
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

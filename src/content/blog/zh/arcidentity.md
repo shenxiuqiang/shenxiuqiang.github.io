@@ -2,6 +2,9 @@
 title: 'ArcIdentity：DAO 成员身份与贡献凭证'
 description: 'ArcIdentity 是面向 DAO 的可验证身份与贡献凭证构想：以 DID 为锚点，把成员资格、技能、贡献、任务完成与推荐签发为可选择披露的凭证，支持跨 DAO 验证、申诉与纠错。身份不属于某一个组织，也不会因一次负面评价被永久剥夺。本文讨论其设计原则、核心功能、组合方式与边界。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 3
 tags: ['DAO', 'ArcIdentity', 'Identity', 'VC']
 cover: '/images/covers/arcidentity-zh.jpg'
 ---
@@ -75,7 +78,3 @@ AI 可以把作品和任务映射到技能类别，提示缺失的证据，帮�
 要验证的问题很具体：成员能否不联系原组织管理员就完成验证？验证方能否分清事实与评价？错误记录能否被纠正？迁移或更换工具后凭证是否仍然有效？持有人能否少披露而不失去机会？
 
 身份系统的失败模式不是没人使用，而是把人挡在门外。ArcIdentity 的目标是让信任可以携带、让判断保留语境，而不是把人变成一个永久档案。
-
----
-
-本文是「DAO 工具生态」系列的一部分。相关阅读：[DAO 工具生态：让去中心化应用从单打独斗走向开放协作](/zh/blog/dao-tooling/)。

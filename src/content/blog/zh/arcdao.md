@@ -2,6 +2,9 @@
 title: 'ArcDAO：去中心化组织管理平台'
 description: 'ArcDAO 是面向开源项目与各类协作组织的去中心化组织管理构想：每个 DAO 拥有独立的组织空间，统一管理成员、角色、多级权限、贡献记录、多签与治理模式。它不要求组织发行代币，并可与 ArcIdentity、ArcProposal、ArcTreasury 等工具组合。本文说明其产品逻辑、典型流程、AI 边界与最小可行路径。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 2
 tags: ['DAO', 'ArcDAO', 'Organization', 'DID']
 cover: '/images/covers/arcdao-zh.jpg'
 ---
@@ -84,7 +87,3 @@ AI 可以生成角色与权限模板、起草章程、提醒角色长期空置�
 验证问题不是注册了多少组织，而是：项目能否不再靠电子表格维护成员？成员能否用历史说明自己为何属于这里？出现争议时能否找到规则、记录和负责人？换一个部署环境后，组织能否继续运转？
 
 把 DAO 当作数字组织来运营，意味着先讲清成员关系、权限与责任，再谈代币、投票和激励。ArcDAO 想做的，就是这层基础。
-
----
-
-本文是「DAO 工具生态」系列的一部分。相关阅读：[DAO 工具生态：让去中心化应用从单打独斗走向开放协作](/zh/blog/dao-tooling/)。

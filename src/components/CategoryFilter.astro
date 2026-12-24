@@ -1,0 +1,81 @@
+---
+// 主分类筛选条：全部 + 各分类（带文章数）。和 TagFilter 同样的视觉语言，但分类数少、更醒目。
+import { type Lang } from '../i18n/ui';
+import { localizePath, useTranslations } from '../i18n/utils';
+import type { CategorySlug } from '../data/taxonomy';
+import type { CategoryInfo } from '../utils/posts';
+
+interface Props {
+	lang: Lang;
+	categories: CategoryInfo[];
+	/** 当前激活的分类；不传表示在「全部文章」页 */
+	active?: CategorySlug;
+}
+
+const { lang, categories, active } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<nav class="category-filter" aria-label={t.taxonomy.categoryFilter}>
+	<a class:list={['chip', { active: !active }]} href={localizePath(lang, '/blog')}>
+		{t.taxonomy.all}
+	</a>
+	{
+		categories.map(({ slug, name, count }) => (
+			<a
+				class:list={['chip', { active: active === slug }]}
+				href={localizePath(lang, `/categories/${slug}`)}
+			>
+				{name[lang]}
+				<span class="count">{count}</span>
+			</a>
+		))
+	}
+</nav>
+
+<style>
+	.category-filter {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin-bottom: 1.5rem;
+	}
+
+	.chip {
+		font-family: var(--font-body);
+		font-size: 0.9rem;
+		font-weight: 500;
+		padding: 0.4rem 0.75rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-sm);
+		color: var(--text-soft);
+		background: var(--surface-raised);
+		text-decoration: none;
+		transition:
+			color 0.15s ease,
+			border-color 0.15s ease,
+			background 0.15s ease;
+	}
+
+	.chip:hover {
+		border-color: var(--accent);
+		color: var(--accent);
+	}
+
+	.chip .count {
+		font-family: var(--font-mono);
+		font-size: 0.72em;
+		opacity: 0.55;
+		margin-left: 0.35em;
+	}
+
+	.chip.active {
+		background: var(--accent);
+		border-color: var(--accent);
+		color: var(--on-accent);
+	}
+
+	.chip.active .count {
+		opacity: 0.8;
+	}
+</style>

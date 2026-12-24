@@ -1,0 +1,154 @@
+---
+// 系列详情页的编号文章列表：保留 PostList 的卡片样式，多一个阅读顺序号。
+import { type Lang } from '../i18n/ui';
+import { localizePath, useTranslations } from '../i18n/utils';
+import { getReadingTime, type BlogPost } from '../utils/posts';
+import FormattedDate from './FormattedDate.astro';
+
+interface Props {
+	posts: BlogPost[];
+	lang: Lang;
+}
+
+const { posts, lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+{
+	posts.length === 0 ? (
+		<p>{t.blog.empty}</p>
+	) : (
+		<ol class="series-post-list">
+			{posts.map((post, index) => (
+				<li>
+					<a href={localizePath(lang, `/blog/${post.id}`)} class:list={[{ 'has-cover': post.data.cover }]}>
+						<span class="order" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+						<div class="card-body">
+							<h2>{post.data.title}</h2>
+							<p class="excerpt">{post.data.description}</p>
+							<p class="meta">
+								<FormattedDate date={post.data.pubDate} lang={lang} />
+								<span aria-hidden="true">·</span>
+								<span>{t.blog.minutes(getReadingTime(post.body, lang))}</span>
+							</p>
+						</div>
+						{post.data.cover && (
+							<img class="thumb" src={post.data.cover} alt="" loading="lazy" />
+						)}
+					</a>
+				</li>
+			))}
+		</ol>
+	)
+}
+
+<style>
+	.series-post-list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1rem;
+	}
+
+	.series-post-list li {
+		margin: 0;
+	}
+
+	.series-post-list a {
+		display: flex;
+		align-items: flex-start;
+		gap: 1.1rem;
+		padding: 1.25rem 1.4rem;
+		background: var(--surface-raised);
+		border: 1px solid var(--border);
+		border-radius: var(--radius);
+		color: inherit;
+		transition:
+			border-color 0.15s ease,
+			background 0.15s ease;
+	}
+
+	.series-post-list a:hover {
+		text-decoration: none;
+		background: var(--surface-hover);
+		border-color: var(--accent);
+	}
+
+	.order {
+		flex: 0 0 2.4rem;
+		font-family: var(--font-mono);
+		font-size: 0.95rem;
+		line-height: 1.45rem;
+		color: var(--accent);
+		letter-spacing: 0.02em;
+	}
+
+	.card-body {
+		flex: 1;
+		min-width: 0;
+	}
+
+	.thumb {
+		width: 200px;
+		aspect-ratio: 16 / 9;
+		object-fit: contain;
+		background: var(--bg-soft);
+		border-radius: var(--radius-sm);
+		flex-shrink: 0;
+		border: 1px solid var(--border);
+	}
+
+	h2 {
+		font-family: var(--font-head);
+		margin: 0 0 0.4rem;
+		font-size: 1.1rem;
+		font-weight: 600;
+		color: var(--text);
+		letter-spacing: -0.01em;
+		transition: color 0.15s ease;
+	}
+
+	a:hover h2 {
+		color: var(--accent);
+	}
+
+	.excerpt {
+		margin: 0 0 0.7rem;
+		font-size: 0.9rem;
+		color: var(--text-body);
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+
+	.meta {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.6rem;
+		font-family: var(--font-mono);
+		font-size: 0.75rem;
+		font-weight: 500;
+		letter-spacing: 0.02em;
+		color: var(--text-soft);
+		margin: 0;
+	}
+
+	@media (max-width: 720px) {
+		.series-post-list a.has-cover {
+			flex-wrap: wrap;
+		}
+
+		.series-post-list .thumb {
+			width: 100%;
+			order: 3;
+		}
+
+		.order {
+			flex-basis: 2rem;
+		}
+	}
+</style>

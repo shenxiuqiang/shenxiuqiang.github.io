@@ -2,6 +2,9 @@
 title: 'ArcDAO Agent：DAO 的 AI 管理助手'
 description: 'ArcDAO Agent 是一个面向 DAO 的 AI 管理助手构想：每个 DAO 拥有经过授权、可审计的 Agent，读取提案、任务、财务和贡献数据，回答问题并生成操作草稿；资金转移、规则修改与成员处罚仍须按授权规则由人审批。本文讨论其权限模型、典型流程与边界。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 20
 tags: ['DAO', 'ArcDAO Agent', 'AI Agent', 'MCP']
 cover: '/images/covers/arcdao-agent-zh.jpg'
 ---
@@ -59,7 +62,3 @@ Agent 可以执行经授权的操作：创建任务、发布悬赏、生成提�
 MVP 从一个 DAO、只读开始：先连接提案和任务，提供带来源的问答；再加入草稿；最后才对“创建任务、发布悬赏”等低风险动作开放“审批后执行”。资金转移、规则修改和成员处罚不进入早期 MVP。验证包括历史回放、权限边界、提示注入测试和人工对比：答案是否准确、草稿是否省时、动作是否正确拦截。成功标准不是“Agent 能否自主运营 DAO”，而是成员是否信任它、能否及时叫停和纠正。
 
 **AI 可以承担整理和起草，但不能替代授权与责任。** 健康的 ArcDAO Agent 应让 DAO 更快看清自己在做什么、钱花在哪里、谁在贡献、风险在哪里，而不是把判断权悄悄交给黑箱。
-
----
-
-本文是「DAO 工具生态」系列的一部分。相关阅读：[DAO 工具生态：让去中心化应用从单打独斗走向开放协作](/zh/blog/dao-tooling/)。

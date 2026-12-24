@@ -2,6 +2,9 @@
 title: 'From SaaS to SNaS: When Software Becomes a Service Network'
 description: 'AI is making it cheaper to build SaaS. When building is no longer scarce, why should users choose yours? This article lays out a framework: which SaaS categories are worth decentralizing, six domains to redesign, a three-layer structure, priorities, and business models — and a larger shift from SaaS to SNaS (Software Network as a Service).'
 pubDate: '2026-12-24'
+category: 'insight'
+series: 'open-application-network'
+seriesOrder: 13
 tags: ['SaaS', 'SNaS', 'Decentralization', 'AI Agent', 'ArcBlock']
 cover: '/images/covers/from-saas-to-snas-en.jpg'
 ---

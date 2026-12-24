@@ -2,6 +2,7 @@
 title: 'Adding Per-Post View Counts to a Static Astro Blog (GA4 Data API at Build Time)'
 description: 'Google Analytics collects data but offers no frontend API to read it. This guide shows how to pull per-post page views via the GA4 Data API at build time, render them as static HTML, and refresh daily with GitHub Actions — no servers, no third-party counters.'
 pubDate: '2026-10-09'
+category: 'engineering'
 tags: ['Astro', 'Google Analytics', 'GitHub Pages']
 cover: '/images/posts/astro-ga4-page-views.webp'
 ---

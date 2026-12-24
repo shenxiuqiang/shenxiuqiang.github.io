@@ -3,6 +3,9 @@ title: 'ArcBlock 生态：从一个应用到一个开放商业互联网'
 description: '这是我仍在构想阶段的 ArcBlock 应用生态：ArcShop、ArcTask、ArcRent、ArcPass、ArcAgent Market、ArcTrade、ArcCare、ArcLicense、ArcWork 与 ArcStay、ArcCircle、GLOFTER、ArcBlog、OpenAds 目前都只是产品想法；本文讨论它们为什么值得共享身份、连接、发现和经济机制。'
 pubDate: '2026-12-20'
 updatedDate: '2026-12-21'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 2
 tags: ['ArcBlock', '开放生态', 'DID Mesh', 'AI Agent']
 cover: '/images/covers/arcblock-ecosystem-zh.jpg'
 ---

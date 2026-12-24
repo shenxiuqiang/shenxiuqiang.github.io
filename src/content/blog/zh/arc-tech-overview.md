@@ -2,6 +2,9 @@
 title: 'ARC 技术总览：Agentic Realm Computer 的技术图谱、技术清单与教程索引'
 description: '一页看懂 ArcBlock ARC 的全部技术面：从 ARC Runtime、AFS、AUP、Web Device、Blocklet 到身份与数据空间、Agent Access，每一层都给出官方文档入口和本站对应教程，方便先总览、再深入。'
 pubDate: '2026-10-12'
+category: 'guide'
+series: 'arc-from-zero'
+seriesOrder: 1
 tags: ['ARC', 'AFS', 'AUP', 'Blocklet', 'AI']
 cover: '/images/covers/arc-tech-overview.jpg'
 ---

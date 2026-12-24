@@ -5,12 +5,14 @@ import AuthorCard from '../components/AuthorCard.astro';
 import ArticleTip from '../components/ArticleTip.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import PrevNext from '../components/PrevNext.astro';
+import SeriesNav from '../components/SeriesNav.astro';
 import TableOfContents from '../components/TableOfContents.astro';
 import { AUTHOR, GITHUB_URL } from '../consts';
+import { getCategoryMeta, type CategorySlug } from '../data/taxonomy';
 import { type Lang } from '../i18n/ui';
 import { localizePath, useTranslations } from '../i18n/utils';
 import { getPageViews } from '../utils/pageViews';
-import { getReadingTime, type BlogPost } from '../utils/posts';
+import { getReadingTime, getSeriesContext, type BlogPost } from '../utils/posts';
 import BaseLayout from './BaseLayout.astro';
 
 interface Heading {
@@ -26,6 +28,7 @@ interface Props {
 	pubDate: Date;
 	updatedDate?: Date;
 	tags?: string[];
+	category: CategorySlug;
 	cover?: string;
 	/** 文章 slug，用于定位构建时生成的 OG 分享图 */
 	slug?: string;
@@ -43,6 +46,7 @@ const {
 	pubDate,
 	updatedDate,
 	tags = [],
+	category,
 	cover,
 	slug,
 	body = '',
@@ -56,6 +60,8 @@ const {
 const ogImage = cover ?? (slug ? `/og/${lang}--${slug}.png` : undefined);
 
 const t = useTranslations(lang);
+const categoryMeta = getCategoryMeta(category);
+const series = slug ? await getSeriesContext(lang, slug) : undefined;
 const minutes = getReadingTime(body, lang);
 // 访问量：构建时从 GA4 拉取；新文章或未配置 GA 时不显示
 const views = slug ? getPageViews(lang, slug) : undefined;
@@ -78,10 +84,12 @@ const linkedinShareHref = `https://www.linkedin.com/sharing/share-offsite/?url=$
 	<!-- 面包屑 + 元信息 -->
 	<div class="crumbs">
 		<a href={localizePath(lang, '/blog')} data-back-list data-lang={lang}>{t.blog.backToList.replace('← ', '')}</a>
-		{tags[0] && (
+		{categoryMeta && (
 			<>
 				<span class="sep">/</span>
-				<span class="crumb-tag">{tags[0]}</span>
+				<a class="crumb-category" href={localizePath(lang, `/categories/${category}`)}>
+					{categoryMeta.name[lang]}
+				</a>
 			</>
 		)}
 		<span class="crumb-meta">
@@ -159,6 +167,8 @@ const linkedinShareHref = `https://www.linkedin.com/sharing/share-offsite/?url=$
 					))}
 				</ul>
 			)}
+
+			{series && <SeriesNav lang={lang} series={series} />}
 
 			<AuthorCard lang={lang} />
 			<PrevNext lang={lang} prev={prev} next={next} />
@@ -345,6 +355,10 @@ const linkedinShareHref = `https://www.linkedin.com/sharing/share-offsite/?url=$
 	}
 
 	.crumb-tag {
+		color: var(--accent2);
+	}
+
+	.crumbs .crumb-category {
 		color: var(--accent2);
 	}
 

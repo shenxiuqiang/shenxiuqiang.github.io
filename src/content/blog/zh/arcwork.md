@@ -2,6 +2,9 @@
 title: 'ArcWork：去中心化自由职业与专业人才网络'
 description: 'ArcWork 是一个去中心化自由职业网络构想：专业人士拥有独立 DID、可验证的作品与评价凭证，客户通过 Hub 发现并直接签约结算，AI Agent 可按自然语言需求匹配人才。本文讨论信任、合同、支付与落地风险。'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 7
 tags: ['ArcWork', 'Freelance', 'AI Agent', 'DID']
 cover: '/images/covers/arcwork-zh.jpg'
 ---
@@ -146,7 +149,3 @@ NFT Factory 可以用于专业人士或节点的参与凭证，但其转让性�
 ArcWork 不是要否认平台的价值，而是想回答：**如果专业人士拥有自己的身份和可携带的信誉，客户可以通过多个 Hub 发现他们，双方直接签约结算，Agent 也能在授权范围内帮助匹配，那么自由职业关系是否会比"账户 + 评分 + 平台搜索"更稳定？**
 
 竞争会很激烈，需求也不会因为协议开放就自动到来。这个方向成立的前提，不是少收一点佣金，而是让客户找到更可信的人，让专业人士留住自己积累的关系。**Your Work. Your Reputation. Your Relationships.**
-
----
-
-本文是「ArcBlock 开放应用网络」系列的一部分。相关阅读：[ArcBlock 生态：从一个应用到一个开放商业互联网](/zh/blog/arcblock-ecosystem/)、[Open Application Network：让应用被发现、连接和组合](/zh/blog/open-application-network/)。

@@ -2,6 +2,9 @@
 title: 'ArcCouncil: Committees and Delegated Authority'
 description: 'ArcCouncil is a product concept for managing DAO committees and delegated authority: it defines membership, terms, scope of authority, budget limits, multisig approvals, and revocation for technical, product, finance, security, and community committees, so not every decision needs a full vote while accountability stays traceable. This article covers the problem, core features, a typical workflow, how it composes with other DAO tools, and an MVP path.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 5
 tags: ['DAO', 'ArcCouncil', 'Governance', 'Delegation']
 cover: '/images/covers/arccouncil-en.jpg'
 ---
@@ -88,7 +91,3 @@ The test is not whether the committee page looks good. The questions are:
 - Can ordinary members find out who approved what, and does access end when a member leaves?
 
 **If a committee makes decisions faster while making it harder for members to see what happened, it has simply moved opacity into a more formal room.** ArcCouncil tests another possibility: not every decision is voted on, but every delegated decision can be traced and revoked.
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

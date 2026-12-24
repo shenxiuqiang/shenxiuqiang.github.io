@@ -2,6 +2,9 @@
 title: 'ArcRoyalty: Ongoing Revenue and Royalties for Open Source'
 description: 'ArcRoyalty is a concept for open-source sustainability: when commercial applications use open-source components, voluntary commercial revenue-sharing agreements could support original maintainers, core contributors, derivative contributors, ecosystem promoters, and public infrastructure maintainers. This article makes clear that open-source licenses do not require royalties and examines the mechanism, composition, and risks.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 13
 tags: ['DAO', 'ArcRoyalty', 'Open Source', 'Royalties']
 cover: '/images/covers/arcroyalty-en.jpg'
 ---
@@ -84,7 +87,3 @@ An MVP could start with a component that has a clear commercial support relation
 Test first: do commercial users join voluntarily, and can they explain the value? Are reports and payments on time? Do contributors accept the allocation rules? Are administrative costs manageable? Can non-participants still use the software freely? If there are no willing payers, or if the rules only work through legal threats, the model does not stand.
 
 ArcRoyalty is not a tax on open source. It is a test of whether **voluntary, transparent, workable agreements can give maintainers ongoing support when commercial applications genuinely benefit from their work, without changing the freedom open source gives everyone.**
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

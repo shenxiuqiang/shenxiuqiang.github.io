@@ -2,6 +2,9 @@
 title: 'ArcDAO Agent: An AI Operations Assistant for DAOs'
 description: 'ArcDAO Agent is a concept for an AI operations assistant that each DAO controls: a permissioned, auditable agent reads authorized proposals, tasks, finances, and contribution data, answers questions, and prepares action drafts, while fund transfers, rule changes, and member sanctions still require authorization and human approval. This article covers the permission model, typical workflow, and boundaries.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 20
 tags: ['DAO', 'ArcDAO Agent', 'AI Agent', 'MCP']
 cover: '/images/covers/arcdao-agent-en.jpg'
 ---
@@ -78,7 +81,3 @@ The MVP should start with one DAO, read-only access, and a small data set: conne
 Validation should include replaying historical questions, permission boundary tests, prompt injection tests, and human comparison: are answers accurate, can they be traced to sources, do drafts save preparation time, and are execution actions correctly blocked? The success criterion is not whether the agent can run the DAO autonomously, but whether members trust it and can stop and correct it when necessary.
 
 **AI can handle organization and drafting, but it cannot replace authorization and accountability.** A healthy ArcDAO Agent should help a DAO see faster what it is doing, where money goes, who contributes, and where risks are, not quietly transfer judgment to a black box.
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

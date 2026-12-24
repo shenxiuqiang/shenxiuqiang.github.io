@@ -2,6 +2,7 @@
 title: 'From “Open Instance” to Instance Management: A Blocklet Manager UX Proposal'
 description: 'One button currently means three different things: open the app, manage the instance, and enter the ARC console. Starting from a real DIDMail Server setup, this article reviews Blocklet Manager’s entry-point model and proposes an instance detail page with a surface chooser.'
 pubDate: '2026-12-05'
+category: 'insight'
 tags: ['ARC', 'Blocklet', 'DX', 'Product Design']
 cover: '/images/covers/blocklet-manager-instance-ux-en.jpg'
 ---

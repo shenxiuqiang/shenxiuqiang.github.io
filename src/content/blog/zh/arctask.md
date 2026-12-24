@@ -2,6 +2,9 @@
 title: 'ArcTask：去中心化本地生活服务网络'
 description: 'ArcTask 是一个基于 DID Mesh、NFT Factory 与 ABT 经济的本地生活服务网络构想：服务商拥有独立服务节点，用户通过多个 Hub 发现与预约，AI Agent 按位置、价格、评价和服务能力匹配。本文介绍其市场逻辑、产品架构、信任机制、商业模式与分阶段路线。'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 7
 tags: ['ArcTask', 'DID Mesh', 'AI Agent', '本地生活']
 cover: '/images/covers/arctask-zh.jpg'
 ---

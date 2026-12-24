@@ -2,6 +2,9 @@
 title: 'ArcContribution: Contribution Records and Evaluation'
 description: 'ArcContribution is a concept for recording and evaluating contributions in DAOs: code, bug fixes, design, documentation, community answers, onboarding, content, funding, resource coordination, and promotion, drawing on GitHub, ArcWork, ArcBounty, and other data. It combines quality, impact, maintenance responsibility, and peer review rather than relying on token holdings, commit counts, hours worked, or AI-generated code.'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 14
 tags: ['DAO', 'ArcContribution', 'Contribution', 'Reputation']
 cover: '/images/covers/arccontribution-en.jpg'
 ---
@@ -80,7 +83,3 @@ An MVP should not begin with automatic scoring across every contribution type an
 Test: are new contributors recognized? Does quiet work enter the picture? Are disputes taken seriously? Are review costs manageable? Is farming detected? Do rewards correlate with real impact?
 
 The value of contribution records is not to turn people into a score. It is to make visible and fairly treat the people who hold no tokens and have no audience yet keep the project running. Evaluation will always be contested; what matters is that disputes have evidence, rules, and an appeal.
-
----
-
-This article is part of the DAO Tooling Ecosystem series. Related reading: [The DAO Tooling Ecosystem: From Solo DApps to Open Collaboration](/en/blog/dao-tooling/).

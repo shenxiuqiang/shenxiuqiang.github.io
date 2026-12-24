@@ -2,6 +2,9 @@
 title: 'ArcTrade：中小企业去中心化采购与供应链网络'
 description: 'ArcTrade 是一个面向中小企业的去中心化采购网络构想：供应商运行独立节点，发布产品目录、资质与报价；采购方发起 RFQ，AI Agent 在授权范围内比较价格、交期与履约能力，企业保有自己的数据与客户关系。'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 10
 tags: ['ArcTrade','Supply Chain','B2B','AI Agent']
 cover: '/images/covers/arctrade-zh.jpg'
 ---
@@ -179,7 +182,3 @@ ArcTrade 要验证的是一个具体问题：**当中小企业作为供应商拥
 它不该要求采购员理解 DID、NFT 或钱包。对采购员，体验应只是报价更完整、比较更容易、供应商更可核验、出了问题能找到责任方；对供应商，是拥有目录、客户和报价能力，不被一个平台卡住。
 
 **Your Suppliers. Your Data. Your Relationships.**
-
----
-
-本文是「ArcBlock 开放应用网络」系列的一部分。相关阅读：[ArcBlock 生态：从一个应用到一个开放商业互联网](/zh/blog/arcblock-ecosystem/)、[Open Application Network：让应用被发现、连接和组合](/zh/blog/open-application-network/)。

@@ -2,6 +2,9 @@
 title: 'Open Application Network: Making Applications Discoverable, Connected, and Composable'
 description: 'App stores help users find apps, but they centralize discovery and traffic in the platform. Open Application Network uses DID, NFT Factory, AUP, AFS, and MCP to make applications independently operated nodes that multiple Hubs can discover and that users and AI agents can compose. This article explains what it is, how it works, and why it is a new layer of app distribution for the AI era.'
 pubDate: '2026-12-20'
+category: 'product'
+series: 'open-application-network'
+seriesOrder: 1
 tags: ['Open Application Network', 'App Discovery', 'DID Mesh', 'AI Agent']
 cover: '/images/covers/open-application-network-en.jpg'
 ---

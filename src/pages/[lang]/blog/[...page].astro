@@ -1,12 +1,22 @@
 ---
 import type { GetStaticPathsOptions, Page } from 'astro';
+import CategoryFilter from '../../../components/CategoryFilter.astro';
 import Pagination from '../../../components/Pagination.astro';
 import PostList from '../../../components/PostList.astro';
+import SeriesGrid from '../../../components/SeriesGrid.astro';
 import TagFilter from '../../../components/TagFilter.astro';
 import { LOCALES, type Lang } from '../../../i18n/ui';
 import { localizePath, useTranslations } from '../../../i18n/utils';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { getAllTags, getPosts, PAGE_SIZE, warnMissingTranslations, type BlogPost } from '../../../utils/posts';
+import {
+	getAllCategories,
+	getAllSeries,
+	getAllTags,
+	getPosts,
+	PAGE_SIZE,
+	warnMissingTranslations,
+	type BlogPost,
+} from '../../../utils/posts';
 
 // 用 paginate() 做静态分页：每种语言生成 /blog/、/blog/2/、/blog/3/ …
 export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
@@ -23,6 +33,10 @@ const page = Astro.props.page as Page<BlogPost>;
 const t = useTranslations(lang);
 
 const tags = await getAllTags(lang);
+const categories = await getAllCategories(lang);
+const isFirstPage = page.currentPage === 1;
+const allSeries = isFirstPage ? await getAllSeries(lang) : [];
+const topSeries = allSeries.slice(0, 4);
 
 await warnMissingTranslations();
 
@@ -33,7 +47,33 @@ const altUrl = localizePath(other, '/blog');
 <BaseLayout lang={lang} title={t.blog.title} description={t.blog.description} altUrl={altUrl} wide>
 	<h1>{t.blog.title}</h1>
 	<p class="count">{t.blog.count(page.total)}</p>
-	<TagFilter lang={lang} tags={tags} />
+
+	<div class="browse-head">
+		<h2>{t.taxonomy.browseCategories}</h2>
+		<a href={localizePath(lang, '/categories')}>{t.taxonomy.allCategories}</a>
+	</div>
+	<CategoryFilter lang={lang} categories={categories} />
+
+	{
+		isFirstPage && topSeries.length > 0 && (
+			<section class="series-section" aria-labelledby="series-heading">
+				<div class="browse-head">
+					<h2 id="series-heading">{t.taxonomy.browseSeries}</h2>
+					<a href={localizePath(lang, '/series')}>{t.taxonomy.allSeries}</a>
+				</div>
+				<SeriesGrid series={topSeries} lang={lang} />
+			</section>
+		)
+	}
+
+	<details class="tag-browser">
+		<summary>
+			{t.taxonomy.browseTags}
+			<span class="tag-count">{t.taxonomy.tagCount(tags.length)}</span>
+		</summary>
+		<TagFilter lang={lang} tags={tags} />
+	</details>
+
 	<PostList posts={page.data} lang={lang} />
 	<Pagination page={page} lang={lang} />
 </BaseLayout>
@@ -47,5 +87,66 @@ const altUrl = localizePath(other, '/blog');
 		color: var(--text-soft);
 		font-size: 0.9rem;
 		margin-bottom: 2rem;
+	}
+
+	.browse-head {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 1rem;
+		margin-bottom: 0.75rem;
+	}
+
+	.browse-head h2 {
+		margin: 0;
+		font-size: 0.95rem;
+		font-weight: 600;
+	}
+
+	.browse-head a {
+		font-family: var(--font-mono);
+		font-size: 0.74rem;
+		color: var(--text-soft);
+		white-space: nowrap;
+	}
+
+	.browse-head a:hover {
+		color: var(--accent);
+		text-decoration: none;
+	}
+
+	.series-section {
+		margin-bottom: 2.25rem;
+	}
+
+	.tag-browser {
+		margin-bottom: 2rem;
+		padding: 0.75rem 1rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius);
+		background: var(--surface-raised);
+	}
+
+	.tag-browser summary {
+		cursor: pointer;
+		display: flex;
+		align-items: baseline;
+		gap: 0.6rem;
+		font-family: var(--font-mono);
+		font-size: 0.78rem;
+		color: var(--text-soft);
+	}
+
+	.tag-browser summary:hover {
+		color: var(--accent);
+	}
+
+	.tag-count {
+		font-size: 0.72rem;
+		opacity: 0.65;
+	}
+
+	.tag-browser[open] summary {
+		margin-bottom: 1rem;
 	}
 </style>

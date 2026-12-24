@@ -2,6 +2,7 @@
 title: 'Flutter与JS的优雅共舞：在Flutter应用中无缝集成ArcBlock JS SDK'
 description: '在移动应用开发的世界里，Flutter 以其卓越的跨平台能力和惊艳的 UI 表现力，赢得了无数开发者的青睐。而 ArcBlock 作为领先的区块链开发平台，其强大的 JS SDK 为开发者构建去中心化应用提供了坚实的基础。当这两种优秀的技术相遇，一个现实的问题摆在了我们面前：如何…'
 pubDate: '2025-06-18'
+category: 'guide'
 tags: ['AI']
 cover: '/images/covers/flutter-arcblock-js-sdk.jpg'
 ---

@@ -2,6 +2,9 @@
 title: 'ArcFederation：DAO 联盟与跨组织协作'
 description: 'ArcFederation 是 DAO 联盟与跨组织协作的产品构想：让独立 DAO 通过合作协议、跨 DAO 提案、联合项目、联合资金池、任务协作、资源交换和收入分成共同交付，同时保留各自的治理与财库，并支持争议与退出。'
 pubDate: '2026-12-21'
+category: 'product'
+series: 'dao-tooling'
+seriesOrder: 17
 tags: ['DAO', 'ArcFederation', 'Federation', 'Collaboration']
 cover: '/images/covers/arcfederation-zh.jpg'
 ---
@@ -69,7 +72,3 @@ AI 可检索公开的 DAO 能力与组件、发现合作对象；检查里程碑
 先让两个 DAO 围绕一个边界清楚的项目合作：目标、验收和许可证一次讲清，不用联合资金，也不引入第三方。跑通一次交付后再加入限额联合资金和收入分成。衡量标准是从提案到批准的周期、交付质量、模块复用、争议解决和双方是否愿意继续。
 
 结语：ArcFederation 的核心不是让 DAO 更大，而是让独立 DAO 更可信地合作。一个 DAO 可以保持自己的成员、规则和财库，同时与另一个组织签署有边界的协议。若每个 DAO 都重复造轮子，生态会碎片化；若合作容易，DAO 就能专业化。未来最有价值的基础设施，可能不是最大的 DAO，而是许多小 DAO 能可靠地一起工作。
-
----
-
-本文是「DAO 工具生态」系列的一部分。相关阅读：[DAO 工具生态：让去中心化应用从单打独斗走向开放协作](/zh/blog/dao-tooling/)。

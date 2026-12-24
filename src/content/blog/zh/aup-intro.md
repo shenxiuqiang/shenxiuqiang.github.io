@@ -2,6 +2,9 @@
 title: 'AUP 从入门到实战：理解 ArcBlock 的 Agentic UI Protocol'
 description: '如果第一次接触 AUP，最容易产生的误解是：AUP 是不是 ArcBlock 自己的 UI 组件库，或者是类似 React、Vue 的前端框架？'
 pubDate: '2026-09-20'
+category: 'guide'
+series: 'arc-from-zero'
+seriesOrder: 3
 tags: ['AUP', 'Blocklet']
 cover: '/images/posts/bafkreidtrc6jjckputpjnl262kh2e3kzxtcdf3pdv7x5xga3xuzmw54fii.webp'
 ---

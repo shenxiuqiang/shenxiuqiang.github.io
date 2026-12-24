@@ -2,6 +2,9 @@
 title: 'The ARC Technology Overview: Agentic Realm Computer, Mapped'
 description: 'One page for the whole ArcBlock ARC surface: ARC Runtime, AFS, AUP, Web Device, Blocklet, Identity and Data Spaces, Agent Access — each layer with its official documentation entry point and the matching tutorial on this site, so you can survey first and dive later.'
 pubDate: '2026-10-12'
+category: 'guide'
+series: 'arc-from-zero'
+seriesOrder: 1
 tags: ['ARC', 'AFS', 'AUP', 'Blocklet', 'AI']
 cover: '/images/covers/arc-tech-overview.jpg'
 ---
