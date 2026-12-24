@@ -121,6 +121,7 @@ const zh = {
 		filterAll: (n: number) => `全部 ${n} 张`,
 		/** 单张图下方的「查看原图」链接 */
 		viewOriginal: '查看原图 ↗',
+		readArticle: '阅读相关文章 →',
 		/** 灯箱里的提示 */
 		hint: '点击图片可放大查看原图 · Esc 关闭',
 		updatedOn: '更新于',
@@ -256,6 +257,7 @@ const en: typeof zh = {
 		backToList: '← Back to the gallery',
 		filterAll: (n: number) => `All ${n}`,
 		viewOriginal: 'Open full size ↗',
+		readArticle: 'Read the related article →',
 		hint: 'Click an image to open it full size · Esc to close',
 		updatedOn: 'Updated',
 	},

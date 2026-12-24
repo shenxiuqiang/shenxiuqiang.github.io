@@ -55,6 +55,10 @@ const galleryImageSchema = z.object({
 	caption: z.string(),
 	/** 所属分组，详情页的筛选按钮按它生成 */
 	group: z.string(),
+	/** 相关文章 slug（可选）；填写后，图注里会显示「阅读相关文章」的链接 */
+	article: z.string().optional(),
+	/** 非默认画幅（可选）。默认沿用图集既有的 1600 / 1248 比例 */
+	aspect: z.enum(['16 / 9', '3 / 2', '4 / 3', '1 / 1', '2 / 3']).optional(),
 });
 
 const gallerySchema = z.object({
