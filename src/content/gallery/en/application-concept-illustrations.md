@@ -1,12 +1,13 @@
 ---
 title: 'ArcBlock Application Concept Gallery'
-description: 'Six application concept illustrations from the blog — rentals, ticketing, local services, stays, communities, and the agent-native internet. Every image links back to the article it came from.'
+description: 'Seven application concept illustrations from the blog — commerce, rentals, ticketing, local services, stays, communities, and the agent-native internet. Every image links back to the article it came from.'
 pubDate: '2026-12-24'
+updatedDate: '2026-12-25'
 tags: ['ArcBlock', 'Product Concepts', 'AI Agent']
 cover: '/images/gallery/application-concept-illustrations/arcrent-concept-wide.webp'
 facts:
-  - { value: '6', label: 'article illustrations' }
-  - { value: '6', label: 'related articles' }
+  - { value: '7', label: 'article illustrations' }
+  - { value: '7', label: 'related articles' }
 groups: ['Commerce & events', 'Local services', 'Community & network']
 images:
   - src: '/images/gallery/application-concept-illustrations/arcrent-concept-wide.webp'
@@ -16,6 +17,13 @@ images:
     group: 'Commerce & events'
     article: 'arcrent'
     aspect: '16 / 9'
+  - src: '/images/gallery/application-concept-illustrations/arcshop-open-market-wide.webp'
+    alt: 'ArcShop open decentralized commerce network concept: merchants run independent stores, consumers discover products across stores, and DID identity, trusted transactions, and multiple Hubs connect an open marketplace'
+    title: 'ArcShop: Independent stores and cross-store discovery'
+    caption: 'Merchants own independent stores, consumers discover products across them, and DID identity, trusted transactions, and multiple Hubs connect an open marketplace.'
+    group: 'Commerce & events'
+    article: 'arcshop'
+    aspect: '3 / 2'
   - src: '/images/posts/arcpass/arcpass-concept.webp'
     alt: 'ArcPass concept illustration: a music festival, a mobile ticket, and an events network'
     title: 'ArcPass: Festival tickets and an events network'
@@ -53,6 +61,6 @@ images:
     aspect: '16 / 9'
 ---
 
-One open application network, several entry points. These six concept illustrations come from articles on the blog: some show merchants and stays, some show festivals and local services, and some show the view from a user and an AI agent.
+One open application network, several entry points. These seven concept illustrations come from articles on the blog: some show merchants and stays, some show festivals and local services, and some show the view from a user and an AI agent.
 
 Open any image for a larger view; the caption below each figure links back to its article.

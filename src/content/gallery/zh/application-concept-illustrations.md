@@ -1,12 +1,13 @@
 ---
 title: 'ArcBlock 应用构想图集'
-description: '从文章里挑出的六张 App 概念插图：租赁、票务、本地服务、旅宿、社群和智能体入口。每张图都能回到它所属的文章。'
+description: '从文章里挑出的七张 App 概念插图：购物网络、租赁、票务、本地服务、旅宿、社群和智能体入口。每张图都能回到它所属的文章。'
 pubDate: '2026-12-24'
+updatedDate: '2026-12-25'
 tags: ['ArcBlock', '产品构想', 'AI Agent']
 cover: '/images/gallery/application-concept-illustrations/arcrent-concept-wide.webp'
 facts:
-  - { value: '6 张', label: '文章插图' }
-  - { value: '6 篇', label: '相关文章' }
+  - { value: '7 张', label: '文章插图' }
+  - { value: '7 篇', label: '相关文章' }
 groups: ['交易与活动', '生活与服务', '社群与网络']
 images:
   - src: '/images/gallery/application-concept-illustrations/arcrent-concept-wide.webp'
@@ -16,6 +17,13 @@ images:
     group: '交易与活动'
     article: 'arcrent'
     aspect: '16 / 9'
+  - src: '/images/gallery/application-concept-illustrations/arcshop-open-market-wide.webp'
+    alt: 'ArcShop 开放式去中心化购物网络概念图：商家经营独立商店，消费者跨店发现商品，DID 身份、可验证交易与多 Hub 连接构成开放市场'
+    title: 'ArcShop：独立商店与跨店发现'
+    caption: '商家拥有独立商店，消费者跨店发现商品，DID 身份、可信交易与多 Hub 连接开放市场。'
+    group: '交易与活动'
+    article: 'arcshop'
+    aspect: '3 / 2'
   - src: '/images/posts/arcpass/arcpass-concept.webp'
     alt: 'ArcPass 概念图：音乐节现场、手机电子门票与活动网络'
     title: 'ArcPass：音乐节门票与活动网络'
@@ -53,6 +61,6 @@ images:
     aspect: '16 / 9'
 ---
 
-同一个开放应用网络，可以有不同的入口。这里收了六张从文章里用过的概念插图：有的画的是商家和旅宿，有的画的是音乐节和本地服务，也有的是用户与 AI Agent 的视角。
+同一个开放应用网络，可以有不同的入口。这里收了七张从文章里用过的概念插图：有的画的是商家和旅宿，有的画的是音乐节和本地服务，也有的是用户与 AI Agent 的视角。
 
 点开任意一张可以看大图；图注下方可以直接跳回对应文章。

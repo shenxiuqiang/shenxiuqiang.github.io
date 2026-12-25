@@ -2,6 +2,7 @@
 title: 'ArcShop：构建一个由独立商店组成的去中心化商业网络'
 description: 'ArcShop 是基于 ARC 与 DID Mesh 的开放商业网络构想：商家拥有独立 Shop，开发者运营 Shop Hub，消费者与 AI Agent 通过开放协议发现、连接并完成交易。本文介绍其产品理念、商业模式、技术架构与分阶段实施路线。'
 pubDate: '2026-12-17'
+updatedDate: '2026-12-25'
 category: 'product'
 series: 'open-application-network'
 seriesOrder: 3
@@ -58,6 +59,10 @@ ArcShop 的核心理念是：
 这是一种 **Shop + Hub** 的组织模式。它不要求所有商家加入同一个商城，也不要求消费者只能使用一个 Hub。不同 Hub 可以面向不同市场、地区、商品类型和消费群体，它们可以相互竞争，也可以互相连接。
 
 最终形成一个开放的商业网络，而不是一个由单一平台控制的商业市场。
+
+![ArcShop 开放式去中心化购物网络：独立商店、跨店发现、可信交易与开放生态](/images/gallery/application-concept-illustrations/arcshop-open-market-wide.webp)
+
+> 上图：ArcShop 概念图（AI 生成）：独立商店、跨店发现、可信交易与开放生态。
 
 ## 三、Shop：让每个商家拥有自己的数字商店
 

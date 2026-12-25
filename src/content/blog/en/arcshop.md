@@ -2,6 +2,7 @@
 title: 'ArcShop: Building a Decentralized Commerce Network of Independent Shops'
 description: 'ArcShop is an open commerce network concept built on ARC and DID Mesh: merchants run independent Shops, developers operate Shop Hubs, and consumers and AI agents discover, connect, and transact through open protocols. This article covers the product idea, business model, architecture, and phased roadmap.'
 pubDate: '2026-12-17'
+updatedDate: '2026-12-25'
 category: 'product'
 series: 'open-application-network'
 seriesOrder: 3
@@ -58,6 +59,10 @@ The network has three main parts:
 This is a **Shop + Hub** organizational model. It does not require all merchants to join one marketplace, nor does it require consumers to use only one Hub. Different Hubs can serve different markets, regions, product categories, and customer groups. They can compete with one another and also connect to one another.
 
 The result is an open commerce network rather than a commercial market controlled by a single platform.
+
+![ArcShop open decentralized commerce network: independent stores, cross-store discovery, trusted transactions, and an open ecosystem](/images/gallery/application-concept-illustrations/arcshop-open-market-wide.webp)
+
+> Above: ArcShop concept illustration (AI-generated): independent stores, cross-store discovery, trusted transactions, and an open ecosystem.
 
 ## 3. Shop: Let Every Merchant Own a Digital Store
 
