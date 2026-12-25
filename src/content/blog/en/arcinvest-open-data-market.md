@@ -1,6 +1,6 @@
 ---
 title: "Apps Don't Need to Own the Data: ArcInvest and the Case for an Open Data Market"
-description: "If AI makes software cheap to build, what makes an investment app worth keeping? I think it is reliable data, verifiable research, a continuous workflow, and a workspace the user owns. ArcInvest proves value for one person first; ArcData Market makes data supply discoverable, licensable, and replaceable."
+description: "If AI makes software cheap to build, what makes an investment app worth keeping? I think it is reliable data, verifiable research, a continuous workflow, and a workspace the user owns and can still open after the vendor's service is disconnected. ArcInvest proves value for one person first; ArcData Market makes data supply discoverable, licensable, and replaceable."
 pubDate: '2026-12-25'
 category: 'product'
 series: 'open-application-network'
@@ -21,11 +21,11 @@ So I would reverse the order: start with a concrete workbench that solves a real
 
 I still hold to one criterion: the fields best suited to an open network usually have many independent operators already. Users and operators want control over their own data; services need to collaborate across organizations; identity, credentials, reputation, and transaction records need verification; and users do not want to be confined to a single gateway.
 
-But being suited to an open network does not mean the network has to exist for day-one value. ArcInvest has an unusual advantage here: **it can be useful to one person.** A user can run or host a workbench, build watchlists, write research notes, set observation conditions, receive alerts, and preserve state changes and reviews. Those functions can work with no other users at all.
+But being suited to an open network does not mean the network has to exist for day-one value. ArcInvest has an unusual advantage here: **it can be useful to one person.** A user can run or host a workbench, build watchlists, write research notes, set observation conditions, receive alerts, and preserve state changes and reviews. Those functions can work with no other users at all. I want purchasable, self-deployable software to be the main product: once the user buys the workbench, it should still open if my service is disconnected; ongoing data and optional services are subscribed separately.
 
 That is very different from an application that depends on two-sided aggregation. An empty marketplace has no liquidity; a social network with no friends has no content. Investment research can begin with one real user and one complete research loop. The data market is added later so that the same loop has a choice of suppliers, not so the workbench can borrow a decentralization story.
 
-That is why I describe the product in three sentences: **Your Data. Your Rules. Your Investment Workspace.** The user owns the workbench and the research record they create, along with data they lawfully obtain and their license permits them to keep. The user defines and can inspect the rules. What the user pays for is ongoing data and computation. When a subscription ends, the paid updates stop; the user's workspace does not.
+That is why I describe the product in three sentences: **Your Data. Your Rules. Your Investment Workspace.** The user owns the workbench and the research record they create, along with data they lawfully obtain and their license permits them to keep. The user defines and can inspect the rules. The software remains usable after purchase, while data and optional services are subscribed as needed. When a subscription ends, the paid updates stop; the user's workspace does not.
 
 ## 2. Reframe the Problem From Stock Picking to Research
 
@@ -65,11 +65,11 @@ I do not think putting every quote, position, and research note on a chain is de
 
 DID, DID Mesh, AFS, AUP, and MCP can be candidate infrastructure for identity, connection, access, authorization, and agent calls, but they have to be tested against today's actual capabilities. DID Mesh is not a ready-made global directory. Product registration, indexes, revocation, online checks, and service quality still have to be built. The first version does not need compulsory NFTs, ABTs, or on-chain settlement. A private node does not have to publish its catalog or stake anything to connect. **A stake does not prove that a node is online, its data is good, or its license is valid.**
 
-In this context, decentralization is a verifiable right to exit: users can take their research with them, applications can replace providers, providers can operate independently, and multiple Hubs can compete. It is not a decorative layer called “on-chain.”
+In this context, decentralization is a verifiable right to exit: users can take their research with them, applications can replace providers, providers can operate independently, and multiple Hubs can compete. It is not a decorative layer called “on-chain.” A stricter test is this: **after the platform's service is disconnected, a purchased workbench still opens, the user can export rules and records, and switching to a compatible supplier does not require rewriting the application.** If a user deploys the software themselves but must buy data only from you and connect to your license server before it will start, that is still SaaS installed on the user's computer.
 
 ## 7. Separate Revenue, Transaction Value, and Profit
 
-I prefer to price software, data, and computation separately. An application subscription pays for research, monitoring, and workflow software. A data subscription pays for rights a provider grants. Adaptation, indicator calculation, AI processing, and scheduled updates are services that can be priced on their own. Even when the user brings an API key, a workbench can still charge for hosting, computation, notifications, and AI usage.
+I prefer to price software, data, and computation separately. The local workbench is sold by major version: the user buys software they can keep using, with a defined period of updates and support. A data subscription pays for rights a provider grants. Cross-device sync, remote alerts, hosted computation, AI summaries, and other optional services are subscribed separately. Even when the user brings an API key, a workbench can still charge for hosting, computation, notifications, and AI usage. Self-deployment reduces the provider's opportunity to touch user data, but it does not solve piracy; recurring subscription revenue should come from updated data and authorized services, not from locking software shut.
 
 The market does not produce every dataset. When a provider sells directly, the market can charge an agreed transaction service fee. When a user brings a credential, the market can charge for adaptation, hosting, or computation. Resale and revenue sharing are possible only after permission exists. If a data product costs CNY 100 a month and 1,000 subscriptions are sold, transaction value is CNY 100,000. A 10% market service fee would produce CNY 10,000 in market revenue. Transaction value is not market revenue, and a service fee is not profit. Data licenses, model costs, servers, payment fees, support, and compliance still have to be paid.
 
@@ -93,7 +93,7 @@ I do not want to hide the conditions under which the idea does not work:
 
 - **The user value does not hold.** If nobody wants to keep recording conditions, checking evidence, and reviewing decisions, the workbench is only a more complicated market-data page. An open protocol behind it does not make it worth paying for.
 - **The data supply does not hold.** If licenses are too expensive, providers will not offer comparable products, or quality cannot be sustained, subscription revenue will not cover the service and the market has no reason to exist.
-- **Substitution does not hold.** If changing providers still requires rewriting code, recalculating indicators, or reconciling incompatible history, the “open market” has only moved the interface to another page. It has not reduced lock-in.
+- **Substitution does not hold.** If changing providers still requires rewriting code, recalculating indicators, or reconciling incompatible history, or if a purchased workbench will not open after the vendor's service is disconnected, then “self-deployment” is just SaaS installed on the user's computer and the “open market” has only moved the interface to another page. Lock-in has not decreased.
 - **Compliance does not hold.** If the actual service falls inside unlicensed securities investment advice, a new name, a split fee, or blaming a third-party strategy will not resolve the business boundary.
 - **Governance does not hold.** If one Hub ends up controlling discovery and trust, or one provider is the only source of usable data, a new center has replaced the old one.
 

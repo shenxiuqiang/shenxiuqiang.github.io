@@ -1,6 +1,6 @@
 ---
 title: 'ArcInvest: A Traceable AI Investment Research Workbench'
-description: 'ArcInvest is a user-owned AI investment research workbench: not an “AI stock picker” promising returns, but a traceable record of watchlists, conditions, evidence, alerts, and reviews. It aims to be useful to one person first, then connect to replaceable data and computation services.'
+description: 'ArcInvest is a self-deployable, long-lived AI investment research workbench: not an “AI stock picker” promising returns, but a traceable record of watchlists, conditions, evidence, alerts, and reviews. The software is sold by major version, with data and optional services subscribed separately.'
 pubDate: '2026-12-25'
 category: 'product'
 series: 'open-application-network'
@@ -49,7 +49,7 @@ This determines the order of work. It is not a matter of drawing a large open ne
 
 ArcInvest can be understood in four layers, each closer to external infrastructure than the one before it.
 
-1. **The personal investment workbench.** Watchlists, research notes, observation conditions, event alerts, review, and export.
+1. **The personal investment workbench.** Watchlists, research notes, observation conditions, event alerts, review, and export. Users can deploy it privately and keep using the version they purchased.
 2. **AI and the rule engine.** Filing summaries, indicator explanations, condition evaluation, evidence citations, and historical validation. AI handles understanding and explanation; deterministic software handles calculation and triggers.
 3. **Subscription data and computation services.** Market data, financial statements, filings, news, indicator calculation, and scheduled updates. These can come from different providers under defined subscription rights.
 4. **Independent nodes and an open protocol.** Node identity, service discovery, authorization, subscription credentials, data portability, and agent calls.
@@ -111,30 +111,53 @@ A future workbench could support collaboration around rules, but I would first s
 
 A rules marketplace is not a way around regulation. Even if a third party publishes a strategy and a user subscribes independently, the platform's actual service and responsibility still have to be assessed. Calling it a “tool,” a “data interface,” or a “strategy template” does not automatically change the nature of the business. If the advice route is pursued, the work needs to be done lawfully with a qualified institution, with clearly assigned responsibilities rather than a rented license.
 
-## 8. Users Own the Workbench; Subscriptions Pay for Ongoing Service
+## 8. Users Own the Workbench: Buy the Software, Subscribe to Data and Services
 
-I want a user to be able to run ArcInvest locally, deploy it themselves, or use a hosted node. Watchlists, observation rules, research notes, and history should be exportable. Sensitive information such as positions should be private by default, not broadcast publicly. If a subscription ends, the user's notes, rules, and data their license permits them to keep should remain with them.
+I would rather make user-deployed software the main product than operate a hosted SaaS for every user indefinitely. But one correction matters: self-deployment reduces my opportunity to touch user data; it does not solve piracy. Software runs on a machine the user controls, so a license check can be bypassed. The better fit for ArcInvest is to let users buy software they can keep using, then pay for continually updated data and services.
 
-**What ends is continuous data updating and paid service, not the user's own workspace.** That is both a product promise and a business logic. If users know their research will not be locked in, they are more willing to accumulate it over time. If they believe changing a data provider means rewriting code and redoing their rules, openness is only a migration cost.
+The three sales models carry different responsibilities and concerns:
 
-The first version does not need compulsory NFTs, ABTs, or on-chain records. Node identity, service directories, authorization, and export can be validated with ordinary software and open interfaces. Once data subscriptions, node migration, and cross-application calls prove useful, it will be time to evaluate whether public registration, economic commitments, or cross-node settlement are necessary.
+| Sales model | What the provider mainly carries | What the user mainly worries about |
+| --- | --- | --- |
+| Hosted SaaS | Servers, accounts, backups, operations, continuous availability | Positions, strategies, and research records held by the provider |
+| Traditional client license | Installer, compatibility, license checks, updates | Dependence on the vendor's license server; whether it still works after shutdown |
+| Self-deployment + optional subscription | Installation and upgrades, documentation, compatibility, data services | Maintaining the device, backups, and recovery |
 
-## 9. Business Model: Software, Data, and Computation Priced Separately
+Self-deployment is not free of maintenance. It shifts the provider away from holding every user's data and keeping it online toward delivering reliable software and replaceable services. That trade is attractive to people who are willing to deploy it themselves and care about investment privacy. Those who do not want the maintenance burden can still use third-party hosting.
+
+I would split ArcInvest into three parts:
+
+- **Local workbench.** Watchlists, observation rules, research notes, history, and local computation. Sell it by major version, with a clearly stated period of updates and support. Once purchased, it remains usable; when a subscription ends, the user can still export their material.
+- **Data market.** Users subscribe to data products such as daily bars, intraday quotes, and filings, or connect accounts they already have. The application relies only on standard interfaces and can change provider. I may operate the market or offer data products, but only with the required licenses.
+- **Optional services.** Cross-device sync, remote alerts, hosted computation, and AI summaries. Before a service is enabled, say what data leaves the device, who receives it, and how long it is retained.
+
+Watchlists, observation rules, research notes, and history should be exportable. Sensitive information such as positions should be private by default, not broadcast. The first version does not need compulsory NFTs, ABTs, or on-chain records; ordinary software and open interfaces can first validate identity, authorization, and export.
+
+## 9. Self-Deployment Is Not Piracy Proof, and Not Replaceability
+
+Copying an installer does not give the user continuously updated data, a supplier's license, or hosting service. Even so, paid data may still be forwarded in violation of terms. Supplier licenses, access credentials, quotas, and anomaly monitoring can reduce the risk; they are not perfect anti-piracy. Relying on client-side cracking protection is less valuable than placing the product's value in ongoing service.
+
+The value of decentralization should land in replaceability. If a user deploys the software but can only buy data from me and must connect to my license server to launch it, that is just SaaS installed on the user's computer. A stronger test is: **after the platform's service is disconnected, a purchased workbench still opens; the user can export rules and records; switching to a compatible data supplier does not require rewriting the application.**
+
+Validate these three things first, then decide whether the software is sold closed-source, with an open core, or fully open source. If third-party adapters and an application ecosystem matter more, open interface specifications and SDKs are more valuable than stronger client-side copy protection. This also does not erase the regulatory boundary: selling the software rather than a subscription, or splitting the fee into a data plan, does not remove requirements for functions that recommend specific securities or timing.
+
+## 10. Business Model: Local Software, Data Subscriptions, and Optional Services Priced Separately
 
 Prices are still assumptions for testing willingness to pay. They are not market quotations and do not yet include a specific data-license cost.
 
-| Plan | Test price | Main entitlement |
+| Item or service | Test pricing | Main entitlement |
 | --- | --- | --- |
-| Open-source, self-hosted | Free | Workbench, import/export, basic rules, local computation |
+| Local workbench | Purchase by major version, with a defined update and support period | Watchlists, observation rules, notes, history, and local calculation; remains usable after purchase |
 | Basic data subscription | CNY 29–59/month | Licensed updates to daily bars, financial statements, and filings |
 | Advanced research subscription | CNY 99–199/month | More data, research summaries, historical computation, and alerts |
-| Professional node | Separate quote | Team collaboration, private deployment, data access, and computing resources |
+| Optional services | Per-service subscription or separate quote | Cross-device sync, remote alerts, hosted computation, AI summaries, and similar services |
+| Team or enterprise node | Separate quote | Team collaboration, private deployment, data access, and computing resources |
 
 If a user brings their own data API, the workbench can still charge for hosting, computation, notifications, and AI usage. That preserves openness without depending entirely on the margin between bought and sold data.
 
 At CNY 99 a month, 100 paying users represent CNY 9,900 in monthly revenue, and 1,000 represent CNY 99,000. Neither is profit. Data licenses, model usage, servers, payment fees, support, taxes, and compliance still have to be deducted. Get real licensing quotes before setting a package price. Otherwise, every new subscriber may just enlarge the loss.
 
-## 10. Technical Structure: Prove the Loop With a Modular Monolith
+## 11. Technical Structure: Prove the Loop With a Modular Monolith
 
 The first version does not need to be split into a dozen services. It can use Next.js, React, TypeScript, Node.js, and the existing dark interface as a modular monolith.
 
@@ -152,30 +175,31 @@ Data should move through an inspectable chain: authorized source → normalized 
 
 Adjustments, suspensions, trading calendars, data delays, missing values, and the mixing of intraday and closing data all need explicit handling. Without that, a better model is only producing a more fluent explanation of a wrong or unlicensed input.
 
-## 11. MVP: Validate One Person's Continued Use
+## 12. MVP: Validate One Person's Continued Use
 
 The first version is not a strategy trading marketplace, automatic trading, or on-chain settlement. It is one complete loop:
 
 1. **Define the boundary.** Decide the target market, licensed data scope, and permitted features. Resolve securities advisory, privacy, and licensing questions first.
-2. **Complete the personal workbench.** Watchlists, data updates, user-defined observation conditions, event records, research notes, and export.
+2. **Build the self-deployable workbench.** Watchlists, data updates, user-defined observation conditions, event records, research notes, and export. Define the license model for purchase by major version and the included update and support period; confirm that it still opens and exports after the vendor service is disconnected.
 3. **Add AI research.** Summaries of filings and news, indicator explanations, source citations, and data-anomaly notices, with fact clearly separated from conjecture.
-4. **Validate subscriptions.** Invite a small group to use it and observe weekly usage, data cost, alert quality, and actual willingness to pay rather than registration counts alone.
-5. **Open the network later.** Once one node has stable demand, add independent deployment, service discovery, third-party data nodes, and agent calls.
+4. **Validate software purchases and data subscriptions.** Invite a small group to use it and observe weekly usage, data cost, alert quality, and actual willingness to pay for the software, ongoing data, and optional services rather than registration counts alone.
+5. **Open the network later.** Once the local workbench and replaceable data subscriptions have stable demand, add service discovery, third-party data nodes, and agent calls.
 
-Metrics include weekly usage, data and model cost per user, whether alerts can be trusted, subscription conversion, and retention. The thing to establish is whether users will keep recording, pay for updates and computation, and keep their research process when the data provider changes.
+Metrics include weekly usage, data and model cost per user, whether alerts can be trusted, software purchase conversion, subscription conversion, and retention. The thing to establish is whether users will buy and keep using the software, pay for updates and computation, and keep their research process when the data provider changes.
 
-## 12. Boundaries and Risks
+## 13. Boundaries and Risks
 
 - **Regulatory risk.** In mainland China, charging users for a service that recommends specific securities or the timing of a purchase or sale may require a securities investment advisory qualification. Calling the fee a “data subscription” or adding a disclaimer does not automatically change the nature of the service. A qualified lawyer should review the actual functions, rule logic, marketing, pricing, and third-party strategy arrangements before launch.
 - **Data and licensing risk.** A personal API membership is not a resale license. Display, caching, historical storage, derived indicators, and AI processing may all have separate conditions for market data, financial statements, and filings. I cover the licensing and market mechanism in [ArcData Market](/en/blog/arcdata-market/).
 - **AI misstatement risk.** A summary can omit a counterexample; an explanation can turn correlation into causation. Original citations, visible timestamps and uncertainty, and a path back to the source are baseline requirements.
 - **Rules and backtest risk.** Users may change a rule in hindsight, remember only the successes, or test a strategy with future data. Version history, out-of-sample validation, and cost assumptions should be visible.
+- **Software licensing and maintenance cost.** Self-deployment cannot prevent an installer from being copied or a license check from being bypassed, and the user must maintain the device, backups, and recovery. The business value should sit in ongoing data, authorization, and services, with third-party hosting kept as an option.
 - **Adoption and privacy risk.** If recording a condition requires programming, most people will not keep using it. If positions, notes, and credentials lack clear least-privilege access, users will not put important research into the product.
 
 ## Conclusion: The Moat Is Not Prediction, but Sustainable Research
 
 I do not want ArcInvest to prove that AI can guess more price moves correctly. I want it to prove something plainer: **a person can conduct investment research with more discipline, know where each judgment came from, and revise it when the facts change.**
 
-The capability worth building is not a model that claims to predict the future. It is reliable data supply, a verifiable research process, a workflow that keeps running, and a research space the user controls. Traditional market software sells a terminal and an information gateway. ArcInvest aims to sell continuous data and computation while letting the user own the workbench.
+The capability worth building is not a model that claims to predict the future. It is reliable data supply, a verifiable research process, a workflow that keeps running, and a research space the user controls. Traditional market software sells a terminal and an information gateway. ArcInvest aims to sell software that can be kept, then charge for continuously updated data and optional services while the user owns the workbench.
 
 **ArcInvest — Your Data. Your Rules. Your Investment Workspace.**

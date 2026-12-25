@@ -144,6 +144,10 @@ There are three supply and authorization models:
 
 I think the second model is best for early validation. If the user already has a data account, it has the lowest start-up cost and does not require a resale relationship first. But the provider's terms still have to allow a third-party application to call on the user's behalf. Technical feasibility does not create permission.
 
+These models also apply to a self-deployed workbench. The user can buy software and run it on their own device, while the market provides data-product discovery, subscription, and authorization. The market should not require the workbench to contact one software vendor's license server before it can start. Self-deployment reduces the platform's opportunity to touch a user's positions and research records, but it does not solve piracy: an installer can be copied, and a license check can be bypassed. What the market can control is data authorization and service access, not whether the software is locked shut.
+
+Even with a license and access credentials, paid data may still be forwarded in violation of terms. Supplier licenses, short-lived credentials, quotas, and anomaly monitoring can lower the risk. They are not perfect anti-piracy, and copying an installer must not be treated as obtaining ongoing data or a supplier's license.
+
 ## 6. The Real Hard Boundaries: Licensing, Quality, and Finance
 
 ### 1. Licensing Must Be Checked Item by Item
@@ -187,7 +191,7 @@ Over time, [ArcCommons](/en/blog/arccommons/) could maintain open data specifica
 
 ## 8. Business Model: Transaction Value Is Not Market Revenue
 
-An open market has more potential revenue sources than a software subscription, but every source should correspond to a specific service:
+An open market has more potential revenue sources than software licensing, but every source should correspond to a specific service:
 
 | Revenue source | Who pays | Value provided |
 | --- | --- | --- |
@@ -196,9 +200,10 @@ An open market has more potential revenue sources than a software subscription, 
 | Adaptation fee | Users or providers | Common interfaces and data conversion |
 | Hosting and computation | Users, developers | Scheduled jobs, indicator calculation, AI processing |
 | Enterprise node services | Enterprise customers | Private deployment, operations, service guarantees |
-| Application subscription | Investment-workbench users | Research, monitoring, and workflow capabilities |
 
 Supporting all three access models matters. A direct provider sale can carry an agreed transaction fee. A user-supplied key can carry an adaptation, hosting, or computation fee. Resale and sharing with a provider only make sense once permission exists and the contract specifies the split.
+
+This table covers only the data market's revenue. Revenue from workbench software such as ArcInvest belongs to the application and should not be mixed into the market's subscription revenue.
 
 Assume, purely for illustration, that a data product costs CNY 100 a month and has 1,000 active subscriptions. Monthly transaction value is CNY 100,000. If the market collects an agreed 10% service fee, market revenue is CNY 10,000 and the rest goes to the provider under contract. Transaction value is not the market's operating revenue; the service fee still has to cover operations, payment, and support costs.
 
@@ -228,6 +233,7 @@ But data semantics, privacy rules, and licensing differ greatly across fields. T
 - **The licensing chain.** Data may pass through several hands, and a provider may not hold redistribution rights. Expose the license scope, remove noncompliant products, and define dispute and accountability mechanisms.
 - **Quality and semantic inconsistency.** Delay, missing data, adjustment differences, and revisions can make interfaces that look compatible produce different results. Quality checks, compatibility tests, and revision records belong in the product.
 - **Credentials and privacy.** Restricted credentials, least privilege, and secure storage need actual implementations. A public directory must not expose user keys, positions, subscription relationships, or research content.
+- **Software piracy and data forwarding.** Self-deployment reduces the platform's access to user data; it does not eliminate piracy. An installer can be copied, a license check can be bypassed, and paid data can still be forwarded. Licenses, credentials, quotas, and anomaly monitoring can reduce the risk; they cannot promise perfect protection.
 - **A new Hub monopoly.** If one Hub controls discovery and trust, an open market recentralizes. Multiple Hubs, public interfaces, and portable subscriptions are necessary checks.
 - **Settlement, governance, and funding.** Refunds, data errors, cross-node disputes, the open-source license, governance, and maintenance funding remain unanswered. A blockchain or token is not an automatic solution.
 - **Open business choices.** The target market and structure for working with licensed institutions, the first data sources and real licensing quotes, the first protocol and provider mix, the credential model, and the market's service fee all require validation in a real project.
