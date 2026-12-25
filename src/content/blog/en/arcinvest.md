@@ -1,6 +1,6 @@
 ---
 title: 'ArcInvest: A Traceable AI Investment Research Workbench'
-description: 'ArcInvest is a concept for a traceable AI investment research workbench that keeps conditions, evidence, alerts, and reviews in one record. Users keep their rules and choose their data suppliers.'
+description: 'ArcInvest is a user-owned AI investment research workbench: not an “AI stock picker” promising returns, but a traceable record of watchlists, conditions, evidence, alerts, and reviews. It aims to be useful to one person first, then connect to replaceable data and computation services.'
 pubDate: '2026-12-25'
 category: 'product'
 series: 'open-application-network'
@@ -11,158 +11,167 @@ cover: '/images/covers/arcinvest-en.jpg'
 
 > **A note on the concept**: ArcInvest is a working name and remains at the product-concept stage. This article describes a target product and architecture; it does not claim that these features already exist, and it is not investment advice. AI output cannot replace market data, the original filing, or deterministic calculation. Any function involving securities investment advice, data licensing, or privacy should be professionally reviewed before launch.
 
-In investment research, the conclusion is usually the easiest thing to keep. The process is the hardest.
+If a product's main selling point is “AI picks stocks and tells you when to buy and sell,” two questions deserve to be asked first. Can the judgment be reviewed? And what qualification is required to provide that kind of advice?
 
-Why did a stock enter my watchlist? What did I believe at the time, and what worried me? Which condition triggered an alert, which filing supported it, and which version of the rule was in force? If all I can see six months later is a price chart, even knowing the outcome does not tell me how sound the original judgment was.
+AI can certainly contribute to investment research. It can summarize filings, organize evidence, explain indicators, and help a user turn a vague idea into explicit conditions. But packaging “which security to buy and when” as model output is both hard to prove as a repeatable process and potentially close to the boundary of regulated securities investment advice.
 
-ArcInvest is my attempt to answer that problem. It is not a machine for predicting the next move. It is an AI investment research workbench that turns the research process into **traceable conditions, states, evidence, and events**.
+This is not a hypothetical concern. In the [Shenzhen Securities Regulatory Bureau's 2023 investor-protection case compilation](https://www.csrc.gov.cn/shenzhen/c105615/c7462141/content.shtml), a company packaged stock-selection services as software charged by monthly or annual subscription. Without a securities investment advisory qualification, it provided recommendations about specific securities and the timing of trades. Its activity was found to be illegal securities investment advice. Neither the software label nor the subscription fee changed the nature of the business.
 
-## 1. Quote Tools Are Everywhere. Traceable Research Is Not.
+I would therefore begin somewhere more basic and more durable: **give the user a research workbench they actually own.**
 
-Quotes, news, financial statements, and charting tools are already abundant. AI can now summarize filings and explain technical indicators. Yet these capabilities tend to live in separate interfaces. A thesis stays in a note, a condition lives in a chat history, a number comes from a chart, and an alert appears for a moment with almost no context around it.
+That is the positioning I write for ArcInvest: **Your Data. Your Rules. Your Investment Workspace.**
 
-The result is a familiar gap: information keeps accumulating, while the basis for a judgment becomes harder to reconstruct. We know what is happening now, but cannot say why we thought what we thought then. We also lose the distinction between the original analysis, evidence added later, and an explanation invented after the fact.
+## 1. Step Back From the “AI Stock Picker”: Get the Research Process Right First
 
-Research is not a single glance at a quote. It is a process that unfolds over time. It contains at least four things: **what I want to test, what conditions I set, what evidence I rely on, and how the situation changes afterward.** If a tool keeps only the latest price and conclusion, it loses everything in between.
+My first instinct was to let AI pick stocks and monitor buy and sell points, then charge for data subscriptions. The need is real, but the product means something very different depending on which promise sits at the center. If the core promise is prediction, users keep asking for the next signal. If the core capability is recording research, users stay for their own rules, evidence, workflow, and history.
 
-ArcInvest begins by treating investment research as an act of record-keeping. Only when the process is preserved can review, correction, and improvement have material to work with.
+Looking again at an existing investment workbench, I found that its most valuable part was not a particular buy or sell zone. It was the workflow that organized scattered market information into something a user could verify:
 
-## 2. What ArcInvest Is: A Workbench, Not a Stock Picker
+- Watchlists and stage labels let a user follow a small set of names over time.
+- An item-by-item technical check makes a conclusion reviewable.
+- States such as “approaching” and “confirmed” reduce the need to stare at the same chart every day.
+- News and high-impact news filters reduce information overload.
+- Intraday monitoring and pre-market batch updates turn routine tracking into repeatable tasks.
 
-I want ArcInvest to be a research workbench that its user actually owns and operates. A watchlist is not merely a list of quotes; it is a group of research hypotheses under observation. A note is not a passing thought; it is a record with a time and a source. An alert is not just “something happened”; it should say which rule, which piece of evidence, and which state changed.
+What is worth preserving is the logic underneath: **turn the judgment process into traceable conditions, states, evidence, and events.** A user can see why a state changed, which conditions remain unmet, and how current the data is. Even a wrong judgment has material for review instead of leaving only an AI conclusion.
 
-The product rests on three principles:
+That is the line between ArcInvest and an “AI stock picker.” ArcInvest does not promise returns, make the trading decision for the user, or treat an AI-generated price as market data. A stock picker has to prove exactly the things that are hardest to prove.
 
-- **Traceable.** Important judgments expose their sources, data times, rule versions, and invalidation conditions. State changes remain in a history instead of being quietly overwritten by a new conclusion.
-- **Clear division of labor.** AI handles language, evidence organization, and explanation. Deterministic software handles indicator calculations, rule evaluation, and triggers.
-- **User-owned.** Rules, notes, and research records can be exported. Positions are private by default. Data sources can change instead of being welded to one platform.
+## 2. Why Serve One Person First: Single-User Value Does Not Wait for a Network
 
-It does not promise returns, treat an AI-generated price as a market quote, or place orders automatically in its first version. A good research tool should make the user's judgment more accountable, not replace judgment with an answer that merely sounds intelligent.
+Decentralized applications often have to wait for network effects. If sellers do not come, buyers do not come, and the service has no value. An investment research workbench has a different advantage: **it can be useful when only one person uses it.**
 
-## 3. Product Structure: From Watchlist to Evidence Trail
+A user can run the workbench on their own computer or server, build watchlists, write research notes, set observation conditions, receive alerts, and preserve changes of state and reviews. Those functions still work with no other users. A data market adds choice on top of that loop when the user does not want to be tied to one market-data provider, or when an application wants to connect to more lawful sources. That is when discovery, adaptation, authorization, and switching become necessary.
 
-ArcInvest can be organized around six parts.
+This determines the order of work. It is not a matter of drawing a large open network and finding users to fill it. First make one person's research process work. Then grow data interfaces and protocols out of their real needs. I discuss the wider system in [Apps Don't Need to Own the Data](/en/blog/arcinvest-open-data-market/); this article is only about the ArcInvest workbench.
 
-### 1. Watchlists and Research Notes
+## 3. Four Layers: Workbench, Rule Engine, Data Services, and Open Protocol
 
-Users build watchlists and groups according to their own process: names under observation, companies waiting for a filing to validate a thesis, or ideas that need a fresh look. Each research page can hold the original reason for attention, the key questions, judgments made at different times, and open doubts.
+ArcInvest can be understood in four layers, each closer to external infrastructure than the one before it.
 
-These notes are not isolated text. They can be linked to a condition, a filing, an event, or a change of state. When the user returns later, a path should lead from a conclusion back to the evidence available at the time.
+1. **The personal investment workbench.** Watchlists, research notes, observation conditions, event alerts, review, and export.
+2. **AI and the rule engine.** Filing summaries, indicator explanations, condition evaluation, evidence citations, and historical validation. AI handles understanding and explanation; deterministic software handles calculation and triggers.
+3. **Subscription data and computation services.** Market data, financial statements, filings, news, indicator calculation, and scheduled updates. These can come from different providers under defined subscription rights.
+4. **Independent nodes and an open protocol.** Node identity, service discovery, authorization, subscription credentials, data portability, and agent calls.
 
-### 2. The Data and Evidence Layer
+The first two layers are the product a user touches every day. The third is the paid service foundation. The fourth need not exist in the first release, but it decides whether the workbench can grow into a replaceable data network later.
 
-A research workbench needs quotes, financial statements, filings, news, technical indicators, pre-market updates, intraday monitoring, and end-of-day review. Together they form the evidence layer.
+## 4. What to Keep in the Current Workbench, and What to Add
 
-Every important data point should show its source, its data time, its field definitions, and any necessary status. Is this a filing already disclosed, or a live quote from an open session? Is it raw data, or an indicator calculated under a particular version of a formula? How are price adjustments, suspensions, missing values, and revisions handled? None of this has to crowd the main screen, but it has to remain available.
+The existing capabilities are a useful starting point. The next step should not be more charts for their own sake. It should make the research **inspectable, reproducible, and portable**.
 
-### 3. Conditions, Rules, and State
+| Existing capability | Product value | What to add next |
+| --- | --- | --- |
+| Watchlists and stage labels | Identify names worth tracking | Custom pools, groups, and filters |
+| Item-by-item technical checks | Make conclusions reviewable | Show indicator source, calculation time, and invalidation conditions |
+| States such as “approaching” and “confirmed” | Avoid looking at the same chart daily | State-change history and alert deduplication |
+| News and high-impact news | Reduce information overload | Source links, event time, relevance, and uncertainty |
+| Intraday monitoring | Follow changes during the session | Data-delay notices and user-defined thresholds |
+| Pre-market batch updates | Reduce daily manual work | Job status, retries, and update logs |
 
-A user can describe an idea in natural language and let the system help turn it into explicit conditions for confirmation. “Alert me when this valuation condition and this price condition are both true” has to become a specific data field, time window, calculation method, and comparison. The result is inspectable.
+The point is not that the product needs a few more indicators. **Its value depends on whether every indicator and alert leads back to its source, rule, and time.** A state change with no recorded cause forces the user to guess next time. An alert with no deduplication soon becomes noise.
 
-Every rule has a version and invalidation conditions. It is not a sentence that disappears into a chat; it is a checkable expression of the user's research logic. When a rule fires, the system records which rule, which version, at what time, and on which inputs it became true, rather than merely sending a notification.
+## 5. AI and Deterministic Software: Facts, Explanation, and Judgment Must Stay Separate
 
-### 4. Events, Alerts, and Updates
+AI is best at three jobs here: understanding the user's language, organizing scattered evidence, and explaining a condition or result. It can help turn “I want to track a case where a valuation condition and a price condition become true together” into candidate conditions. It can summarize filings, compare sources, point out a conflict with an old note, and explain why a rule fired within the scope the user authorized.
 
-Pre-market updates, intraday monitoring, and condition triggers all become events. An event carries not only a notification but also what caused it, which data it used, which notes it relates to, and how it was handled afterward.
+But investment data imposes one basic requirement: **anything calculable must be reproducible.** Market fields, financial-statement values, adjustment methods, indicator parameters, trading calendars, suspension handling, update times, and condition triggers should be read and calculated by deterministic software. AI must not generate a price, a financial number, or a real-time quote on the fly, or turn a guess into a fact without a citation.
 
-A user can mark an event as confirmed, ignored, or in need of review, and add a personal interpretation. The timeline then becomes more than a system log. It becomes a research record maintained jointly by the user and the tool.
+ArcInvest therefore keeps several layers apart: raw data and its source; indicators calculated under a particular version; conditions and rules confirmed by the user; and AI-generated summaries and explanations. Each layer keeps its own time and version. AI may say that a rule is satisfied, but it must be able to point back to the inputs, parameters, and result that produced it. It may question a result; it must not quietly rewrite the data or the threshold.
 
-### 5. The AI Research Assistant
+Historical validation follows the same requirement. If a backtest uses information not public at the time, or ignores costs, slippage, and out-of-sample performance, a beautiful curve proves little. Model output and backtest results should never be packaged as a guarantee of future returns.
 
-AI is useful for three things here: understanding a question, organizing scattered evidence, and explaining what a condition or change means. It can summarize a filing, compare sources, surface unanswered questions in a note, and explain why a rule just fired, provided it has citations to work from.
+## 6. How One Research Record Takes Shape
 
-It must not invent a market price, present a guess as fact, silently change a threshold, or turn an explanation into a buy or sell instruction. Structured data, calculation, and triggers belong to deterministic software. The generative model reads, organizes, and expresses results within the scope the user has authorized, and it labels both sources and uncertainty.
+Suppose I am studying a mainland Chinese listed company. The following is a product example, not a view on any security.
 
-### 6. Review and Export
-
-Review is not a separate summary page bolted onto the end. It is a natural result of how the workbench records the process. On the timeline, the user can see the original conditions, when they changed, which evidence altered the judgment, which alerts were ignored, and which questions were never tested.
-
-Rules, notes, and state records should be exportable. Whether the user chooses self-hosting or a managed service, they retain the right to use their own material. Ending a subscription should not mean losing research they wrote or data their license still permits them to keep.
-
-## 4. How One Research Thread Is Recorded
-
-Suppose I am studying a mainland Chinese listed company. The following is only a product example; it is not a view on any security.
-
-1. I add it to a watchlist and write down why it caught my attention, three questions I want to test, and the risks I already see.
+1. I add it to a watchlist and write down why it caught my attention, the questions I want to test, the known risks, and the initial stage label.
 2. I connect data sources I am authorized to use and check the update times and definitions for daily bars, filings, and financial statements.
-3. I turn a loose idea into a condition: which indicators matter, over what period they are compared, and what would count as invalidation. AI helps make the expression complete; I confirm the final rule.
-4. The system updates data on schedule. If a material filing appears during a session, it stores the original, its publication time, and a notification about which watchlist names may be affected.
-5. AI organizes the main points with links to the original text and the data time. If the filing conflicts with an earlier note, it identifies the conflict rather than quietly rewriting the old judgment.
-6. When both data and rule are satisfied, the deterministic engine triggers an event. The event retains the input values, parameters needed for the calculation, rule version, and the separate times of the trade, disclosure, and system receipt.
-7. I inspect the original evidence and decide whether to keep watching, revise the rule, or close the thread. The old rule and old judgment remain in the history; my new note becomes the next segment of the timeline.
-8. Months later, I review the thread. I can see which judgments had evidence, which were only the mood of the day, and which conditions were never properly defined.
+3. I turn a vague idea into a condition: which indicators matter, how they are compared, and what would count as invalidation. AI helps complete the expression; I confirm the final rule.
+4. The system updates data on schedule. If a material filing appears during a session, it stores the original and publication time and notes which watchlist names may be affected.
+5. AI summarizes the key points with a link to the original and the data time. If the filing conflicts with an earlier note, it identifies the conflict rather than quietly rewriting the old judgment.
+6. When data and rule are both satisfied, deterministic software triggers an event and records the input values, parameters, rule version, and the separate times of the trade, disclosure, and system receipt.
+7. I inspect the original evidence and decide whether to keep watching, revise the rule, or end the thread. The old rule and old judgment remain in the history; the new note becomes the next segment of the timeline.
 
-Nowhere in that path does the workbench decide for the user to buy or sell. It gives a piece of research a starting point, a basis, a record of change, and room to revise.
+That sequence is more than viewing a result. The user is accumulating a research record they can return to later. Weekly usage, data quality, alert quality, and actual willingness to pay are more honest measures of success than a “prediction hit rate.”
 
-## 5. What AI Does, and What Deterministic Software Does
+## 7. Rules Can Be Shared, but a Rules Market Is Not Regulatory Arbitrage
 
-AI is most valuable here when it lowers the cost of expression and organization. A research condition may once have lived across prose, a spreadsheet, and a snippet of code. Now the user can start with a sentence and let AI help turn it into a structured condition. Recording filing excerpts, comparing sources, archiving evidence, explaining terms, and drafting a review outline can all be assisted by AI if the sources remain attached.
+A future workbench could support collaboration around rules, but I would first separate three very different things:
 
-But investment data has a basic requirement: **anything calculable has to be reproducible.** How an indicator takes its value, whether prices are forward- or backward-adjusted, when a comparison window starts, how a suspended day is treated, and when a condition became true should be executed by explicit software. A language model is not a market-data feed, and it should not estimate a number afresh whenever it answers.
+| Asset | How it could be offered | Product boundary |
+| --- | --- | --- |
+| Open-source rule templates | Users read, modify, verify, and run them themselves | A template is not a promise of returns; its author must explain its limits |
+| Paid calculation services | An operator provides continuous computation, data access, and maintenance | Priced as a service and resource, without automatically becoming investment advice |
+| Regulated investment advice | A qualified local entity provides specific security selection or timing recommendations | Requires the relevant qualification and carries suitability, disclosure, record-keeping, and complaint duties |
 
-ArcInvest therefore has to keep its layers distinct: raw data, calculated indicators with a version, rules confirmed by the user, and AI explanation. Each layer keeps its own source and version. AI may say that a condition has been met, but it must be able to point back to the inputs, parameters, and result produced by deterministic code. It may question that result; it must not rewrite the data or the rule.
+A rules marketplace is not a way around regulation. Even if a third party publishes a strategy and a user subscribes independently, the platform's actual service and responsibility still have to be assessed. Calling it a “tool,” a “data interface,” or a “strategy template” does not automatically change the nature of the business. If the advice route is pursued, the work needs to be done lawfully with a qualified institution, with clearly assigned responsibilities rather than a rented license.
 
-Two boundaries are easy to overlook. First, faster data is not automatically better if the license, purpose, and delay disclosure have not been checked. Second, a backtest is not future return. If it uses information that was not public at the time, or ignores costs, slippage, and out-of-sample validation, an attractive curve proves very little.
+## 8. Users Own the Workbench; Subscriptions Pay for Ongoing Service
 
-## 6. Where the Data Comes From: The Workbench as a Market Participant
+I want a user to be able to run ArcInvest locally, deploy it themselves, or use a hosted node. Watchlists, observation rules, research notes, and history should be exportable. Sensitive information such as positions should be private by default, not broadcast publicly. If a subscription ends, the user's notes, rules, and data their license permits them to keep should remain with them.
 
-A workable research tool soon encounters the supply side of data: whose daily bars are these, how delayed is the quote, how do filings and financial statements map to a security, who calculates the indicators, and will a rule remain valid if the data provider changes?
+**What ends is continuous data updating and paid service, not the user's own workspace.** That is both a product promise and a business logic. If users know their research will not be locked in, they are more willing to accumulate it over time. If they believe changing a data provider means rewriting code and redoing their rules, openness is only a migration cost.
 
-ArcInvest should not become a data intermediary that buys everything and resells it to its users. It is better understood as the first application and source of real demand for [ArcData Market](/en/blog/arcdata-market/). The workbench states the capabilities it needs, such as mainland China A-share daily bars, forward adjustment, intraday data, and original filings. The market then finds providers that can honor those meanings and whose licenses permit the intended use.
+The first version does not need compulsory NFTs, ABTs, or on-chain records. Node identity, service directories, authorization, and export can be validated with ordinary software and open interfaces. Once data subscriptions, node migration, and cross-application calls prove useful, it will be time to evaluate whether public registration, economic commitments, or cross-node settlement are necessary.
 
-There are two immediate benefits. A user's data product does not have to be tied to one application, so notes, rules, and history can survive a change of provider. The workbench does not have to rewrite its business logic for every data source or absorb every data cost into its own subscription price.
+## 9. Business Model: Software, Data, and Computation Priced Separately
 
-An early version can start with direct sales from providers or a user-supplied API key, but it still has to check whether an application calling a provider on the user's behalf is permitted by the provider's terms. After authorization, the application receives a short-lived, least-privilege credential and connects directly to the provider. Before switching, it has to compare field semantics, historical definitions, and missing-data treatment. I describe the market design separately in [ArcData Market: An Open Data Market That Does Not Own the Data](/en/blog/arcdata-market/) and the full product logic in [Apps Don't Need to Own the Data](/en/blog/arcinvest-open-data-market/).
+Prices are still assumptions for testing willingness to pay. They are not market quotations and do not yet include a specific data-license cost.
 
-## 7. Privacy, Export, and Product Boundaries
+| Plan | Test price | Main entitlement |
+| --- | --- | --- |
+| Open-source, self-hosted | Free | Workbench, import/export, basic rules, local computation |
+| Basic data subscription | CNY 29–59/month | Licensed updates to daily bars, financial statements, and filings |
+| Advanced research subscription | CNY 99–199/month | More data, research summaries, historical computation, and alerts |
+| Professional node | Separate quote | Team collaboration, private deployment, data access, and computing resources |
 
-An investment record can contain positions, risk tolerance, cash plans, and unfinished ideas. Making that public by default would be a poor product choice. ArcInvest should keep positions and private notes in a private space by default. Whether to share, whom to share with, and which part to share should be the user's decision.
+If a user brings their own data API, the workbench can still charge for hosting, computation, notifications, and AI usage. That preserves openness without depending entirely on the margin between bought and sold data.
 
-The product also should not use the user's own data as a lock-in mechanism. Users should be able to export their rules, notes, and research records; choose self-hosting or a managed service; and know which data is theirs and which is licensed only for the subscription period. After a subscription ends, their own material should remain available, along with data the license allows them to retain.
+At CNY 99 a month, 100 paying users represent CNY 9,900 in monthly revenue, and 1,000 represent CNY 99,000. Neither is profit. Data licenses, model usage, servers, payment fees, support, taxes, and compliance still have to be deducted. Get real licensing quotes before setting a package price. Otherwise, every new subscriber may just enlarge the loss.
 
-The first version also needs explicit limits: no automatic orders, no guarantee of returns, no AI-generated price passed off as a market quote, and no attempt to turn one lucky call into a repeatable investment capability. ArcInvest supports research; it does not take responsibility for an investment decision on the user's behalf.
+## 10. Technical Structure: Prove the Loop With a Modular Monolith
 
-## 8. Business Model: Software, Data, and Hosting Priced Separately
+The first version does not need to be split into a dozen services. It can use Next.js, React, TypeScript, Node.js, and the existing dark interface as a modular monolith.
 
-ArcInvest can earn revenue from managed research subscriptions, enterprise deployment, and related services. An open-source, self-hosted deployment can be free. A basic data tier might be priced at CNY 29–59 per month, an advanced research tier at CNY 99–199, and an enterprise node by separate quotation. These are testing assumptions, not quotes, and certainly not a promise of returns.
+| Module | First version |
+| --- | --- |
+| Workbench | Next.js, React, TypeScript; watchlists, rules, notes, and state timeline |
+| Data access | Provider Adapter that normalizes formats and authorization tags across suppliers |
+| Indicator engine | TypeScript calculations with versioned indicators and traceable input sources |
+| Job scheduling and storage | Node.js Worker for scheduled updates, retries, idempotency, and logs; SQLite for a single node, PostgreSQL when multi-user hosting requires it |
+| AI assistant | Reads only authorized data, cites sources, returns structured output, and states uncertainty |
+| Subscription system | Plans, expiry, quotas, authorization scope, and usage statistics |
+| Decentralized extension | Node identity, service directory, authorization, export, and an MCP interface |
 
-I prefer to account for software subscriptions, data subscriptions, and model or computation costs separately. The software fee pays for the workbench, synchronization, backup, and hosting. The data fee pays for the rights a provider grants. AI and additional computation should be priced against clear usage. Otherwise, a user can easily mistake one subscription for unlimited data, unlimited model calls, and investment advice.
+Data should move through an inspectable chain: authorized source → normalized data and timestamps → indicator and condition calculation → AI research assistance → personal workbench and alerts → versioned history of triggers and state changes. AI is an explanation layer in this chain, not a source of fact.
 
-Before choosing a package, get a real quote for the data license and estimate the cost of serving one user. Even 100 people paying CNY 99 a month is CNY 9,900 in revenue, not profit. Data licenses, model usage, servers, payment fees, support, taxes, and compliance have not been deducted. Whether the workbench can sustain itself depends on whether real subscriptions cover those costs.
+Adjustments, suspensions, trading calendars, data delays, missing values, and the mixing of intraday and closing data all need explicit handling. Without that, a better model is only producing a more fluent explanation of a wrong or unlicensed input.
 
-## 9. Starting With a Traceable Minimum Workbench
+## 11. MVP: Validate One Person's Continued Use
 
-ArcInvest does not need to become a super-terminal spanning quotes, trading, social feeds, and news on day one. I would validate it in this order.
+The first version is not a strategy trading marketplace, automatic trading, or on-chain settlement. It is one complete loop:
 
-### Phase 1: A Personal Research Workbench
+1. **Define the boundary.** Decide the target market, licensed data scope, and permitted features. Resolve securities advisory, privacy, and licensing questions first.
+2. **Complete the personal workbench.** Watchlists, data updates, user-defined observation conditions, event records, research notes, and export.
+3. **Add AI research.** Summaries of filings and news, indicator explanations, source citations, and data-anomaly notices, with fact clearly separated from conjecture.
+4. **Validate subscriptions.** Invite a small group to use it and observe weekly usage, data cost, alert quality, and actual willingness to pay rather than registration counts alone.
+5. **Open the network later.** Once one node has stable demand, add independent deployment, service discovery, third-party data nodes, and agent calls.
 
-Build watchlists, groups, notes, condition filters, rule versions, and a state timeline. Connect two lawfully available data sources; import quotes, filings, and financial statements; support deterministic indicator calculation, alerts, and export. The first question to answer is: can a user still explain why they made a judgment several weeks later?
+Metrics include weekly usage, data and model cost per user, whether alerts can be trusted, subscription conversion, and retention. The thing to establish is whether users will keep recording, pay for updates and computation, and keep their research process when the data provider changes.
 
-### Phase 2: Events and AI Evidence
+## 12. Boundaries and Risks
 
-Add pre-market and intraday updates, an event timeline, and the AI assistant on top of real data. AI can summarize, organize, compare, and cite original sources. The system must show rule version, data time, and abnormal status to the user. Measure whether AI lowers the cost of finding and organizing information without adding errors that cannot be checked.
+- **Regulatory risk.** In mainland China, charging users for a service that recommends specific securities or the timing of a purchase or sale may require a securities investment advisory qualification. Calling the fee a “data subscription” or adding a disclaimer does not automatically change the nature of the service. A qualified lawyer should review the actual functions, rule logic, marketing, pricing, and third-party strategy arrangements before launch.
+- **Data and licensing risk.** A personal API membership is not a resale license. Display, caching, historical storage, derived indicators, and AI processing may all have separate conditions for market data, financial statements, and filings. I cover the licensing and market mechanism in [ArcData Market](/en/blog/arcdata-market/).
+- **AI misstatement risk.** A summary can omit a counterexample; an explanation can turn correlation into causation. Original citations, visible timestamps and uncertainty, and a path back to the source are baseline requirements.
+- **Rules and backtest risk.** Users may change a rule in hindsight, remember only the successes, or test a strategy with future data. Version history, out-of-sample validation, and cost assumptions should be visible.
+- **Adoption and privacy risk.** If recording a condition requires programming, most people will not keep using it. If positions, notes, and credentials lack clear least-privilege access, users will not put important research into the product.
 
-### Phase 3: Replaceable Data Access
-
-Turn the workbench's data needs into a capability request and connect it to discovery, subscription, authorization, and revocation through [ArcData Market](/en/blog/arcdata-market/). Run a real switch between two lawful data sources. The goal is not to count the most sources. It is to show that the same rules, notes, and history remain understandable and testable after the supplier changes.
-
-### Phase 4: Opening Up to Other Applications and Agents
-
-Only after the workbench's requirements, protocol, authorization, and switching flow are stable should ArcInvest open cross-application authorization and agent access. An agent may reach data and services only within the user's authorization, and its output still needs citations and uncertainty. This phase can explore remote analysis and explanation, but it cannot bypass user confirmation or the boundaries of the financial business.
-
-The metrics to watch include successful connections, switching cost, data latency and missing values, cost per user, retention, and subscription conversion. More important still: is the user actually more willing to record conditions, can they see the full basis after an event, and can they preserve their research process when the data supplier changes?
-
-## 10. Risks and Boundaries That Must Be Faced
-
-- **Data quality and definitions.** Delay, gaps, suspensions, adjustment differences, and trading calendars can change a result. The workbench must expose versions, timestamps, and abnormal status rather than hide uncertainty behind one number.
-- **AI misstatement.** A summary can omit a counterexample or turn correlation into causation. Citing sources, preserving a path to the original, and stating uncertainty are baseline requirements.
-- **Rules and backtests.** Changing a rule after the fact, remembering only the wins, or backtesting on future data can manufacture false confidence. Version history, out-of-sample validation, and visible cost assumptions are essential.
-- **Regulatory risk.** In mainland China, charging users for a service that recommends specific securities or the timing of a trade may require a securities investment advisory qualification. Calling the tool a "research workbench" or adding a disclaimer does not by itself change the nature of the service. A qualified lawyer should review its actual functions, rules, marketing, and pricing before launch.
-- **Privacy and security.** Positions, notes, and authorization credentials are sensitive. Collecting less, defining access clearly, storing credentials safely, and making authorization revocable matter more than any slogan about decentralization.
-- **Adoption cost.** If defining a condition requires programming or a complicated configuration, most people will not keep using it. AI can help turn natural language into structured rules, but the final conditions still have to be inspectable, editable, and reproducible.
-
-## Conclusion: Let the Judgment Be Reviewed
+## Conclusion: The Moat Is Not Prediction, but Sustainable Research
 
 I do not want ArcInvest to prove that AI can guess more price moves correctly. I want it to prove something plainer: **a person can conduct investment research with more discipline, know where each judgment came from, and revise it when the facts change.**
 
-If a workbench can still reconstruct the conditions, evidence, alerts, and revisions from months earlier, it is already closer to research than an interface that shows only the latest price. **ArcInvest — Research with a memory.**
+The capability worth building is not a model that claims to predict the future. It is reliable data supply, a verifiable research process, a workflow that keeps running, and a research space the user controls. Traditional market software sells a terminal and an information gateway. ArcInvest aims to sell continuous data and computation while letting the user own the workbench.
+
+**ArcInvest — Your Data. Your Rules. Your Investment Workspace.**
