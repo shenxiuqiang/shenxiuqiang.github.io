@@ -60,6 +60,10 @@ The first two layers are the product a user touches every day. The third is the 
 
 The existing capabilities are a useful starting point. The next step should not be more charts for their own sake. It should make the research **inspectable, reproducible, and portable**.
 
+![Current ArcInvest workbench screenshot: watchlist, current positions, technical-condition checks, news and update controls, and an intraday T-trade reference](/images/posts/arcinvest/workbench-example.webp)
+
+> Above: an example of the current investment-workbench interface, showing the watchlist, current positions, technical-condition checks, news and update controls, and an intraday T-trade reference. The securities, prices, and positions in the screenshot illustrate the interface only; they are not a recommendation or investment advice.
+
 | Existing capability | Product value | What to add next |
 | --- | --- | --- |
 | Watchlists and stage labels | Identify names worth tracking | Custom pools, groups, and filters |
