@@ -60,6 +60,7 @@ export const SERIES_SLUGS = [
 	'open-application-network',
 	'dao-tooling',
 	'arc-from-zero',
+	'arcblock-hands-on',
 	'didmail',
 	'glofter',
 	'openads',
@@ -97,6 +98,14 @@ export const SERIES: SeriesMeta[] = [
 		description: {
 			zh: '围绕 Blocklet、AUP、AFS、Web Device、身份与 Agent Access 的一组入门与实战指南。',
 			en: 'A practical introduction to Blocklets, AUP, AFS, Web Device, identity, and Agent Access.',
+		},
+	},
+	{
+		slug: 'arcblock-hands-on',
+		name: { zh: 'ArcBlock 技术入门实践', en: 'ArcBlock Hands-On Labs' },
+		description: {
+			zh: '跟着做就能跑：从安装 arc、巡检 AFS、创建 Blocklet，到用 AUP / Web Device 出页面并让 Agent 通过 MCP 接入的 7 步动手实验。',
+			en: 'Learn by doing: seven reproducible labs that take you from installing arc and inspecting AFS to running a Blocklet, building an AUP / Web Device page, and connecting an agent over MCP.',
 		},
 	},
 	{
