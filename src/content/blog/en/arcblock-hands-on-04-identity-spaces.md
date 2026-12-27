@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 5
 tags: ['ARC', 'DID', 'DID Space', 'Tutorial']
+cover: '/images/covers/arcblock-hands-on-04-identity-spaces-en.jpg'
 ---
 
 The first three posts were about resources and interfaces. This one asks another question: **who is acting, and which data view may this caller see?**

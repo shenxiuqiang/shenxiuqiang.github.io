@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 2
 tags: ['ARC', 'AFS', 'Tutorial']
+cover: '/images/covers/arcblock-hands-on-01-afs-en.jpg'
 ---
 
 The previous post started the `tutorial` instance. This one does exactly one thing: **show you the four AFS ideas — path, mount, provider, capability — with `arc afs` in your own hands.**

@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 3
 tags: ['ARC', 'Blocklet', 'AUP', '教程']
+cover: '/images/covers/arcblock-hands-on-02-blocklet-zh.jpg'
 ---
 
 第 1 篇一直在看「资源」；这一篇开始写「应用」。

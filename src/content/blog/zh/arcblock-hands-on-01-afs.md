@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 2
 tags: ['ARC', 'AFS', '教程']
+cover: '/images/covers/arcblock-hands-on-01-afs-zh.jpg'
 ---
 
 上一篇把 `tutorial` 实例跑起来了。这一篇只做一件事：**用 `arc afs` 亲眼看到 AFS 的四个概念——路径、mount、Provider、capability。**

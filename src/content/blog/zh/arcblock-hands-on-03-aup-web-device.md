@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 4
 tags: ['ARC', 'AUP', 'Web Device', '教程']
+cover: '/images/covers/arcblock-hands-on-03-aup-web-device-zh.jpg'
 ---
 
 前两篇你和 **Blocklet**、**AFS** 打过照面。这一篇来做界面：只写 1 个组件 + 1 个 AUP 布局，让 Web Device 渲染出你的第一张页面。

@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 4
 tags: ['ARC', 'AUP', 'Web Device', 'Tutorial']
+cover: '/images/covers/arcblock-hands-on-03-aup-web-device-en.jpg'
 ---
 
 You have met **Blocklet** and **AFS** in the first two posts. Now for the interface: write one component and one AUP layout, and let Web Device render your first page.

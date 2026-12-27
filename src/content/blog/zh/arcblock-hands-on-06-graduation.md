@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 7
 tags: ['ARC', 'AFS', 'Blocklet', '教程']
+cover: '/images/covers/arcblock-hands-on-06-graduation-zh.jpg'
 ---
 
 恭喜走到最后。这篇不再教新概念——它只做三件事：

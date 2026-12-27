@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 5
 tags: ['ARC', 'DID', 'DID Space', '教程']
+cover: '/images/covers/arcblock-hands-on-04-identity-spaces-zh.jpg'
 ---
 
 前 3 篇都是「资源和界面」。这一篇回答另一个问题：**谁在行动？这个调用者能看到哪一份数据？**

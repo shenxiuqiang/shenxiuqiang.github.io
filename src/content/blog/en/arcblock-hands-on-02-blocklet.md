@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 3
 tags: ['ARC', 'Blocklet', 'AUP', 'Tutorial']
+cover: '/images/covers/arcblock-hands-on-02-blocklet-en.jpg'
 ---
 
 Post 1 was about resources; this one is about **applications**.

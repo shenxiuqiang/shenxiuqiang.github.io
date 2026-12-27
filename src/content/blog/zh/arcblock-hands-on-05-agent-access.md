@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 6
 tags: ['ARC', 'MCP', 'Agent Access', '教程']
+cover: '/images/covers/arcblock-hands-on-05-agent-access-zh.jpg'
 ---
 
 到现在为止，你写的 `/work/hello-afs.md` 和 `arcblock-tutorial-demo` 都只能在本机终端里看到。

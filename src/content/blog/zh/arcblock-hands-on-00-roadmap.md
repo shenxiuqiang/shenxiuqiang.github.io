@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 1
 tags: ['ARC', 'AFS', 'Blocklet', '教程']
+cover: '/images/covers/arcblock-hands-on-00-roadmap-zh.jpg'
 ---
 
 这套「ArcBlock 技术入门实践」不打算再讲一遍名词词典，而是想带你**真的把它跑起来**。

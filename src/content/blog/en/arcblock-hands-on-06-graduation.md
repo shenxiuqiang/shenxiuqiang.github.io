@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 7
 tags: ['ARC', 'AFS', 'Blocklet', 'Tutorial']
+cover: '/images/covers/arcblock-hands-on-06-graduation-en.jpg'
 ---
 
 Congratulations on reaching the end. This post teaches no new concept. It does three things:

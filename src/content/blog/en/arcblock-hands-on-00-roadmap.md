@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 1
 tags: ['ARC', 'AFS', 'Blocklet', 'Tutorial']
+cover: '/images/covers/arcblock-hands-on-00-roadmap-en.jpg'
 ---
 
 The ArcBlock Hands-On Labs series is not another glossary. It is a path you can **actually run**.

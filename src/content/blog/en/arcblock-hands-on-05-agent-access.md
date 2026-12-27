@@ -6,6 +6,7 @@ category: 'guide'
 series: 'arcblock-hands-on'
 seriesOrder: 6
 tags: ['ARC', 'MCP', 'Agent Access', 'Tutorial']
+cover: '/images/covers/arcblock-hands-on-05-agent-access-en.jpg'
 ---
 
 So far, both `/work/hello-afs.md` and `arcblock-tutorial-demo` are visible only from your terminal.
