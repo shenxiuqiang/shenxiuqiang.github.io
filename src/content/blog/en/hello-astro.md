@@ -4,6 +4,7 @@ description: 'Separate writing from publishing: you write Markdown locally, and 
 pubDate: '2025-04-01'
 category: 'engineering'
 tags: ['Astro', 'GitHub Pages', 'Automation']
+cover: '/images/covers/hello-astro-en.jpg'
 ---
 
 This setup really only solves one problem: **while you're writing, you shouldn't have to think about the website.**

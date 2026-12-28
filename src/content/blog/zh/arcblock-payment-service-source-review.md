@@ -4,6 +4,7 @@ description: '通过 npm 产物源码级拆解 @arcblock/payment-service 1.29.15
 pubDate: '2026-12-28'
 category: 'engineering'
 tags: ['ARC', 'PaymentKit', 'Blocklet', '支付', '源码阅读']
+cover: '/images/covers/arcblock-payment-service-source-review-zh.jpg'
 ---
 
 > 本文只分析 `@arcblock/payment-service@1.29.15` 的 npm 发布产物，以及本机的 ARC `2.0.0-beta.104`。它不是官方文档，也没有跑真实支付。事实、推断和未验证项会分开写。

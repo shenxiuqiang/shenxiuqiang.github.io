@@ -4,6 +4,7 @@ description: 'base 路径、Pages 的 Source 设置、构建缓存 —— 从零
 pubDate: '2026-09-15'
 category: 'engineering'
 tags: ['GitHub Pages', 'CI/CD', 'Astro']
+cover: '/images/covers/deploy-notes-zh.jpg'
 ---
 
 把 Astro 部署到 GitHub Pages 本身不难，但有几个地方特别容易卡住。记录一下。

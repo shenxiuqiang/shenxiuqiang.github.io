@@ -4,6 +4,7 @@ description: 'The base path, the Pages Source setting, build caching — the spo
 pubDate: '2026-09-15'
 category: 'engineering'
 tags: ['GitHub Pages', 'CI/CD', 'Astro']
+cover: '/images/covers/deploy-notes-en.jpg'
 ---
 
 Deploying Astro to GitHub Pages isn't hard in itself, but a few things get you stuck surprisingly easily. Writing them down here.

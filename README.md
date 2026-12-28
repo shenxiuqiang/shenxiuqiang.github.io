@@ -51,12 +51,24 @@ series: 'arc-from-zero'    # 选填：属于哪个系列
 seriesOrder: 3             # 系列内阅读顺序（1 开始）
 tags: ['Astro', '笔记']     # 选填，默认 []
 draft: false               # 选填，true = 只在本地 dev 可见
+cover: '/images/covers/my-post.jpg' # 必填，1200×630，中英文可各一张
 ---
 ```
 
+### 封面（每篇文章必填）
+
+**每篇文章都必须有封面**，中文和英文文件都算。封面会用于文章列表缩略图、文章页头图和 `og:image` 分享图。
+
+- 尺寸：`1200×630`，JPEG 或 WebP；
+- 路径：文件放在 `public/images/covers/`，frontmatter 的 `cover` 写站内绝对路径，例如 `/images/covers/<slug>-zh.jpg`；
+- 双语：可以各用一张（推荐，分别写中文/英文文案，文件名加 `-zh` / `-en`）；也可以共用同一张，但两个文件都必须填写 `cover`；
+- 必填：`cover` 缺失或指向的文件不存在时，`npm run build` 会失败。也可以单独运行 `npm run check:covers` 检查。
+
+现有旧文章如果缺封面，也应补上，而不是依赖自动生成的 `/og/` 图。
+
 ### 日常流程
 
-1. 在 `src/content/blog/zh/` 写一篇中文文章
+1. 在 `src/content/blog/zh/` 写一篇中文文章，并生成 `1200×630` 封面（`public/images/covers/`）
 2. 让 AI 翻译成英文，输出到 `src/content/blog/en/`（同名文件）
 3. `git push`，中英文同时上线
 

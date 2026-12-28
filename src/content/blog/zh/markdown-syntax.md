@@ -4,6 +4,7 @@ description: '标题、列表、代码块、表格、引用……写文章时常
 pubDate: '2025-04-05'
 category: 'guide'
 tags: ['Markdown', '写作']
+cover: '/images/covers/markdown-syntax-zh.jpg'
 ---
 
 这篇文章既是语法速查，也是排版样张 —— 看看各种元素在这个主题下的实际效果。

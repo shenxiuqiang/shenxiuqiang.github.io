@@ -4,6 +4,7 @@ description: 'A source-level review of @arcblock/payment-service 1.29.15 from it
 pubDate: '2026-12-28'
 category: 'engineering'
 tags: ['ARC', 'PaymentKit', 'Blocklet', 'Payments', 'Source Reading']
+cover: '/images/covers/arcblock-payment-service-source-review-en.jpg'
 ---
 
 > This article analyzes only the npm artifact for `@arcblock/payment-service@1.29.15` and ARC `2.0.0-beta.104` on my machine. It is not an official document, and no real payment was run. Facts, inferences, and unverified items are separated below.

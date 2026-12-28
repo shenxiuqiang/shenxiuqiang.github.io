@@ -4,6 +4,7 @@ description: '把「写文章」和「发布网站」彻底分开：本地只写
 pubDate: '2025-04-01'
 category: 'engineering'
 tags: ['Astro', 'GitHub Pages', '自动化']
+cover: '/images/covers/hello-astro-zh.jpg'
 ---
 
 这套流程解决的核心问题只有一个：**写文章的时候不要管网站。**

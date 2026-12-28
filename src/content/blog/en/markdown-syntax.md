@@ -4,6 +4,7 @@ description: 'Headings, lists, code blocks, tables, blockquotes — the Markdown
 pubDate: '2025-04-05'
 category: 'guide'
 tags: ['Markdown', 'Writing']
+cover: '/images/covers/markdown-syntax-en.jpg'
 ---
 
 This post is both a syntax cheat sheet and a typography sample — a look at how each element actually renders in this theme.

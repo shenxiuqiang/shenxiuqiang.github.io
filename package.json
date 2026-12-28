@@ -9,7 +9,8 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "node scripts/fetch-page-views.mjs && astro build",
+    "check:covers": "node scripts/check-blog-covers.mjs",
+    "build": "node scripts/check-blog-covers.mjs && node scripts/fetch-page-views.mjs && astro build",
     "preview": "astro preview",
     "astro": "astro",
     "tip:qr": "node scripts/generate-tip-qr.mjs"
