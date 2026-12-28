@@ -85,6 +85,18 @@ Themes are installed into an admin-only AFS theme store. Only an explicit activa
 
 “CSS-only” is not “entirely harmless”: CSS can still change layout and visuals. That is why an admin installs and reviews a theme, and why an install intent is neither payment nor a licence. But a theme cannot use its appearance as permission to run arbitrary JavaScript or rewrite your posts.
 
+### Built-in Network: content discovery and a theme market in the node
+
+On 2026-12-28, the former standalone ArcBlogHub moved into ArcBlog's `network/` directory. It is no longer a separate repository or separate service product: every ArcBlog checkout now carries it, and you can start its local HTTP service when you need it.
+
+```bash
+npm run network          # http://127.0.0.1:4310
+```
+
+Network reads other nodes' public posts over guest AFS RPC and shows only the title, summary, source and outbound link — not a full copy. It also provides the theme catalogue, static previews, upload validation, Ed25519-signed install intents, and a default-off single-merchant TBA invoice flow. Its source and package state defaults to `~/.arcblog/network`, outside AFS, Git and the blocklet build output. It reads the theme contract from the sibling `ArcBlog-theme` checkout.
+
+It remains an optional local process, not an AUP top-menu page. The previous-stage proposal — public per-node curation, a public Network menu, a Node NFT reference gate and a Theme NFT listing gate — is not implemented yet. What you can use here is the former ArcBlogHub's completed functionality. The API and limits are in [`network/README.md`](https://github.com/arcblog/ArcBlog/blob/main/network/README.md).
+
 ### Node discovery: a staking list, not a platform backend
 
 A node can also stake its studio NFT to a common factory address. Query staking records for that address and you get a node registry; a node's public endpoint information is recorded in its public projection and NFT data.
@@ -121,7 +133,7 @@ The costs are just as real:
 - it remains a pre-1.0 release candidate; it cannot promise to be as stable as a mature hosted CMS;
 - the signed publishing path and chain-based node lifecycle need a CLI or wallet;
 - DID Connect login, independent VC licences, on-chain content anchoring, Passkey/HSM workflows and similar capabilities are not verified product features yet;
-- the Network TBA invoice flow is a default-off prototype; theme NFTs, revenue splits and “buy an NFT to list” are **not implemented**;
+- the Network TBA invoice flow is a default-off prototype; theme NFTs, revenue splits, “buy an NFT to list”, a public Network menu and per-node curation are **not implemented**;
 - anonymous public reads and guest AFS permissions are declarations ArcBlog makes on the current ARC platform. They are not automatically true because a project says “decentralized.”
 
 ## Who it is for — and how to begin
@@ -130,7 +142,7 @@ ArcBlog is for people who want their blog to be software they actually run: inde
 
 If you want zero-operations hosting, a mature plugin ecosystem or an enterprise editorial workflow, it is not that product today. It is a publishing Blocklet with a clear direction, now open to public scrutiny.
 
-The first steps are three clones:
+The first steps are two clones and starting the optional Network:
 
 ```bash
 mkdir arcblog-workspace && cd arcblog-workspace
