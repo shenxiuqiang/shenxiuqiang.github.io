@@ -7,6 +7,8 @@ tags: ['ARC', 'PaymentKit', 'Blocklet', '支付', '源码阅读']
 cover: '/images/covers/arcblock-payment-service-source-review-zh.jpg'
 ---
 
+> **2026-12-28 后续更新**：ArcBlogHub 已并入 ArcBlog 的 `network/` 子系统，不再是独立仓库。本文保留的是迁移前的源码分析与当时结论。
+
 > 本文只分析 `@arcblock/payment-service@1.29.15` 的 npm 发布产物，以及本机的 ARC `2.0.0-beta.104`。它不是官方文档，也没有跑真实支付。事实、推断和未验证项会分开写。
 
 前一轮调研里，我曾经把 `@blocklet/payment-js` 当成主题市场收款的技术路线。后来重新核对文档，才发现 PaymentKit 的 SDK 文档已经被标成 `legacy`，依赖的是旧的 Blocklet Server 组件模型。

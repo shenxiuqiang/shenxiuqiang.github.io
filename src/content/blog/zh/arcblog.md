@@ -29,15 +29,14 @@ cover: '/images/covers/arcblog-zh.jpg'
 
 更准确的说法是：**ArcBlog 不是“又一个写 Markdown 的地方”，而是一条让内容、界面、签名、主题和 Agent 接口尽量留在同一个可控节点上的发布路径。**
 
-它由三块公开代码组成：
+它由两个同级仓库组成：
 
 | 项目 | 负责什么 |
 | --- | --- |
-| [ArcBlog](https://github.com/arcblog/ArcBlog) | 博客本体：站点、控制台、AFS 数据、内容生命周期、签名和安装/激活主题 |
+| [ArcBlog](https://github.com/arcblog/ArcBlog) | 博客本体与内置的 `network/` 服务：站点、控制台、AFS 数据、内容生命周期、签名、主题安装/激活，以及主题市场和内容发现 |
 | [ArcBlog-theme](https://github.com/arcblog/ArcBlog-theme) | 主题开发工具包：`arcblog.theme.v1` 契约、校验、确定性打包和参考主题 |
-| [ArcBlogHub](https://github.com/arcblog/ArcBlogHub) | 可选的独立主题市场与公开内容发现页 |
 
-三个仓库按同级目录使用；架构图与信任边界放在组织的 [ARCHITECTURE.md](https://github.com/arcblog/.github/blob/main/ARCHITECTURE.md)。
+两个仓库按同级目录使用；原独立 `ArcBlogHub` 已迁入 `ArcBlog/network/`，不再单独存在。架构图与信任边界放在组织的 [ARCHITECTURE.md](https://github.com/arcblog/.github/blob/main/ARCHITECTURE.md)。
 
 ## 有什么功能
 
@@ -82,7 +81,7 @@ ArcBlog 不只是给人看的网页。仓库里声明了一个只读的 `arcblog
 
 主题由 ArcBlog-theme 生成并校验：`theme.json` 声明版本、作者、兼容范围和 `capabilities: ["css"]`，包内只允许 manifest、tokens、CSS 和静态预览。构建结果是确定性的 `.tgz`，同一份源文件得到同样的摘要。
 
-主题安装到 Admin-only 的 AFS 主题库，**显式激活**后才写入 reader 可读的 `theme-state/current.json`；切换与回滚是单独的记录。ArcBlogHub 可以生成并签名安装意图，ArcBlog CLI 会用 `--market-key` 校验签名，再决定是否安装。
+主题安装到 Admin-only 的 AFS 主题库，**显式激活**后才写入 reader 可读的 `theme-state/current.json`；切换与回滚是单独的记录。ArcBlog 内置的 Network 服务可以生成并签名安装意图；ArcBlog CLI 会用 `--market-key` 校验签名，再决定是否安装。
 
 “CSS-only”不是“完全无害”：CSS 仍然能改变布局和视觉。因此主题由管理员安装和审阅，安装意图也不等于付款或许可证。但至少，它不会以主题之名运行任意 JavaScript，也不会因为换个外观就改写你的文章。
 
@@ -113,7 +112,7 @@ ArcBlog 的优势，可以概括成五句话：
 1. **所有权是结构性的。** 内容在 AFS、实例在你自己手里、退出时有可验证导出，而不是只有一个“下载文章”按钮。
 2. **人机共用一份真源。** AUP 页面、公开只读面、MCP/Agent 工具不是三套手工维护的内容副本。
 3. **可验证性有边界。** 内容改了、签名换了、版本变了、`did:abt` 和钥匙对不上，验证器会知道；它不会假装自己判断了内容好坏。
-4. **依赖面窄。** AUP 应用本身没有运行时依赖；主题被拆成独立 SDK；市场是可选的 ArcBlogHub。
+4. **依赖面窄。** AUP 应用本身没有运行时依赖；主题被拆成独立 SDK；内容发现与主题市场是内置的 `network/` 服务，默认按需启动。
 5. **边界写得出来。** 文档明确写了平台禁止项、降级路径、未验证探针和已知缺陷，而不是只写顺利路径。
 
 代价同样明显：
@@ -122,7 +121,7 @@ ArcBlog 的优势，可以概括成五句话：
 - 它仍是 pre-1.0 的发布候选版本，不能承诺“装好就比成熟博客平台稳定”；
 - 带真实署名的发布、链上节点生命周期等操作需要 CLI 或钱包参与；
 - DID Connect 登录、独立 VC 许可证、链上内容锚定、Passkey/HSM 等还没有验证成产品能力；
-- ArcBlogHub 的 TBA 收单只是默认关闭的原型，主题 NFT、版税分成、购买 NFT 后上架都**没有实现**；
+- 内置 Network 的 TBA 收单只是默认关闭的原型，主题 NFT、版税分成、购买 NFT 后上架都**没有实现**；
 - 匿名公开读、guest AFS 权限是 ArcBlog 在当前 ARC 平台上做的声明，不是一句“去中心化”就自动成立。
 
 ## 适合谁，从哪里开始
@@ -131,15 +130,15 @@ ArcBlog 适合想把博客当成“自己的软件”来运行的人：独立作
 
 如果你想要的是开箱即用的托管、成熟的插件生态或企业级编辑流水线，它现在不是那个产品。它是一个正在被公开检验、但方向清楚的发布 Blocklet。
 
-开头只需要三条命令：
+开头只需要克隆两个仓库，再启动内置的 Network：
 
 ```bash
 mkdir arcblog-workspace && cd arcblog-workspace
 git clone https://github.com/arcblog/ArcBlog.git
 git clone https://github.com/arcblog/ArcBlog-theme.git
-git clone https://github.com/arcblog/ArcBlogHub.git
+cd ArcBlog && npm install && npm run network
 ```
 
-README、[ArcBlog 入门](https://github.com/arcblog/ArcBlog/blob/main/docs/00-新手上路.md)、[架构与边界](https://github.com/arcblog/.github/blob/main/ARCHITECTURE.md) 会告诉你接下来的安装、测试和平台前提。项目现在以 Apache-2.0（ArcBlog）与 MIT（主题工具和 Hub）开源，所有争议和限制都留在仓库里，欢迎验证，也欢迎指出我还没看到的问题。
+README、[ArcBlog 入门](https://github.com/arcblog/ArcBlog/blob/main/docs/00-新手上路.md)、[架构与边界](https://github.com/arcblog/.github/blob/main/ARCHITECTURE.md) 会告诉你接下来的安装、测试和平台前提。项目现在以 Apache-2.0（ArcBlog）与 MIT（主题工具及迁入的 Network 子树）开源，所有争议和限制都留在仓库里，欢迎验证，也欢迎指出我还没看到的问题。
 
 **把博客做成一个自己拥有的节点**，不是一句品牌口号。它意味着：内容在哪里，画面从哪里来，谁签过名，Agent 能看到什么，以及离开时什么能带走——这些问题都能回到一份可以检查的路径和记录上。

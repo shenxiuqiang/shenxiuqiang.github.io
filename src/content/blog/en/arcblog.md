@@ -29,15 +29,14 @@ The terms that matter:
 
 More precisely: **ArcBlog is not just another place to write Markdown. It is a publishing path that keeps content, interface, signatures, themes and the Agent interface as close as possible to one node you control.**
 
-The project is split into three public repositories:
+It is made of two sibling repositories:
 
 | Repository | Responsibility |
 | --- | --- |
-| [ArcBlog](https://github.com/arcblog/ArcBlog) | The blog itself: site, console, AFS data, content lifecycle, signing, theme install and activation |
+| [ArcBlog](https://github.com/arcblog/ArcBlog) | The blog and its built-in `network/` service: site, console, AFS data, content lifecycle, signing, theme install/activation, plus theme market and content discovery |
 | [ArcBlog-theme](https://github.com/arcblog/ArcBlog-theme) | The theme kit: the `arcblog.theme.v1` contract, validation, deterministic packaging and reference themes |
-| [ArcBlogHub](https://github.com/arcblog/ArcBlogHub) | An optional, independent theme market and public-content discovery page |
 
-The repositories are developed as siblings. The architecture diagram and trust boundaries are in the organization's [ARCHITECTURE.md](https://github.com/arcblog/.github/blob/main/ARCHITECTURE.md).
+The repositories are developed as siblings; the former standalone `ArcBlogHub` now lives at `ArcBlog/network/`. The architecture diagram and trust boundaries are in the organization's [ARCHITECTURE.md](https://github.com/arcblog/.github/blob/main/ARCHITECTURE.md).
 
 ## What it can do
 
@@ -82,7 +81,7 @@ In short: **one public content surface for people and Agents. But the Agent does
 
 ArcBlog-theme generates and validates theme packages: `theme.json` declares the version, author, compatibility range and `capabilities: ["css"]`. A package may contain only the manifest, design tokens, CSS and a static preview. Builds are deterministic: the same source produces the same archive bytes and SHA-256.
 
-Themes are installed into an admin-only AFS theme store. Only an explicit activation writes the guest-readable `theme-state/current.json`; switching and rollback are separate operations. ArcBlogHub can create and sign an install intent; the ArcBlog CLI verifies it and supports pinning the key id with `--market-key`.
+Themes are installed into an admin-only AFS theme store. Only an explicit activation writes the guest-readable `theme-state/current.json`; switching and rollback are separate operations. The Network service built into ArcBlog can create and sign an install intent; the ArcBlog CLI verifies it and supports pinning the key id with `--market-key`.
 
 “CSS-only” is not “entirely harmless”: CSS can still change layout and visuals. That is why an admin installs and reviews a theme, and why an install intent is neither payment nor a licence. But a theme cannot use its appearance as permission to run arbitrary JavaScript or rewrite your posts.
 
@@ -113,7 +112,7 @@ Five strengths explain the project:
 1. **Ownership is structural.** Content lives in AFS, the instance is yours, and leaving is supported by a verifiable export — not just a “download posts” button.
 2. **People and Agents share one source of truth.** AUP pages, the public read surface and the MCP/Agent tools are not three manually maintained copies of content.
 3. **Verification is bounded.** If the content, signature, version or `did:abt` key pairing changes, the verifier can tell. It does not pretend to judge whether the writing is good.
-4. **A small dependency surface.** The AUP application itself has no runtime dependencies; the theme kit is separate; the market is optional.
+4. **A small dependency surface.** The AUP application itself has no runtime dependencies; the theme kit is separate; content discovery and the theme market are the built-in `network/` service, started when needed.
 5. **The boundaries can be written down.** The docs name platform prohibitions, fallbacks, unverified probes and known defects — not just the happy path.
 
 The costs are just as real:
@@ -122,7 +121,7 @@ The costs are just as real:
 - it remains a pre-1.0 release candidate; it cannot promise to be as stable as a mature hosted CMS;
 - the signed publishing path and chain-based node lifecycle need a CLI or wallet;
 - DID Connect login, independent VC licences, on-chain content anchoring, Passkey/HSM workflows and similar capabilities are not verified product features yet;
-- the TBA invoice flow in ArcBlogHub is a default-off prototype; theme NFTs, revenue splits and “buy an NFT to list” are **not implemented**;
+- the Network TBA invoice flow is a default-off prototype; theme NFTs, revenue splits and “buy an NFT to list” are **not implemented**;
 - anonymous public reads and guest AFS permissions are declarations ArcBlog makes on the current ARC platform. They are not automatically true because a project says “decentralized.”
 
 ## Who it is for — and how to begin
@@ -137,9 +136,9 @@ The first steps are three clones:
 mkdir arcblog-workspace && cd arcblog-workspace
 git clone https://github.com/arcblog/ArcBlog.git
 git clone https://github.com/arcblog/ArcBlog-theme.git
-git clone https://github.com/arcblog/ArcBlogHub.git
+cd ArcBlog && npm install && npm run network
 ```
 
-The README, [ArcBlog getting started](https://github.com/arcblog/ArcBlog/blob/main/docs/00-getting-started.md) and [architecture and boundaries](https://github.com/arcblog/.github/blob/main/ARCHITECTURE.md) explain the next steps, tests and platform prerequisites. ArcBlog is Apache-2.0; the theme kit and Hub are MIT. The constraints are in the repositories; verify them and tell us what we missed.
+The README, [ArcBlog getting started](https://github.com/arcblog/ArcBlog/blob/main/docs/00-getting-started.md) and [architecture and boundaries](https://github.com/arcblog/.github/blob/main/ARCHITECTURE.md) explain the next steps, tests and platform prerequisites. ArcBlog is Apache-2.0; the theme kit and the migrated Network subtree are MIT. The constraints are in the repositories; verify them and tell us what we missed.
 
 **A blog as a node you own** is not a slogan. It means we can answer where the content lives, where the page comes from, who signed what, what an Agent can see, and what comes with you when you leave — using paths and records you can actually inspect.

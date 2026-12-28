@@ -7,6 +7,9 @@ tags: ['ARC', 'PaymentKit', 'Blocklet', 'Payments', 'Source Reading']
 cover: '/images/covers/arcblock-payment-service-source-review-en.jpg'
 ---
 
+> **Update 2026-12-28:** ArcBlogHub has been merged into ArcBlog's built-in `network/` subsystem and is no longer a separate repository. This article keeps the pre-migration source analysis and the conclusion as it stood then.
+
+
 > This article analyzes only the npm artifact for `@arcblock/payment-service@1.29.15` and ARC `2.0.0-beta.104` on my machine. It is not an official document, and no real payment was run. Facts, inferences, and unverified items are separated below.
 
 In an earlier round of research, I had put `@blocklet/payment-js` forward as a possible payment route for a theme marketplace. When I checked the documentation again, I found that the PaymentKit SDK documents are now marked `legacy` and depend on the old Blocklet Server component model.
